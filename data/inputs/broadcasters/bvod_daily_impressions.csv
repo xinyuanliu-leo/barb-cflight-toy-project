@@ -1,0 +1,2382 @@
+service,sales_house,date,device_type,account_holder_age_group,clock_number,impressions
+Channel 4,4 Sales,2026-10-05,desktop,16-34,TOY/AUTM001/030,55
+Channel 4,4 Sales,2026-10-05,desktop,16-34,TOY/AUTM002/020,29
+Channel 4,4 Sales,2026-10-05,desktop,35-54,TOY/AUTM001/030,18
+Channel 4,4 Sales,2026-10-05,desktop,35-54,TOY/AUTM002/020,7
+Channel 4,4 Sales,2026-10-05,desktop,55+,TOY/AUTM001/030,2
+Channel 4,4 Sales,2026-10-05,desktop,55+,TOY/AUTM002/020,3
+Channel 4,4 Sales,2026-10-05,desktop,unknown,TOY/AUTM001/030,5
+Channel 4,4 Sales,2026-10-05,desktop,unknown,TOY/AUTM002/020,4
+Channel 4,4 Sales,2026-10-05,mobile_tablet,16-34,TOY/AUTM001/030,127
+Channel 4,4 Sales,2026-10-05,mobile_tablet,16-34,TOY/AUTM002/020,56
+Channel 4,4 Sales,2026-10-05,mobile_tablet,35-54,TOY/AUTM001/030,37
+Channel 4,4 Sales,2026-10-05,mobile_tablet,35-54,TOY/AUTM002/020,21
+Channel 4,4 Sales,2026-10-05,mobile_tablet,55+,TOY/AUTM001/030,4
+Channel 4,4 Sales,2026-10-05,mobile_tablet,55+,TOY/AUTM002/020,4
+Channel 4,4 Sales,2026-10-05,mobile_tablet,unknown,TOY/AUTM001/030,7
+Channel 4,4 Sales,2026-10-05,mobile_tablet,unknown,TOY/AUTM002/020,2
+Channel 4,4 Sales,2026-10-05,tv,16-34,TOY/AUTM001/030,216
+Channel 4,4 Sales,2026-10-05,tv,16-34,TOY/AUTM002/020,102
+Channel 4,4 Sales,2026-10-05,tv,35-54,TOY/AUTM001/030,116
+Channel 4,4 Sales,2026-10-05,tv,35-54,TOY/AUTM002/020,52
+Channel 4,4 Sales,2026-10-05,tv,55+,TOY/AUTM001/030,21
+Channel 4,4 Sales,2026-10-05,tv,55+,TOY/AUTM002/020,7
+Channel 4,4 Sales,2026-10-05,tv,unknown,TOY/AUTM001/030,25
+Channel 4,4 Sales,2026-10-05,tv,unknown,TOY/AUTM002/020,16
+Channel 4,4 Sales,2026-10-05,unknown,16-34,TOY/AUTM001/030,7
+Channel 4,4 Sales,2026-10-05,unknown,16-34,TOY/AUTM002/020,8
+Channel 4,4 Sales,2026-10-05,unknown,35-54,TOY/AUTM001/030,4
+Channel 4,4 Sales,2026-10-05,unknown,35-54,TOY/AUTM002/020,5
+Channel 4,4 Sales,2026-10-05,unknown,55+,TOY/AUTM001/030,2
+Channel 4,4 Sales,2026-10-06,desktop,16-34,TOY/AUTM001/030,43
+Channel 4,4 Sales,2026-10-06,desktop,16-34,TOY/AUTM002/020,14
+Channel 4,4 Sales,2026-10-06,desktop,35-54,TOY/AUTM001/030,23
+Channel 4,4 Sales,2026-10-06,desktop,35-54,TOY/AUTM002/020,8
+Channel 4,4 Sales,2026-10-06,desktop,55+,TOY/AUTM001/030,1
+Channel 4,4 Sales,2026-10-06,desktop,55+,TOY/AUTM002/020,4
+Channel 4,4 Sales,2026-10-06,desktop,unknown,TOY/AUTM001/030,5
+Channel 4,4 Sales,2026-10-06,mobile_tablet,16-34,TOY/AUTM001/030,126
+Channel 4,4 Sales,2026-10-06,mobile_tablet,16-34,TOY/AUTM002/020,44
+Channel 4,4 Sales,2026-10-06,mobile_tablet,35-54,TOY/AUTM001/030,40
+Channel 4,4 Sales,2026-10-06,mobile_tablet,35-54,TOY/AUTM002/020,14
+Channel 4,4 Sales,2026-10-06,mobile_tablet,55+,TOY/AUTM001/030,5
+Channel 4,4 Sales,2026-10-06,mobile_tablet,55+,TOY/AUTM002/020,2
+Channel 4,4 Sales,2026-10-06,mobile_tablet,unknown,TOY/AUTM001/030,6
+Channel 4,4 Sales,2026-10-06,mobile_tablet,unknown,TOY/AUTM002/020,5
+Channel 4,4 Sales,2026-10-06,tv,16-34,TOY/AUTM001/030,241
+Channel 4,4 Sales,2026-10-06,tv,16-34,TOY/AUTM002/020,91
+Channel 4,4 Sales,2026-10-06,tv,35-54,TOY/AUTM001/030,144
+Channel 4,4 Sales,2026-10-06,tv,35-54,TOY/AUTM002/020,52
+Channel 4,4 Sales,2026-10-06,tv,55+,TOY/AUTM001/030,11
+Channel 4,4 Sales,2026-10-06,tv,55+,TOY/AUTM002/020,8
+Channel 4,4 Sales,2026-10-06,tv,unknown,TOY/AUTM001/030,17
+Channel 4,4 Sales,2026-10-06,tv,unknown,TOY/AUTM002/020,7
+Channel 4,4 Sales,2026-10-06,unknown,16-34,TOY/AUTM001/030,10
+Channel 4,4 Sales,2026-10-06,unknown,16-34,TOY/AUTM002/020,4
+Channel 4,4 Sales,2026-10-06,unknown,35-54,TOY/AUTM001/030,5
+Channel 4,4 Sales,2026-10-06,unknown,35-54,TOY/AUTM002/020,2
+Channel 4,4 Sales,2026-10-06,unknown,unknown,TOY/AUTM001/030,1
+Channel 4,4 Sales,2026-10-07,desktop,16-34,TOY/AUTM001/030,49
+Channel 4,4 Sales,2026-10-07,desktop,16-34,TOY/AUTM002/020,14
+Channel 4,4 Sales,2026-10-07,desktop,35-54,TOY/AUTM001/030,20
+Channel 4,4 Sales,2026-10-07,desktop,35-54,TOY/AUTM002/020,4
+Channel 4,4 Sales,2026-10-07,desktop,55+,TOY/AUTM001/030,1
+Channel 4,4 Sales,2026-10-07,desktop,unknown,TOY/AUTM001/030,3
+Channel 4,4 Sales,2026-10-07,mobile_tablet,16-34,TOY/AUTM001/030,140
+Channel 4,4 Sales,2026-10-07,mobile_tablet,16-34,TOY/AUTM002/020,48
+Channel 4,4 Sales,2026-10-07,mobile_tablet,35-54,TOY/AUTM001/030,45
+Channel 4,4 Sales,2026-10-07,mobile_tablet,35-54,TOY/AUTM002/020,24
+Channel 4,4 Sales,2026-10-07,mobile_tablet,55+,TOY/AUTM001/030,7
+Channel 4,4 Sales,2026-10-07,mobile_tablet,55+,TOY/AUTM002/020,2
+Channel 4,4 Sales,2026-10-07,mobile_tablet,unknown,TOY/AUTM001/030,13
+Channel 4,4 Sales,2026-10-07,mobile_tablet,unknown,TOY/AUTM002/020,4
+Channel 4,4 Sales,2026-10-07,tv,16-34,TOY/AUTM001/030,229
+Channel 4,4 Sales,2026-10-07,tv,16-34,TOY/AUTM002/020,93
+Channel 4,4 Sales,2026-10-07,tv,35-54,TOY/AUTM001/030,150
+Channel 4,4 Sales,2026-10-07,tv,35-54,TOY/AUTM002/020,58
+Channel 4,4 Sales,2026-10-07,tv,55+,TOY/AUTM001/030,21
+Channel 4,4 Sales,2026-10-07,tv,55+,TOY/AUTM002/020,12
+Channel 4,4 Sales,2026-10-07,tv,unknown,TOY/AUTM001/030,17
+Channel 4,4 Sales,2026-10-07,tv,unknown,TOY/AUTM002/020,13
+Channel 4,4 Sales,2026-10-07,unknown,16-34,TOY/AUTM001/030,10
+Channel 4,4 Sales,2026-10-07,unknown,16-34,TOY/AUTM002/020,4
+Channel 4,4 Sales,2026-10-07,unknown,35-54,TOY/AUTM001/030,3
+Channel 4,4 Sales,2026-10-07,unknown,35-54,TOY/AUTM002/020,3
+Channel 4,4 Sales,2026-10-07,unknown,55+,TOY/AUTM001/030,1
+Channel 4,4 Sales,2026-10-08,desktop,16-34,TOY/AUTM001/030,59
+Channel 4,4 Sales,2026-10-08,desktop,16-34,TOY/AUTM002/020,17
+Channel 4,4 Sales,2026-10-08,desktop,35-54,TOY/AUTM001/030,11
+Channel 4,4 Sales,2026-10-08,desktop,35-54,TOY/AUTM002/020,7
+Channel 4,4 Sales,2026-10-08,desktop,55+,TOY/AUTM001/030,4
+Channel 4,4 Sales,2026-10-08,desktop,55+,TOY/AUTM002/020,1
+Channel 4,4 Sales,2026-10-08,desktop,unknown,TOY/AUTM001/030,3
+Channel 4,4 Sales,2026-10-08,desktop,unknown,TOY/AUTM002/020,1
+Channel 4,4 Sales,2026-10-08,mobile_tablet,16-34,TOY/AUTM001/030,124
+Channel 4,4 Sales,2026-10-08,mobile_tablet,16-34,TOY/AUTM002/020,64
+Channel 4,4 Sales,2026-10-08,mobile_tablet,35-54,TOY/AUTM001/030,36
+Channel 4,4 Sales,2026-10-08,mobile_tablet,35-54,TOY/AUTM002/020,11
+Channel 4,4 Sales,2026-10-08,mobile_tablet,55+,TOY/AUTM001/030,2
+Channel 4,4 Sales,2026-10-08,mobile_tablet,55+,TOY/AUTM002/020,3
+Channel 4,4 Sales,2026-10-08,mobile_tablet,unknown,TOY/AUTM001/030,8
+Channel 4,4 Sales,2026-10-08,mobile_tablet,unknown,TOY/AUTM002/020,1
+Channel 4,4 Sales,2026-10-08,tv,16-34,TOY/AUTM001/030,211
+Channel 4,4 Sales,2026-10-08,tv,16-34,TOY/AUTM002/020,86
+Channel 4,4 Sales,2026-10-08,tv,35-54,TOY/AUTM001/030,131
+Channel 4,4 Sales,2026-10-08,tv,35-54,TOY/AUTM002/020,45
+Channel 4,4 Sales,2026-10-08,tv,55+,TOY/AUTM001/030,22
+Channel 4,4 Sales,2026-10-08,tv,55+,TOY/AUTM002/020,11
+Channel 4,4 Sales,2026-10-08,tv,unknown,TOY/AUTM001/030,20
+Channel 4,4 Sales,2026-10-08,tv,unknown,TOY/AUTM002/020,11
+Channel 4,4 Sales,2026-10-08,unknown,16-34,TOY/AUTM001/030,5
+Channel 4,4 Sales,2026-10-08,unknown,16-34,TOY/AUTM002/020,1
+Channel 4,4 Sales,2026-10-08,unknown,35-54,TOY/AUTM001/030,6
+Channel 4,4 Sales,2026-10-08,unknown,35-54,TOY/AUTM002/020,1
+Channel 4,4 Sales,2026-10-08,unknown,unknown,TOY/AUTM001/030,2
+Channel 4,4 Sales,2026-10-09,desktop,16-34,TOY/AUTM001/030,46
+Channel 4,4 Sales,2026-10-09,desktop,16-34,TOY/AUTM002/020,13
+Channel 4,4 Sales,2026-10-09,desktop,35-54,TOY/AUTM001/030,18
+Channel 4,4 Sales,2026-10-09,desktop,35-54,TOY/AUTM002/020,7
+Channel 4,4 Sales,2026-10-09,desktop,55+,TOY/AUTM001/030,1
+Channel 4,4 Sales,2026-10-09,desktop,55+,TOY/AUTM002/020,3
+Channel 4,4 Sales,2026-10-09,desktop,unknown,TOY/AUTM001/030,2
+Channel 4,4 Sales,2026-10-09,desktop,unknown,TOY/AUTM002/020,3
+Channel 4,4 Sales,2026-10-09,mobile_tablet,16-34,TOY/AUTM001/030,121
+Channel 4,4 Sales,2026-10-09,mobile_tablet,16-34,TOY/AUTM002/020,57
+Channel 4,4 Sales,2026-10-09,mobile_tablet,35-54,TOY/AUTM001/030,32
+Channel 4,4 Sales,2026-10-09,mobile_tablet,35-54,TOY/AUTM002/020,18
+Channel 4,4 Sales,2026-10-09,mobile_tablet,55+,TOY/AUTM001/030,6
+Channel 4,4 Sales,2026-10-09,mobile_tablet,55+,TOY/AUTM002/020,1
+Channel 4,4 Sales,2026-10-09,mobile_tablet,unknown,TOY/AUTM001/030,10
+Channel 4,4 Sales,2026-10-09,mobile_tablet,unknown,TOY/AUTM002/020,3
+Channel 4,4 Sales,2026-10-09,tv,16-34,TOY/AUTM001/030,232
+Channel 4,4 Sales,2026-10-09,tv,16-34,TOY/AUTM002/020,77
+Channel 4,4 Sales,2026-10-09,tv,35-54,TOY/AUTM001/030,157
+Channel 4,4 Sales,2026-10-09,tv,35-54,TOY/AUTM002/020,53
+Channel 4,4 Sales,2026-10-09,tv,55+,TOY/AUTM001/030,28
+Channel 4,4 Sales,2026-10-09,tv,55+,TOY/AUTM002/020,6
+Channel 4,4 Sales,2026-10-09,tv,unknown,TOY/AUTM001/030,24
+Channel 4,4 Sales,2026-10-09,tv,unknown,TOY/AUTM002/020,11
+Channel 4,4 Sales,2026-10-09,unknown,16-34,TOY/AUTM001/030,13
+Channel 4,4 Sales,2026-10-09,unknown,16-34,TOY/AUTM002/020,2
+Channel 4,4 Sales,2026-10-09,unknown,35-54,TOY/AUTM001/030,2
+Channel 4,4 Sales,2026-10-09,unknown,35-54,TOY/AUTM002/020,2
+Channel 4,4 Sales,2026-10-09,unknown,unknown,TOY/AUTM001/030,2
+Channel 4,4 Sales,2026-10-10,desktop,16-34,TOY/AUTM001/030,64
+Channel 4,4 Sales,2026-10-10,desktop,16-34,TOY/AUTM002/020,30
+Channel 4,4 Sales,2026-10-10,desktop,35-54,TOY/AUTM001/030,17
+Channel 4,4 Sales,2026-10-10,desktop,35-54,TOY/AUTM002/020,9
+Channel 4,4 Sales,2026-10-10,desktop,55+,TOY/AUTM001/030,2
+Channel 4,4 Sales,2026-10-10,desktop,55+,TOY/AUTM002/020,4
+Channel 4,4 Sales,2026-10-10,desktop,unknown,TOY/AUTM001/030,5
+Channel 4,4 Sales,2026-10-10,desktop,unknown,TOY/AUTM002/020,2
+Channel 4,4 Sales,2026-10-10,mobile_tablet,16-34,TOY/AUTM001/030,156
+Channel 4,4 Sales,2026-10-10,mobile_tablet,16-34,TOY/AUTM002/020,43
+Channel 4,4 Sales,2026-10-10,mobile_tablet,35-54,TOY/AUTM001/030,56
+Channel 4,4 Sales,2026-10-10,mobile_tablet,35-54,TOY/AUTM002/020,20
+Channel 4,4 Sales,2026-10-10,mobile_tablet,55+,TOY/AUTM001/030,2
+Channel 4,4 Sales,2026-10-10,mobile_tablet,55+,TOY/AUTM002/020,4
+Channel 4,4 Sales,2026-10-10,mobile_tablet,unknown,TOY/AUTM001/030,18
+Channel 4,4 Sales,2026-10-10,mobile_tablet,unknown,TOY/AUTM002/020,5
+Channel 4,4 Sales,2026-10-10,tv,16-34,TOY/AUTM001/030,305
+Channel 4,4 Sales,2026-10-10,tv,16-34,TOY/AUTM002/020,131
+Channel 4,4 Sales,2026-10-10,tv,35-54,TOY/AUTM001/030,157
+Channel 4,4 Sales,2026-10-10,tv,35-54,TOY/AUTM002/020,56
+Channel 4,4 Sales,2026-10-10,tv,55+,TOY/AUTM001/030,30
+Channel 4,4 Sales,2026-10-10,tv,55+,TOY/AUTM002/020,14
+Channel 4,4 Sales,2026-10-10,tv,unknown,TOY/AUTM001/030,26
+Channel 4,4 Sales,2026-10-10,tv,unknown,TOY/AUTM002/020,14
+Channel 4,4 Sales,2026-10-10,unknown,16-34,TOY/AUTM001/030,8
+Channel 4,4 Sales,2026-10-10,unknown,16-34,TOY/AUTM002/020,4
+Channel 4,4 Sales,2026-10-10,unknown,35-54,TOY/AUTM001/030,8
+Channel 4,4 Sales,2026-10-10,unknown,35-54,TOY/AUTM002/020,4
+Channel 4,4 Sales,2026-10-10,unknown,unknown,TOY/AUTM002/020,1
+Channel 4,4 Sales,2026-10-11,desktop,16-34,TOY/AUTM001/030,58
+Channel 4,4 Sales,2026-10-11,desktop,16-34,TOY/AUTM002/020,24
+Channel 4,4 Sales,2026-10-11,desktop,35-54,TOY/AUTM001/030,28
+Channel 4,4 Sales,2026-10-11,desktop,35-54,TOY/AUTM002/020,8
+Channel 4,4 Sales,2026-10-11,desktop,55+,TOY/AUTM001/030,7
+Channel 4,4 Sales,2026-10-11,desktop,unknown,TOY/AUTM001/030,6
+Channel 4,4 Sales,2026-10-11,desktop,unknown,TOY/AUTM002/020,3
+Channel 4,4 Sales,2026-10-11,mobile_tablet,16-34,TOY/AUTM001/030,157
+Channel 4,4 Sales,2026-10-11,mobile_tablet,16-34,TOY/AUTM002/020,61
+Channel 4,4 Sales,2026-10-11,mobile_tablet,35-54,TOY/AUTM001/030,62
+Channel 4,4 Sales,2026-10-11,mobile_tablet,35-54,TOY/AUTM002/020,24
+Channel 4,4 Sales,2026-10-11,mobile_tablet,55+,TOY/AUTM001/030,4
+Channel 4,4 Sales,2026-10-11,mobile_tablet,55+,TOY/AUTM002/020,3
+Channel 4,4 Sales,2026-10-11,mobile_tablet,unknown,TOY/AUTM001/030,18
+Channel 4,4 Sales,2026-10-11,mobile_tablet,unknown,TOY/AUTM002/020,7
+Channel 4,4 Sales,2026-10-11,tv,16-34,TOY/AUTM001/030,298
+Channel 4,4 Sales,2026-10-11,tv,16-34,TOY/AUTM002/020,140
+Channel 4,4 Sales,2026-10-11,tv,35-54,TOY/AUTM001/030,160
+Channel 4,4 Sales,2026-10-11,tv,35-54,TOY/AUTM002/020,86
+Channel 4,4 Sales,2026-10-11,tv,55+,TOY/AUTM001/030,26
+Channel 4,4 Sales,2026-10-11,tv,55+,TOY/AUTM002/020,6
+Channel 4,4 Sales,2026-10-11,tv,unknown,TOY/AUTM001/030,17
+Channel 4,4 Sales,2026-10-11,tv,unknown,TOY/AUTM002/020,17
+Channel 4,4 Sales,2026-10-11,unknown,16-34,TOY/AUTM001/030,9
+Channel 4,4 Sales,2026-10-11,unknown,16-34,TOY/AUTM002/020,5
+Channel 4,4 Sales,2026-10-11,unknown,35-54,TOY/AUTM001/030,6
+Channel 4,4 Sales,2026-10-11,unknown,35-54,TOY/AUTM002/020,1
+Channel 4,4 Sales,2026-10-11,unknown,unknown,TOY/AUTM001/030,3
+Channel 4,4 Sales,2026-10-11,unknown,unknown,TOY/AUTM002/020,2
+Channel 4,4 Sales,2026-10-12,desktop,16-34,TOY/AUTM001/030,48
+Channel 4,4 Sales,2026-10-12,desktop,16-34,TOY/AUTM002/020,23
+Channel 4,4 Sales,2026-10-12,desktop,35-54,TOY/AUTM001/030,22
+Channel 4,4 Sales,2026-10-12,desktop,35-54,TOY/AUTM002/020,8
+Channel 4,4 Sales,2026-10-12,desktop,55+,TOY/AUTM001/030,1
+Channel 4,4 Sales,2026-10-12,desktop,unknown,TOY/AUTM001/030,6
+Channel 4,4 Sales,2026-10-12,desktop,unknown,TOY/AUTM002/020,3
+Channel 4,4 Sales,2026-10-12,mobile_tablet,16-34,TOY/AUTM001/030,101
+Channel 4,4 Sales,2026-10-12,mobile_tablet,16-34,TOY/AUTM002/020,56
+Channel 4,4 Sales,2026-10-12,mobile_tablet,35-54,TOY/AUTM001/030,35
+Channel 4,4 Sales,2026-10-12,mobile_tablet,35-54,TOY/AUTM002/020,18
+Channel 4,4 Sales,2026-10-12,mobile_tablet,55+,TOY/AUTM001/030,2
+Channel 4,4 Sales,2026-10-12,mobile_tablet,55+,TOY/AUTM002/020,5
+Channel 4,4 Sales,2026-10-12,mobile_tablet,unknown,TOY/AUTM001/030,13
+Channel 4,4 Sales,2026-10-12,mobile_tablet,unknown,TOY/AUTM002/020,5
+Channel 4,4 Sales,2026-10-12,tv,16-34,TOY/AUTM001/030,197
+Channel 4,4 Sales,2026-10-12,tv,16-34,TOY/AUTM002/020,115
+Channel 4,4 Sales,2026-10-12,tv,35-54,TOY/AUTM001/030,132
+Channel 4,4 Sales,2026-10-12,tv,35-54,TOY/AUTM002/020,52
+Channel 4,4 Sales,2026-10-12,tv,55+,TOY/AUTM001/030,15
+Channel 4,4 Sales,2026-10-12,tv,55+,TOY/AUTM002/020,9
+Channel 4,4 Sales,2026-10-12,tv,unknown,TOY/AUTM001/030,20
+Channel 4,4 Sales,2026-10-12,tv,unknown,TOY/AUTM002/020,12
+Channel 4,4 Sales,2026-10-12,unknown,16-34,TOY/AUTM001/030,4
+Channel 4,4 Sales,2026-10-12,unknown,16-34,TOY/AUTM002/020,4
+Channel 4,4 Sales,2026-10-12,unknown,35-54,TOY/AUTM001/030,4
+Channel 4,4 Sales,2026-10-12,unknown,35-54,TOY/AUTM002/020,1
+Channel 4,4 Sales,2026-10-12,unknown,unknown,TOY/AUTM001/030,1
+Channel 4,4 Sales,2026-10-13,desktop,16-34,TOY/AUTM001/030,58
+Channel 4,4 Sales,2026-10-13,desktop,16-34,TOY/AUTM002/020,18
+Channel 4,4 Sales,2026-10-13,desktop,35-54,TOY/AUTM001/030,22
+Channel 4,4 Sales,2026-10-13,desktop,35-54,TOY/AUTM002/020,7
+Channel 4,4 Sales,2026-10-13,desktop,55+,TOY/AUTM001/030,1
+Channel 4,4 Sales,2026-10-13,desktop,55+,TOY/AUTM002/020,1
+Channel 4,4 Sales,2026-10-13,desktop,unknown,TOY/AUTM001/030,5
+Channel 4,4 Sales,2026-10-13,mobile_tablet,16-34,TOY/AUTM001/030,121
+Channel 4,4 Sales,2026-10-13,mobile_tablet,16-34,TOY/AUTM002/020,58
+Channel 4,4 Sales,2026-10-13,mobile_tablet,35-54,TOY/AUTM001/030,45
+Channel 4,4 Sales,2026-10-13,mobile_tablet,35-54,TOY/AUTM002/020,21
+Channel 4,4 Sales,2026-10-13,mobile_tablet,55+,TOY/AUTM001/030,2
+Channel 4,4 Sales,2026-10-13,mobile_tablet,55+,TOY/AUTM002/020,3
+Channel 4,4 Sales,2026-10-13,mobile_tablet,unknown,TOY/AUTM001/030,12
+Channel 4,4 Sales,2026-10-13,mobile_tablet,unknown,TOY/AUTM002/020,2
+Channel 4,4 Sales,2026-10-13,tv,16-34,TOY/AUTM001/030,213
+Channel 4,4 Sales,2026-10-13,tv,16-34,TOY/AUTM002/020,91
+Channel 4,4 Sales,2026-10-13,tv,35-54,TOY/AUTM001/030,132
+Channel 4,4 Sales,2026-10-13,tv,35-54,TOY/AUTM002/020,49
+Channel 4,4 Sales,2026-10-13,tv,55+,TOY/AUTM001/030,14
+Channel 4,4 Sales,2026-10-13,tv,55+,TOY/AUTM002/020,6
+Channel 4,4 Sales,2026-10-13,tv,unknown,TOY/AUTM001/030,16
+Channel 4,4 Sales,2026-10-13,tv,unknown,TOY/AUTM002/020,8
+Channel 4,4 Sales,2026-10-13,unknown,16-34,TOY/AUTM001/030,4
+Channel 4,4 Sales,2026-10-13,unknown,16-34,TOY/AUTM002/020,2
+Channel 4,4 Sales,2026-10-13,unknown,35-54,TOY/AUTM001/030,4
+Channel 4,4 Sales,2026-10-13,unknown,35-54,TOY/AUTM002/020,2
+Channel 4,4 Sales,2026-10-13,unknown,55+,TOY/AUTM001/030,2
+Channel 4,4 Sales,2026-10-13,unknown,unknown,TOY/AUTM002/020,1
+Channel 4,4 Sales,2026-10-14,desktop,16-34,TOY/AUTM001/030,47
+Channel 4,4 Sales,2026-10-14,desktop,16-34,TOY/AUTM002/020,22
+Channel 4,4 Sales,2026-10-14,desktop,35-54,TOY/AUTM001/030,18
+Channel 4,4 Sales,2026-10-14,desktop,35-54,TOY/AUTM002/020,11
+Channel 4,4 Sales,2026-10-14,desktop,55+,TOY/AUTM001/030,1
+Channel 4,4 Sales,2026-10-14,desktop,unknown,TOY/AUTM001/030,2
+Channel 4,4 Sales,2026-10-14,desktop,unknown,TOY/AUTM002/020,1
+Channel 4,4 Sales,2026-10-14,mobile_tablet,16-34,TOY/AUTM001/030,113
+Channel 4,4 Sales,2026-10-14,mobile_tablet,16-34,TOY/AUTM002/020,44
+Channel 4,4 Sales,2026-10-14,mobile_tablet,35-54,TOY/AUTM001/030,40
+Channel 4,4 Sales,2026-10-14,mobile_tablet,35-54,TOY/AUTM002/020,16
+Channel 4,4 Sales,2026-10-14,mobile_tablet,55+,TOY/AUTM001/030,3
+Channel 4,4 Sales,2026-10-14,mobile_tablet,55+,TOY/AUTM002/020,2
+Channel 4,4 Sales,2026-10-14,mobile_tablet,unknown,TOY/AUTM001/030,11
+Channel 4,4 Sales,2026-10-14,mobile_tablet,unknown,TOY/AUTM002/020,5
+Channel 4,4 Sales,2026-10-14,tv,16-34,TOY/AUTM001/030,201
+Channel 4,4 Sales,2026-10-14,tv,16-34,TOY/AUTM002/020,93
+Channel 4,4 Sales,2026-10-14,tv,35-54,TOY/AUTM001/030,138
+Channel 4,4 Sales,2026-10-14,tv,35-54,TOY/AUTM002/020,37
+Channel 4,4 Sales,2026-10-14,tv,55+,TOY/AUTM001/030,17
+Channel 4,4 Sales,2026-10-14,tv,55+,TOY/AUTM002/020,4
+Channel 4,4 Sales,2026-10-14,tv,unknown,TOY/AUTM001/030,22
+Channel 4,4 Sales,2026-10-14,tv,unknown,TOY/AUTM002/020,7
+Channel 4,4 Sales,2026-10-14,unknown,16-34,TOY/AUTM001/030,6
+Channel 4,4 Sales,2026-10-14,unknown,16-34,TOY/AUTM002/020,5
+Channel 4,4 Sales,2026-10-14,unknown,35-54,TOY/AUTM001/030,1
+Channel 4,4 Sales,2026-10-15,desktop,16-34,TOY/AUTM001/030,45
+Channel 4,4 Sales,2026-10-15,desktop,16-34,TOY/AUTM002/020,22
+Channel 4,4 Sales,2026-10-15,desktop,35-54,TOY/AUTM001/030,12
+Channel 4,4 Sales,2026-10-15,desktop,35-54,TOY/AUTM002/020,9
+Channel 4,4 Sales,2026-10-15,desktop,55+,TOY/AUTM001/030,1
+Channel 4,4 Sales,2026-10-15,desktop,55+,TOY/AUTM002/020,1
+Channel 4,4 Sales,2026-10-15,desktop,unknown,TOY/AUTM001/030,6
+Channel 4,4 Sales,2026-10-15,desktop,unknown,TOY/AUTM002/020,3
+Channel 4,4 Sales,2026-10-15,mobile_tablet,16-34,TOY/AUTM001/030,126
+Channel 4,4 Sales,2026-10-15,mobile_tablet,16-34,TOY/AUTM002/020,51
+Channel 4,4 Sales,2026-10-15,mobile_tablet,35-54,TOY/AUTM001/030,35
+Channel 4,4 Sales,2026-10-15,mobile_tablet,35-54,TOY/AUTM002/020,15
+Channel 4,4 Sales,2026-10-15,mobile_tablet,55+,TOY/AUTM001/030,6
+Channel 4,4 Sales,2026-10-15,mobile_tablet,55+,TOY/AUTM002/020,4
+Channel 4,4 Sales,2026-10-15,mobile_tablet,unknown,TOY/AUTM001/030,9
+Channel 4,4 Sales,2026-10-15,mobile_tablet,unknown,TOY/AUTM002/020,5
+Channel 4,4 Sales,2026-10-15,tv,16-34,TOY/AUTM001/030,199
+Channel 4,4 Sales,2026-10-15,tv,16-34,TOY/AUTM002/020,86
+Channel 4,4 Sales,2026-10-15,tv,35-54,TOY/AUTM001/030,121
+Channel 4,4 Sales,2026-10-15,tv,35-54,TOY/AUTM002/020,53
+Channel 4,4 Sales,2026-10-15,tv,55+,TOY/AUTM001/030,14
+Channel 4,4 Sales,2026-10-15,tv,55+,TOY/AUTM002/020,11
+Channel 4,4 Sales,2026-10-15,tv,unknown,TOY/AUTM001/030,27
+Channel 4,4 Sales,2026-10-15,tv,unknown,TOY/AUTM002/020,6
+Channel 4,4 Sales,2026-10-15,unknown,16-34,TOY/AUTM001/030,13
+Channel 4,4 Sales,2026-10-15,unknown,16-34,TOY/AUTM002/020,2
+Channel 4,4 Sales,2026-10-15,unknown,35-54,TOY/AUTM001/030,7
+Channel 4,4 Sales,2026-10-15,unknown,35-54,TOY/AUTM002/020,5
+Channel 4,4 Sales,2026-10-15,unknown,55+,TOY/AUTM001/030,3
+Channel 4,4 Sales,2026-10-16,desktop,16-34,TOY/AUTM001/030,51
+Channel 4,4 Sales,2026-10-16,desktop,16-34,TOY/AUTM002/020,22
+Channel 4,4 Sales,2026-10-16,desktop,35-54,TOY/AUTM001/030,17
+Channel 4,4 Sales,2026-10-16,desktop,35-54,TOY/AUTM002/020,6
+Channel 4,4 Sales,2026-10-16,desktop,55+,TOY/AUTM001/030,1
+Channel 4,4 Sales,2026-10-16,desktop,unknown,TOY/AUTM001/030,2
+Channel 4,4 Sales,2026-10-16,desktop,unknown,TOY/AUTM002/020,2
+Channel 4,4 Sales,2026-10-16,mobile_tablet,16-34,TOY/AUTM001/030,138
+Channel 4,4 Sales,2026-10-16,mobile_tablet,16-34,TOY/AUTM002/020,52
+Channel 4,4 Sales,2026-10-16,mobile_tablet,35-54,TOY/AUTM001/030,38
+Channel 4,4 Sales,2026-10-16,mobile_tablet,35-54,TOY/AUTM002/020,11
+Channel 4,4 Sales,2026-10-16,mobile_tablet,55+,TOY/AUTM001/030,7
+Channel 4,4 Sales,2026-10-16,mobile_tablet,55+,TOY/AUTM002/020,2
+Channel 4,4 Sales,2026-10-16,mobile_tablet,unknown,TOY/AUTM001/030,7
+Channel 4,4 Sales,2026-10-16,mobile_tablet,unknown,TOY/AUTM002/020,6
+Channel 4,4 Sales,2026-10-16,tv,16-34,TOY/AUTM001/030,201
+Channel 4,4 Sales,2026-10-16,tv,16-34,TOY/AUTM002/020,109
+Channel 4,4 Sales,2026-10-16,tv,35-54,TOY/AUTM001/030,124
+Channel 4,4 Sales,2026-10-16,tv,35-54,TOY/AUTM002/020,47
+Channel 4,4 Sales,2026-10-16,tv,55+,TOY/AUTM001/030,16
+Channel 4,4 Sales,2026-10-16,tv,55+,TOY/AUTM002/020,11
+Channel 4,4 Sales,2026-10-16,tv,unknown,TOY/AUTM001/030,30
+Channel 4,4 Sales,2026-10-16,tv,unknown,TOY/AUTM002/020,12
+Channel 4,4 Sales,2026-10-16,unknown,16-34,TOY/AUTM001/030,9
+Channel 4,4 Sales,2026-10-16,unknown,16-34,TOY/AUTM002/020,3
+Channel 4,4 Sales,2026-10-16,unknown,35-54,TOY/AUTM001/030,5
+Channel 4,4 Sales,2026-10-16,unknown,35-54,TOY/AUTM002/020,2
+Channel 4,4 Sales,2026-10-16,unknown,55+,TOY/AUTM001/030,2
+Channel 4,4 Sales,2026-10-17,desktop,16-34,TOY/AUTM001/030,61
+Channel 4,4 Sales,2026-10-17,desktop,16-34,TOY/AUTM002/020,30
+Channel 4,4 Sales,2026-10-17,desktop,35-54,TOY/AUTM001/030,11
+Channel 4,4 Sales,2026-10-17,desktop,35-54,TOY/AUTM002/020,12
+Channel 4,4 Sales,2026-10-17,desktop,55+,TOY/AUTM002/020,2
+Channel 4,4 Sales,2026-10-17,desktop,unknown,TOY/AUTM001/030,7
+Channel 4,4 Sales,2026-10-17,desktop,unknown,TOY/AUTM002/020,2
+Channel 4,4 Sales,2026-10-17,mobile_tablet,16-34,TOY/AUTM001/030,149
+Channel 4,4 Sales,2026-10-17,mobile_tablet,16-34,TOY/AUTM002/020,60
+Channel 4,4 Sales,2026-10-17,mobile_tablet,35-54,TOY/AUTM001/030,51
+Channel 4,4 Sales,2026-10-17,mobile_tablet,35-54,TOY/AUTM002/020,18
+Channel 4,4 Sales,2026-10-17,mobile_tablet,55+,TOY/AUTM001/030,6
+Channel 4,4 Sales,2026-10-17,mobile_tablet,55+,TOY/AUTM002/020,2
+Channel 4,4 Sales,2026-10-17,mobile_tablet,unknown,TOY/AUTM001/030,11
+Channel 4,4 Sales,2026-10-17,mobile_tablet,unknown,TOY/AUTM002/020,4
+Channel 4,4 Sales,2026-10-17,tv,16-34,TOY/AUTM001/030,282
+Channel 4,4 Sales,2026-10-17,tv,16-34,TOY/AUTM002/020,110
+Channel 4,4 Sales,2026-10-17,tv,35-54,TOY/AUTM001/030,161
+Channel 4,4 Sales,2026-10-17,tv,35-54,TOY/AUTM002/020,65
+Channel 4,4 Sales,2026-10-17,tv,55+,TOY/AUTM001/030,15
+Channel 4,4 Sales,2026-10-17,tv,55+,TOY/AUTM002/020,11
+Channel 4,4 Sales,2026-10-17,tv,unknown,TOY/AUTM001/030,29
+Channel 4,4 Sales,2026-10-17,tv,unknown,TOY/AUTM002/020,5
+Channel 4,4 Sales,2026-10-17,unknown,16-34,TOY/AUTM001/030,7
+Channel 4,4 Sales,2026-10-17,unknown,16-34,TOY/AUTM002/020,5
+Channel 4,4 Sales,2026-10-17,unknown,35-54,TOY/AUTM001/030,3
+Channel 4,4 Sales,2026-10-17,unknown,35-54,TOY/AUTM002/020,2
+Channel 4,4 Sales,2026-10-17,unknown,unknown,TOY/AUTM001/030,3
+Channel 4,4 Sales,2026-10-18,desktop,16-34,TOY/AUTM001/030,62
+Channel 4,4 Sales,2026-10-18,desktop,16-34,TOY/AUTM002/020,22
+Channel 4,4 Sales,2026-10-18,desktop,35-54,TOY/AUTM001/030,24
+Channel 4,4 Sales,2026-10-18,desktop,35-54,TOY/AUTM002/020,9
+Channel 4,4 Sales,2026-10-18,desktop,55+,TOY/AUTM001/030,2
+Channel 4,4 Sales,2026-10-18,desktop,55+,TOY/AUTM002/020,1
+Channel 4,4 Sales,2026-10-18,desktop,unknown,TOY/AUTM001/030,9
+Channel 4,4 Sales,2026-10-18,mobile_tablet,16-34,TOY/AUTM001/030,179
+Channel 4,4 Sales,2026-10-18,mobile_tablet,16-34,TOY/AUTM002/020,66
+Channel 4,4 Sales,2026-10-18,mobile_tablet,35-54,TOY/AUTM001/030,52
+Channel 4,4 Sales,2026-10-18,mobile_tablet,35-54,TOY/AUTM002/020,15
+Channel 4,4 Sales,2026-10-18,mobile_tablet,55+,TOY/AUTM001/030,8
+Channel 4,4 Sales,2026-10-18,mobile_tablet,55+,TOY/AUTM002/020,1
+Channel 4,4 Sales,2026-10-18,mobile_tablet,unknown,TOY/AUTM001/030,10
+Channel 4,4 Sales,2026-10-18,mobile_tablet,unknown,TOY/AUTM002/020,6
+Channel 4,4 Sales,2026-10-18,tv,16-34,TOY/AUTM001/030,250
+Channel 4,4 Sales,2026-10-18,tv,16-34,TOY/AUTM002/020,102
+Channel 4,4 Sales,2026-10-18,tv,35-54,TOY/AUTM001/030,152
+Channel 4,4 Sales,2026-10-18,tv,35-54,TOY/AUTM002/020,83
+Channel 4,4 Sales,2026-10-18,tv,55+,TOY/AUTM001/030,20
+Channel 4,4 Sales,2026-10-18,tv,55+,TOY/AUTM002/020,10
+Channel 4,4 Sales,2026-10-18,tv,unknown,TOY/AUTM001/030,30
+Channel 4,4 Sales,2026-10-18,tv,unknown,TOY/AUTM002/020,11
+Channel 4,4 Sales,2026-10-18,unknown,16-34,TOY/AUTM001/030,10
+Channel 4,4 Sales,2026-10-18,unknown,16-34,TOY/AUTM002/020,3
+Channel 4,4 Sales,2026-10-18,unknown,35-54,TOY/AUTM001/030,1
+Channel 4,4 Sales,2026-10-18,unknown,35-54,TOY/AUTM002/020,1
+Channel 4,4 Sales,2026-10-18,unknown,unknown,TOY/AUTM001/030,1
+Channel 4,4 Sales,2026-10-19,desktop,16-34,TOY/AUTM001/030,51
+Channel 4,4 Sales,2026-10-19,desktop,16-34,TOY/AUTM002/020,17
+Channel 4,4 Sales,2026-10-19,desktop,35-54,TOY/AUTM001/030,15
+Channel 4,4 Sales,2026-10-19,desktop,35-54,TOY/AUTM002/020,9
+Channel 4,4 Sales,2026-10-19,desktop,55+,TOY/AUTM001/030,2
+Channel 4,4 Sales,2026-10-19,desktop,unknown,TOY/AUTM001/030,4
+Channel 4,4 Sales,2026-10-19,desktop,unknown,TOY/AUTM002/020,1
+Channel 4,4 Sales,2026-10-19,mobile_tablet,16-34,TOY/AUTM001/030,116
+Channel 4,4 Sales,2026-10-19,mobile_tablet,16-34,TOY/AUTM002/020,51
+Channel 4,4 Sales,2026-10-19,mobile_tablet,35-54,TOY/AUTM001/030,46
+Channel 4,4 Sales,2026-10-19,mobile_tablet,35-54,TOY/AUTM002/020,15
+Channel 4,4 Sales,2026-10-19,mobile_tablet,55+,TOY/AUTM001/030,3
+Channel 4,4 Sales,2026-10-19,mobile_tablet,55+,TOY/AUTM002/020,3
+Channel 4,4 Sales,2026-10-19,mobile_tablet,unknown,TOY/AUTM001/030,14
+Channel 4,4 Sales,2026-10-19,mobile_tablet,unknown,TOY/AUTM002/020,4
+Channel 4,4 Sales,2026-10-19,tv,16-34,TOY/AUTM001/030,224
+Channel 4,4 Sales,2026-10-19,tv,16-34,TOY/AUTM002/020,93
+Channel 4,4 Sales,2026-10-19,tv,35-54,TOY/AUTM001/030,133
+Channel 4,4 Sales,2026-10-19,tv,35-54,TOY/AUTM002/020,57
+Channel 4,4 Sales,2026-10-19,tv,55+,TOY/AUTM001/030,14
+Channel 4,4 Sales,2026-10-19,tv,55+,TOY/AUTM002/020,9
+Channel 4,4 Sales,2026-10-19,tv,unknown,TOY/AUTM001/030,25
+Channel 4,4 Sales,2026-10-19,tv,unknown,TOY/AUTM002/020,19
+Channel 4,4 Sales,2026-10-19,unknown,16-34,TOY/AUTM001/030,3
+Channel 4,4 Sales,2026-10-19,unknown,16-34,TOY/AUTM002/020,3
+Channel 4,4 Sales,2026-10-19,unknown,35-54,TOY/AUTM001/030,3
+Channel 4,4 Sales,2026-10-19,unknown,35-54,TOY/AUTM002/020,1
+Channel 4,4 Sales,2026-10-19,unknown,55+,TOY/AUTM001/030,1
+Channel 4,4 Sales,2026-10-19,unknown,unknown,TOY/AUTM002/020,1
+Channel 4,4 Sales,2026-10-20,desktop,16-34,TOY/AUTM001/030,46
+Channel 4,4 Sales,2026-10-20,desktop,16-34,TOY/AUTM002/020,11
+Channel 4,4 Sales,2026-10-20,desktop,35-54,TOY/AUTM001/030,16
+Channel 4,4 Sales,2026-10-20,desktop,35-54,TOY/AUTM002/020,4
+Channel 4,4 Sales,2026-10-20,desktop,55+,TOY/AUTM001/030,2
+Channel 4,4 Sales,2026-10-20,desktop,55+,TOY/AUTM002/020,3
+Channel 4,4 Sales,2026-10-20,desktop,unknown,TOY/AUTM001/030,7
+Channel 4,4 Sales,2026-10-20,desktop,unknown,TOY/AUTM002/020,1
+Channel 4,4 Sales,2026-10-20,mobile_tablet,16-34,TOY/AUTM001/030,109
+Channel 4,4 Sales,2026-10-20,mobile_tablet,16-34,TOY/AUTM002/020,48
+Channel 4,4 Sales,2026-10-20,mobile_tablet,35-54,TOY/AUTM001/030,31
+Channel 4,4 Sales,2026-10-20,mobile_tablet,35-54,TOY/AUTM002/020,20
+Channel 4,4 Sales,2026-10-20,mobile_tablet,55+,TOY/AUTM001/030,10
+Channel 4,4 Sales,2026-10-20,mobile_tablet,55+,TOY/AUTM002/020,1
+Channel 4,4 Sales,2026-10-20,mobile_tablet,unknown,TOY/AUTM001/030,15
+Channel 4,4 Sales,2026-10-20,mobile_tablet,unknown,TOY/AUTM002/020,6
+Channel 4,4 Sales,2026-10-20,tv,16-34,TOY/AUTM001/030,220
+Channel 4,4 Sales,2026-10-20,tv,16-34,TOY/AUTM002/020,94
+Channel 4,4 Sales,2026-10-20,tv,35-54,TOY/AUTM001/030,111
+Channel 4,4 Sales,2026-10-20,tv,35-54,TOY/AUTM002/020,69
+Channel 4,4 Sales,2026-10-20,tv,55+,TOY/AUTM001/030,21
+Channel 4,4 Sales,2026-10-20,tv,55+,TOY/AUTM002/020,6
+Channel 4,4 Sales,2026-10-20,tv,unknown,TOY/AUTM001/030,25
+Channel 4,4 Sales,2026-10-20,tv,unknown,TOY/AUTM002/020,9
+Channel 4,4 Sales,2026-10-20,unknown,16-34,TOY/AUTM001/030,9
+Channel 4,4 Sales,2026-10-20,unknown,35-54,TOY/AUTM001/030,5
+Channel 4,4 Sales,2026-10-20,unknown,35-54,TOY/AUTM002/020,1
+Channel 4,4 Sales,2026-10-20,unknown,55+,TOY/AUTM001/030,2
+Channel 4,4 Sales,2026-10-20,unknown,55+,TOY/AUTM002/020,1
+Channel 4,4 Sales,2026-10-21,desktop,16-34,TOY/AUTM001/030,65
+Channel 4,4 Sales,2026-10-21,desktop,16-34,TOY/AUTM002/020,17
+Channel 4,4 Sales,2026-10-21,desktop,35-54,TOY/AUTM001/030,13
+Channel 4,4 Sales,2026-10-21,desktop,35-54,TOY/AUTM002/020,9
+Channel 4,4 Sales,2026-10-21,desktop,55+,TOY/AUTM001/030,1
+Channel 4,4 Sales,2026-10-21,desktop,55+,TOY/AUTM002/020,1
+Channel 4,4 Sales,2026-10-21,desktop,unknown,TOY/AUTM001/030,5
+Channel 4,4 Sales,2026-10-21,desktop,unknown,TOY/AUTM002/020,2
+Channel 4,4 Sales,2026-10-21,mobile_tablet,16-34,TOY/AUTM001/030,130
+Channel 4,4 Sales,2026-10-21,mobile_tablet,16-34,TOY/AUTM002/020,56
+Channel 4,4 Sales,2026-10-21,mobile_tablet,35-54,TOY/AUTM001/030,37
+Channel 4,4 Sales,2026-10-21,mobile_tablet,35-54,TOY/AUTM002/020,16
+Channel 4,4 Sales,2026-10-21,mobile_tablet,55+,TOY/AUTM001/030,11
+Channel 4,4 Sales,2026-10-21,mobile_tablet,55+,TOY/AUTM002/020,1
+Channel 4,4 Sales,2026-10-21,mobile_tablet,unknown,TOY/AUTM001/030,4
+Channel 4,4 Sales,2026-10-21,mobile_tablet,unknown,TOY/AUTM002/020,4
+Channel 4,4 Sales,2026-10-21,tv,16-34,TOY/AUTM001/030,223
+Channel 4,4 Sales,2026-10-21,tv,16-34,TOY/AUTM002/020,91
+Channel 4,4 Sales,2026-10-21,tv,35-54,TOY/AUTM001/030,122
+Channel 4,4 Sales,2026-10-21,tv,35-54,TOY/AUTM002/020,50
+Channel 4,4 Sales,2026-10-21,tv,55+,TOY/AUTM001/030,19
+Channel 4,4 Sales,2026-10-21,tv,55+,TOY/AUTM002/020,11
+Channel 4,4 Sales,2026-10-21,tv,unknown,TOY/AUTM001/030,25
+Channel 4,4 Sales,2026-10-21,tv,unknown,TOY/AUTM002/020,10
+Channel 4,4 Sales,2026-10-21,unknown,16-34,TOY/AUTM001/030,3
+Channel 4,4 Sales,2026-10-21,unknown,16-34,TOY/AUTM002/020,5
+Channel 4,4 Sales,2026-10-21,unknown,35-54,TOY/AUTM001/030,2
+Channel 4,4 Sales,2026-10-21,unknown,unknown,TOY/AUTM001/030,1
+Channel 4,4 Sales,2026-10-22,desktop,16-34,TOY/AUTM001/030,56
+Channel 4,4 Sales,2026-10-22,desktop,16-34,TOY/AUTM002/020,17
+Channel 4,4 Sales,2026-10-22,desktop,35-54,TOY/AUTM001/030,22
+Channel 4,4 Sales,2026-10-22,desktop,35-54,TOY/AUTM002/020,10
+Channel 4,4 Sales,2026-10-22,desktop,55+,TOY/AUTM001/030,2
+Channel 4,4 Sales,2026-10-22,desktop,55+,TOY/AUTM002/020,2
+Channel 4,4 Sales,2026-10-22,desktop,unknown,TOY/AUTM001/030,7
+Channel 4,4 Sales,2026-10-22,desktop,unknown,TOY/AUTM002/020,5
+Channel 4,4 Sales,2026-10-22,mobile_tablet,16-34,TOY/AUTM001/030,131
+Channel 4,4 Sales,2026-10-22,mobile_tablet,16-34,TOY/AUTM002/020,47
+Channel 4,4 Sales,2026-10-22,mobile_tablet,35-54,TOY/AUTM001/030,34
+Channel 4,4 Sales,2026-10-22,mobile_tablet,35-54,TOY/AUTM002/020,23
+Channel 4,4 Sales,2026-10-22,mobile_tablet,55+,TOY/AUTM001/030,5
+Channel 4,4 Sales,2026-10-22,mobile_tablet,unknown,TOY/AUTM001/030,18
+Channel 4,4 Sales,2026-10-22,mobile_tablet,unknown,TOY/AUTM002/020,6
+Channel 4,4 Sales,2026-10-22,tv,16-34,TOY/AUTM001/030,223
+Channel 4,4 Sales,2026-10-22,tv,16-34,TOY/AUTM002/020,83
+Channel 4,4 Sales,2026-10-22,tv,35-54,TOY/AUTM001/030,121
+Channel 4,4 Sales,2026-10-22,tv,35-54,TOY/AUTM002/020,58
+Channel 4,4 Sales,2026-10-22,tv,55+,TOY/AUTM001/030,24
+Channel 4,4 Sales,2026-10-22,tv,55+,TOY/AUTM002/020,6
+Channel 4,4 Sales,2026-10-22,tv,unknown,TOY/AUTM001/030,19
+Channel 4,4 Sales,2026-10-22,tv,unknown,TOY/AUTM002/020,8
+Channel 4,4 Sales,2026-10-22,unknown,16-34,TOY/AUTM001/030,10
+Channel 4,4 Sales,2026-10-22,unknown,16-34,TOY/AUTM002/020,2
+Channel 4,4 Sales,2026-10-22,unknown,35-54,TOY/AUTM001/030,5
+Channel 4,4 Sales,2026-10-22,unknown,35-54,TOY/AUTM002/020,1
+Channel 4,4 Sales,2026-10-22,unknown,unknown,TOY/AUTM002/020,1
+Channel 4,4 Sales,2026-10-23,desktop,16-34,TOY/AUTM001/030,56
+Channel 4,4 Sales,2026-10-23,desktop,16-34,TOY/AUTM002/020,20
+Channel 4,4 Sales,2026-10-23,desktop,35-54,TOY/AUTM001/030,19
+Channel 4,4 Sales,2026-10-23,desktop,35-54,TOY/AUTM002/020,13
+Channel 4,4 Sales,2026-10-23,desktop,55+,TOY/AUTM001/030,3
+Channel 4,4 Sales,2026-10-23,desktop,55+,TOY/AUTM002/020,3
+Channel 4,4 Sales,2026-10-23,desktop,unknown,TOY/AUTM001/030,5
+Channel 4,4 Sales,2026-10-23,desktop,unknown,TOY/AUTM002/020,1
+Channel 4,4 Sales,2026-10-23,mobile_tablet,16-34,TOY/AUTM001/030,134
+Channel 4,4 Sales,2026-10-23,mobile_tablet,16-34,TOY/AUTM002/020,58
+Channel 4,4 Sales,2026-10-23,mobile_tablet,35-54,TOY/AUTM001/030,29
+Channel 4,4 Sales,2026-10-23,mobile_tablet,35-54,TOY/AUTM002/020,23
+Channel 4,4 Sales,2026-10-23,mobile_tablet,55+,TOY/AUTM001/030,3
+Channel 4,4 Sales,2026-10-23,mobile_tablet,55+,TOY/AUTM002/020,2
+Channel 4,4 Sales,2026-10-23,mobile_tablet,unknown,TOY/AUTM001/030,14
+Channel 4,4 Sales,2026-10-23,mobile_tablet,unknown,TOY/AUTM002/020,2
+Channel 4,4 Sales,2026-10-23,tv,16-34,TOY/AUTM001/030,218
+Channel 4,4 Sales,2026-10-23,tv,16-34,TOY/AUTM002/020,93
+Channel 4,4 Sales,2026-10-23,tv,35-54,TOY/AUTM001/030,158
+Channel 4,4 Sales,2026-10-23,tv,35-54,TOY/AUTM002/020,49
+Channel 4,4 Sales,2026-10-23,tv,55+,TOY/AUTM001/030,18
+Channel 4,4 Sales,2026-10-23,tv,55+,TOY/AUTM002/020,15
+Channel 4,4 Sales,2026-10-23,tv,unknown,TOY/AUTM001/030,23
+Channel 4,4 Sales,2026-10-23,tv,unknown,TOY/AUTM002/020,8
+Channel 4,4 Sales,2026-10-23,unknown,16-34,TOY/AUTM001/030,5
+Channel 4,4 Sales,2026-10-23,unknown,16-34,TOY/AUTM002/020,1
+Channel 4,4 Sales,2026-10-23,unknown,35-54,TOY/AUTM001/030,4
+Channel 4,4 Sales,2026-10-24,desktop,16-34,TOY/AUTM001/030,67
+Channel 4,4 Sales,2026-10-24,desktop,16-34,TOY/AUTM002/020,28
+Channel 4,4 Sales,2026-10-24,desktop,35-54,TOY/AUTM001/030,15
+Channel 4,4 Sales,2026-10-24,desktop,35-54,TOY/AUTM002/020,9
+Channel 4,4 Sales,2026-10-24,desktop,55+,TOY/AUTM001/030,2
+Channel 4,4 Sales,2026-10-24,desktop,55+,TOY/AUTM002/020,1
+Channel 4,4 Sales,2026-10-24,desktop,unknown,TOY/AUTM001/030,7
+Channel 4,4 Sales,2026-10-24,desktop,unknown,TOY/AUTM002/020,3
+Channel 4,4 Sales,2026-10-24,mobile_tablet,16-34,TOY/AUTM001/030,159
+Channel 4,4 Sales,2026-10-24,mobile_tablet,16-34,TOY/AUTM002/020,69
+Channel 4,4 Sales,2026-10-24,mobile_tablet,35-54,TOY/AUTM001/030,57
+Channel 4,4 Sales,2026-10-24,mobile_tablet,35-54,TOY/AUTM002/020,22
+Channel 4,4 Sales,2026-10-24,mobile_tablet,55+,TOY/AUTM001/030,9
+Channel 4,4 Sales,2026-10-24,mobile_tablet,55+,TOY/AUTM002/020,1
+Channel 4,4 Sales,2026-10-24,mobile_tablet,unknown,TOY/AUTM001/030,9
+Channel 4,4 Sales,2026-10-24,mobile_tablet,unknown,TOY/AUTM002/020,6
+Channel 4,4 Sales,2026-10-24,tv,16-34,TOY/AUTM001/030,268
+Channel 4,4 Sales,2026-10-24,tv,16-34,TOY/AUTM002/020,134
+Channel 4,4 Sales,2026-10-24,tv,35-54,TOY/AUTM001/030,167
+Channel 4,4 Sales,2026-10-24,tv,35-54,TOY/AUTM002/020,83
+Channel 4,4 Sales,2026-10-24,tv,55+,TOY/AUTM001/030,28
+Channel 4,4 Sales,2026-10-24,tv,55+,TOY/AUTM002/020,8
+Channel 4,4 Sales,2026-10-24,tv,unknown,TOY/AUTM001/030,32
+Channel 4,4 Sales,2026-10-24,tv,unknown,TOY/AUTM002/020,14
+Channel 4,4 Sales,2026-10-24,unknown,16-34,TOY/AUTM001/030,11
+Channel 4,4 Sales,2026-10-24,unknown,16-34,TOY/AUTM002/020,4
+Channel 4,4 Sales,2026-10-24,unknown,35-54,TOY/AUTM001/030,4
+Channel 4,4 Sales,2026-10-24,unknown,35-54,TOY/AUTM002/020,2
+Channel 4,4 Sales,2026-10-24,unknown,55+,TOY/AUTM001/030,1
+Channel 4,4 Sales,2026-10-24,unknown,unknown,TOY/AUTM002/020,1
+Channel 4,4 Sales,2026-10-25,desktop,16-34,TOY/AUTM001/030,66
+Channel 4,4 Sales,2026-10-25,desktop,16-34,TOY/AUTM002/020,34
+Channel 4,4 Sales,2026-10-25,desktop,35-54,TOY/AUTM001/030,18
+Channel 4,4 Sales,2026-10-25,desktop,35-54,TOY/AUTM002/020,14
+Channel 4,4 Sales,2026-10-25,desktop,55+,TOY/AUTM001/030,3
+Channel 4,4 Sales,2026-10-25,desktop,55+,TOY/AUTM002/020,4
+Channel 4,4 Sales,2026-10-25,desktop,unknown,TOY/AUTM001/030,6
+Channel 4,4 Sales,2026-10-25,desktop,unknown,TOY/AUTM002/020,2
+Channel 4,4 Sales,2026-10-25,mobile_tablet,16-34,TOY/AUTM001/030,154
+Channel 4,4 Sales,2026-10-25,mobile_tablet,16-34,TOY/AUTM002/020,59
+Channel 4,4 Sales,2026-10-25,mobile_tablet,35-54,TOY/AUTM001/030,43
+Channel 4,4 Sales,2026-10-25,mobile_tablet,35-54,TOY/AUTM002/020,21
+Channel 4,4 Sales,2026-10-25,mobile_tablet,55+,TOY/AUTM001/030,8
+Channel 4,4 Sales,2026-10-25,mobile_tablet,55+,TOY/AUTM002/020,1
+Channel 4,4 Sales,2026-10-25,mobile_tablet,unknown,TOY/AUTM001/030,17
+Channel 4,4 Sales,2026-10-25,mobile_tablet,unknown,TOY/AUTM002/020,9
+Channel 4,4 Sales,2026-10-25,tv,16-34,TOY/AUTM001/030,214
+Channel 4,4 Sales,2026-10-25,tv,16-34,TOY/AUTM002/020,138
+Channel 4,4 Sales,2026-10-25,tv,35-54,TOY/AUTM001/030,163
+Channel 4,4 Sales,2026-10-25,tv,35-54,TOY/AUTM002/020,55
+Channel 4,4 Sales,2026-10-25,tv,55+,TOY/AUTM001/030,15
+Channel 4,4 Sales,2026-10-25,tv,55+,TOY/AUTM002/020,10
+Channel 4,4 Sales,2026-10-25,tv,unknown,TOY/AUTM001/030,35
+Channel 4,4 Sales,2026-10-25,tv,unknown,TOY/AUTM002/020,12
+Channel 4,4 Sales,2026-10-25,unknown,16-34,TOY/AUTM001/030,12
+Channel 4,4 Sales,2026-10-25,unknown,16-34,TOY/AUTM002/020,3
+Channel 4,4 Sales,2026-10-25,unknown,35-54,TOY/AUTM001/030,9
+Channel 4,4 Sales,2026-10-25,unknown,35-54,TOY/AUTM002/020,4
+Channel 4,4 Sales,2026-10-25,unknown,55+,TOY/AUTM001/030,1
+Channel 4,4 Sales,2026-10-25,unknown,55+,TOY/AUTM002/020,1
+Channel 4,4 Sales,2026-10-25,unknown,unknown,TOY/AUTM001/030,2
+Channel 4,4 Sales,2026-10-25,unknown,unknown,TOY/AUTM002/020,2
+Channel 4,4 Sales,2026-10-26,desktop,16-34,TOY/AUTM001/030,47
+Channel 4,4 Sales,2026-10-26,desktop,16-34,TOY/AUTM002/020,21
+Channel 4,4 Sales,2026-10-26,desktop,35-54,TOY/AUTM001/030,16
+Channel 4,4 Sales,2026-10-26,desktop,35-54,TOY/AUTM002/020,11
+Channel 4,4 Sales,2026-10-26,desktop,55+,TOY/AUTM002/020,1
+Channel 4,4 Sales,2026-10-26,desktop,unknown,TOY/AUTM001/030,2
+Channel 4,4 Sales,2026-10-26,desktop,unknown,TOY/AUTM002/020,7
+Channel 4,4 Sales,2026-10-26,mobile_tablet,16-34,TOY/AUTM001/030,114
+Channel 4,4 Sales,2026-10-26,mobile_tablet,16-34,TOY/AUTM002/020,61
+Channel 4,4 Sales,2026-10-26,mobile_tablet,35-54,TOY/AUTM001/030,36
+Channel 4,4 Sales,2026-10-26,mobile_tablet,35-54,TOY/AUTM002/020,16
+Channel 4,4 Sales,2026-10-26,mobile_tablet,55+,TOY/AUTM001/030,5
+Channel 4,4 Sales,2026-10-26,mobile_tablet,55+,TOY/AUTM002/020,1
+Channel 4,4 Sales,2026-10-26,mobile_tablet,unknown,TOY/AUTM001/030,16
+Channel 4,4 Sales,2026-10-26,mobile_tablet,unknown,TOY/AUTM002/020,3
+Channel 4,4 Sales,2026-10-26,tv,16-34,TOY/AUTM001/030,261
+Channel 4,4 Sales,2026-10-26,tv,16-34,TOY/AUTM002/020,110
+Channel 4,4 Sales,2026-10-26,tv,35-54,TOY/AUTM001/030,118
+Channel 4,4 Sales,2026-10-26,tv,35-54,TOY/AUTM002/020,52
+Channel 4,4 Sales,2026-10-26,tv,55+,TOY/AUTM001/030,18
+Channel 4,4 Sales,2026-10-26,tv,55+,TOY/AUTM002/020,4
+Channel 4,4 Sales,2026-10-26,tv,unknown,TOY/AUTM001/030,21
+Channel 4,4 Sales,2026-10-26,tv,unknown,TOY/AUTM002/020,11
+Channel 4,4 Sales,2026-10-26,unknown,16-34,TOY/AUTM001/030,7
+Channel 4,4 Sales,2026-10-26,unknown,16-34,TOY/AUTM002/020,2
+Channel 4,4 Sales,2026-10-26,unknown,35-54,TOY/AUTM001/030,3
+Channel 4,4 Sales,2026-10-26,unknown,35-54,TOY/AUTM002/020,3
+Channel 4,4 Sales,2026-10-26,unknown,55+,TOY/AUTM001/030,1
+Channel 4,4 Sales,2026-10-26,unknown,unknown,TOY/AUTM001/030,2
+Channel 4,4 Sales,2026-10-27,desktop,16-34,TOY/AUTM001/030,54
+Channel 4,4 Sales,2026-10-27,desktop,16-34,TOY/AUTM002/020,21
+Channel 4,4 Sales,2026-10-27,desktop,35-54,TOY/AUTM001/030,16
+Channel 4,4 Sales,2026-10-27,desktop,35-54,TOY/AUTM002/020,4
+Channel 4,4 Sales,2026-10-27,desktop,unknown,TOY/AUTM001/030,6
+Channel 4,4 Sales,2026-10-27,desktop,unknown,TOY/AUTM002/020,5
+Channel 4,4 Sales,2026-10-27,mobile_tablet,16-34,TOY/AUTM001/030,113
+Channel 4,4 Sales,2026-10-27,mobile_tablet,16-34,TOY/AUTM002/020,49
+Channel 4,4 Sales,2026-10-27,mobile_tablet,35-54,TOY/AUTM001/030,43
+Channel 4,4 Sales,2026-10-27,mobile_tablet,35-54,TOY/AUTM002/020,23
+Channel 4,4 Sales,2026-10-27,mobile_tablet,55+,TOY/AUTM001/030,6
+Channel 4,4 Sales,2026-10-27,mobile_tablet,55+,TOY/AUTM002/020,3
+Channel 4,4 Sales,2026-10-27,mobile_tablet,unknown,TOY/AUTM001/030,6
+Channel 4,4 Sales,2026-10-27,mobile_tablet,unknown,TOY/AUTM002/020,6
+Channel 4,4 Sales,2026-10-27,tv,16-34,TOY/AUTM001/030,211
+Channel 4,4 Sales,2026-10-27,tv,16-34,TOY/AUTM002/020,103
+Channel 4,4 Sales,2026-10-27,tv,35-54,TOY/AUTM001/030,142
+Channel 4,4 Sales,2026-10-27,tv,35-54,TOY/AUTM002/020,63
+Channel 4,4 Sales,2026-10-27,tv,55+,TOY/AUTM001/030,14
+Channel 4,4 Sales,2026-10-27,tv,55+,TOY/AUTM002/020,9
+Channel 4,4 Sales,2026-10-27,tv,unknown,TOY/AUTM001/030,15
+Channel 4,4 Sales,2026-10-27,tv,unknown,TOY/AUTM002/020,12
+Channel 4,4 Sales,2026-10-27,unknown,16-34,TOY/AUTM001/030,4
+Channel 4,4 Sales,2026-10-27,unknown,16-34,TOY/AUTM002/020,4
+Channel 4,4 Sales,2026-10-27,unknown,35-54,TOY/AUTM001/030,5
+Channel 4,4 Sales,2026-10-27,unknown,35-54,TOY/AUTM002/020,3
+Channel 4,4 Sales,2026-10-27,unknown,55+,TOY/AUTM001/030,2
+Channel 4,4 Sales,2026-10-28,desktop,16-34,TOY/AUTM001/030,46
+Channel 4,4 Sales,2026-10-28,desktop,16-34,TOY/AUTM002/020,22
+Channel 4,4 Sales,2026-10-28,desktop,35-54,TOY/AUTM001/030,15
+Channel 4,4 Sales,2026-10-28,desktop,35-54,TOY/AUTM002/020,9
+Channel 4,4 Sales,2026-10-28,desktop,55+,TOY/AUTM001/030,2
+Channel 4,4 Sales,2026-10-28,desktop,unknown,TOY/AUTM001/030,4
+Channel 4,4 Sales,2026-10-28,desktop,unknown,TOY/AUTM002/020,2
+Channel 4,4 Sales,2026-10-28,mobile_tablet,16-34,TOY/AUTM001/030,120
+Channel 4,4 Sales,2026-10-28,mobile_tablet,16-34,TOY/AUTM002/020,47
+Channel 4,4 Sales,2026-10-28,mobile_tablet,35-54,TOY/AUTM001/030,43
+Channel 4,4 Sales,2026-10-28,mobile_tablet,35-54,TOY/AUTM002/020,10
+Channel 4,4 Sales,2026-10-28,mobile_tablet,55+,TOY/AUTM001/030,3
+Channel 4,4 Sales,2026-10-28,mobile_tablet,55+,TOY/AUTM002/020,3
+Channel 4,4 Sales,2026-10-28,mobile_tablet,unknown,TOY/AUTM001/030,6
+Channel 4,4 Sales,2026-10-28,mobile_tablet,unknown,TOY/AUTM002/020,4
+Channel 4,4 Sales,2026-10-28,tv,16-34,TOY/AUTM001/030,231
+Channel 4,4 Sales,2026-10-28,tv,16-34,TOY/AUTM002/020,112
+Channel 4,4 Sales,2026-10-28,tv,35-54,TOY/AUTM001/030,150
+Channel 4,4 Sales,2026-10-28,tv,35-54,TOY/AUTM002/020,40
+Channel 4,4 Sales,2026-10-28,tv,55+,TOY/AUTM001/030,16
+Channel 4,4 Sales,2026-10-28,tv,55+,TOY/AUTM002/020,3
+Channel 4,4 Sales,2026-10-28,tv,unknown,TOY/AUTM001/030,25
+Channel 4,4 Sales,2026-10-28,tv,unknown,TOY/AUTM002/020,8
+Channel 4,4 Sales,2026-10-28,unknown,16-34,TOY/AUTM001/030,8
+Channel 4,4 Sales,2026-10-28,unknown,16-34,TOY/AUTM002/020,2
+Channel 4,4 Sales,2026-10-28,unknown,35-54,TOY/AUTM001/030,2
+Channel 4,4 Sales,2026-10-28,unknown,55+,TOY/AUTM001/030,1
+Channel 4,4 Sales,2026-10-28,unknown,55+,TOY/AUTM002/020,1
+Channel 4,4 Sales,2026-10-28,unknown,unknown,TOY/AUTM001/030,2
+Channel 4,4 Sales,2026-10-28,unknown,unknown,TOY/AUTM002/020,1
+Channel 4,4 Sales,2026-10-29,desktop,16-34,TOY/AUTM001/030,45
+Channel 4,4 Sales,2026-10-29,desktop,16-34,TOY/AUTM002/020,17
+Channel 4,4 Sales,2026-10-29,desktop,35-54,TOY/AUTM001/030,17
+Channel 4,4 Sales,2026-10-29,desktop,35-54,TOY/AUTM002/020,8
+Channel 4,4 Sales,2026-10-29,desktop,55+,TOY/AUTM001/030,1
+Channel 4,4 Sales,2026-10-29,desktop,55+,TOY/AUTM002/020,1
+Channel 4,4 Sales,2026-10-29,desktop,unknown,TOY/AUTM001/030,2
+Channel 4,4 Sales,2026-10-29,desktop,unknown,TOY/AUTM002/020,2
+Channel 4,4 Sales,2026-10-29,mobile_tablet,16-34,TOY/AUTM001/030,129
+Channel 4,4 Sales,2026-10-29,mobile_tablet,16-34,TOY/AUTM002/020,51
+Channel 4,4 Sales,2026-10-29,mobile_tablet,35-54,TOY/AUTM001/030,41
+Channel 4,4 Sales,2026-10-29,mobile_tablet,35-54,TOY/AUTM002/020,26
+Channel 4,4 Sales,2026-10-29,mobile_tablet,55+,TOY/AUTM001/030,3
+Channel 4,4 Sales,2026-10-29,mobile_tablet,55+,TOY/AUTM002/020,4
+Channel 4,4 Sales,2026-10-29,mobile_tablet,unknown,TOY/AUTM001/030,12
+Channel 4,4 Sales,2026-10-29,mobile_tablet,unknown,TOY/AUTM002/020,6
+Channel 4,4 Sales,2026-10-29,tv,16-34,TOY/AUTM001/030,226
+Channel 4,4 Sales,2026-10-29,tv,16-34,TOY/AUTM002/020,87
+Channel 4,4 Sales,2026-10-29,tv,35-54,TOY/AUTM001/030,118
+Channel 4,4 Sales,2026-10-29,tv,35-54,TOY/AUTM002/020,66
+Channel 4,4 Sales,2026-10-29,tv,55+,TOY/AUTM001/030,17
+Channel 4,4 Sales,2026-10-29,tv,55+,TOY/AUTM002/020,7
+Channel 4,4 Sales,2026-10-29,tv,unknown,TOY/AUTM001/030,30
+Channel 4,4 Sales,2026-10-29,tv,unknown,TOY/AUTM002/020,7
+Channel 4,4 Sales,2026-10-29,unknown,16-34,TOY/AUTM001/030,3
+Channel 4,4 Sales,2026-10-29,unknown,16-34,TOY/AUTM002/020,5
+Channel 4,4 Sales,2026-10-29,unknown,35-54,TOY/AUTM001/030,4
+Channel 4,4 Sales,2026-10-29,unknown,35-54,TOY/AUTM002/020,1
+Channel 4,4 Sales,2026-10-29,unknown,55+,TOY/AUTM002/020,1
+Channel 4,4 Sales,2026-10-29,unknown,unknown,TOY/AUTM001/030,1
+Channel 4,4 Sales,2026-10-30,desktop,16-34,TOY/AUTM001/030,51
+Channel 4,4 Sales,2026-10-30,desktop,16-34,TOY/AUTM002/020,26
+Channel 4,4 Sales,2026-10-30,desktop,35-54,TOY/AUTM001/030,18
+Channel 4,4 Sales,2026-10-30,desktop,35-54,TOY/AUTM002/020,9
+Channel 4,4 Sales,2026-10-30,desktop,55+,TOY/AUTM001/030,3
+Channel 4,4 Sales,2026-10-30,desktop,unknown,TOY/AUTM001/030,2
+Channel 4,4 Sales,2026-10-30,desktop,unknown,TOY/AUTM002/020,1
+Channel 4,4 Sales,2026-10-30,mobile_tablet,16-34,TOY/AUTM001/030,123
+Channel 4,4 Sales,2026-10-30,mobile_tablet,16-34,TOY/AUTM002/020,58
+Channel 4,4 Sales,2026-10-30,mobile_tablet,35-54,TOY/AUTM001/030,33
+Channel 4,4 Sales,2026-10-30,mobile_tablet,35-54,TOY/AUTM002/020,22
+Channel 4,4 Sales,2026-10-30,mobile_tablet,55+,TOY/AUTM001/030,3
+Channel 4,4 Sales,2026-10-30,mobile_tablet,55+,TOY/AUTM002/020,2
+Channel 4,4 Sales,2026-10-30,mobile_tablet,unknown,TOY/AUTM001/030,12
+Channel 4,4 Sales,2026-10-30,mobile_tablet,unknown,TOY/AUTM002/020,7
+Channel 4,4 Sales,2026-10-30,tv,16-34,TOY/AUTM001/030,192
+Channel 4,4 Sales,2026-10-30,tv,16-34,TOY/AUTM002/020,92
+Channel 4,4 Sales,2026-10-30,tv,35-54,TOY/AUTM001/030,121
+Channel 4,4 Sales,2026-10-30,tv,35-54,TOY/AUTM002/020,48
+Channel 4,4 Sales,2026-10-30,tv,55+,TOY/AUTM001/030,15
+Channel 4,4 Sales,2026-10-30,tv,55+,TOY/AUTM002/020,7
+Channel 4,4 Sales,2026-10-30,tv,unknown,TOY/AUTM001/030,20
+Channel 4,4 Sales,2026-10-30,tv,unknown,TOY/AUTM002/020,10
+Channel 4,4 Sales,2026-10-30,unknown,16-34,TOY/AUTM001/030,8
+Channel 4,4 Sales,2026-10-30,unknown,16-34,TOY/AUTM002/020,3
+Channel 4,4 Sales,2026-10-30,unknown,35-54,TOY/AUTM001/030,6
+Channel 4,4 Sales,2026-10-30,unknown,unknown,TOY/AUTM001/030,1
+Channel 4,4 Sales,2026-10-31,desktop,16-34,TOY/AUTM001/030,79
+Channel 4,4 Sales,2026-10-31,desktop,16-34,TOY/AUTM002/020,20
+Channel 4,4 Sales,2026-10-31,desktop,35-54,TOY/AUTM001/030,26
+Channel 4,4 Sales,2026-10-31,desktop,35-54,TOY/AUTM002/020,7
+Channel 4,4 Sales,2026-10-31,desktop,55+,TOY/AUTM001/030,4
+Channel 4,4 Sales,2026-10-31,desktop,55+,TOY/AUTM002/020,2
+Channel 4,4 Sales,2026-10-31,desktop,unknown,TOY/AUTM001/030,4
+Channel 4,4 Sales,2026-10-31,mobile_tablet,16-34,TOY/AUTM001/030,136
+Channel 4,4 Sales,2026-10-31,mobile_tablet,16-34,TOY/AUTM002/020,54
+Channel 4,4 Sales,2026-10-31,mobile_tablet,35-54,TOY/AUTM001/030,34
+Channel 4,4 Sales,2026-10-31,mobile_tablet,35-54,TOY/AUTM002/020,23
+Channel 4,4 Sales,2026-10-31,mobile_tablet,55+,TOY/AUTM001/030,7
+Channel 4,4 Sales,2026-10-31,mobile_tablet,55+,TOY/AUTM002/020,4
+Channel 4,4 Sales,2026-10-31,mobile_tablet,unknown,TOY/AUTM001/030,14
+Channel 4,4 Sales,2026-10-31,mobile_tablet,unknown,TOY/AUTM002/020,10
+Channel 4,4 Sales,2026-10-31,tv,16-34,TOY/AUTM001/030,288
+Channel 4,4 Sales,2026-10-31,tv,16-34,TOY/AUTM002/020,124
+Channel 4,4 Sales,2026-10-31,tv,35-54,TOY/AUTM001/030,135
+Channel 4,4 Sales,2026-10-31,tv,35-54,TOY/AUTM002/020,70
+Channel 4,4 Sales,2026-10-31,tv,55+,TOY/AUTM001/030,23
+Channel 4,4 Sales,2026-10-31,tv,55+,TOY/AUTM002/020,6
+Channel 4,4 Sales,2026-10-31,tv,unknown,TOY/AUTM001/030,25
+Channel 4,4 Sales,2026-10-31,tv,unknown,TOY/AUTM002/020,11
+Channel 4,4 Sales,2026-10-31,unknown,16-34,TOY/AUTM001/030,8
+Channel 4,4 Sales,2026-10-31,unknown,16-34,TOY/AUTM002/020,6
+Channel 4,4 Sales,2026-10-31,unknown,35-54,TOY/AUTM001/030,4
+Channel 4,4 Sales,2026-10-31,unknown,35-54,TOY/AUTM002/020,2
+Channel 4,4 Sales,2026-11-01,desktop,16-34,TOY/AUTM001/030,58
+Channel 4,4 Sales,2026-11-01,desktop,16-34,TOY/AUTM002/020,27
+Channel 4,4 Sales,2026-11-01,desktop,35-54,TOY/AUTM001/030,34
+Channel 4,4 Sales,2026-11-01,desktop,35-54,TOY/AUTM002/020,4
+Channel 4,4 Sales,2026-11-01,desktop,55+,TOY/AUTM001/030,2
+Channel 4,4 Sales,2026-11-01,desktop,unknown,TOY/AUTM001/030,1
+Channel 4,4 Sales,2026-11-01,desktop,unknown,TOY/AUTM002/020,4
+Channel 4,4 Sales,2026-11-01,mobile_tablet,16-34,TOY/AUTM001/030,152
+Channel 4,4 Sales,2026-11-01,mobile_tablet,16-34,TOY/AUTM002/020,68
+Channel 4,4 Sales,2026-11-01,mobile_tablet,35-54,TOY/AUTM001/030,61
+Channel 4,4 Sales,2026-11-01,mobile_tablet,35-54,TOY/AUTM002/020,16
+Channel 4,4 Sales,2026-11-01,mobile_tablet,55+,TOY/AUTM001/030,8
+Channel 4,4 Sales,2026-11-01,mobile_tablet,unknown,TOY/AUTM001/030,15
+Channel 4,4 Sales,2026-11-01,tv,16-34,TOY/AUTM001/030,261
+Channel 4,4 Sales,2026-11-01,tv,16-34,TOY/AUTM002/020,124
+Channel 4,4 Sales,2026-11-01,tv,35-54,TOY/AUTM001/030,177
+Channel 4,4 Sales,2026-11-01,tv,35-54,TOY/AUTM002/020,76
+Channel 4,4 Sales,2026-11-01,tv,55+,TOY/AUTM001/030,17
+Channel 4,4 Sales,2026-11-01,tv,55+,TOY/AUTM002/020,6
+Channel 4,4 Sales,2026-11-01,tv,unknown,TOY/AUTM001/030,26
+Channel 4,4 Sales,2026-11-01,tv,unknown,TOY/AUTM002/020,15
+Channel 4,4 Sales,2026-11-01,unknown,16-34,TOY/AUTM001/030,5
+Channel 4,4 Sales,2026-11-01,unknown,16-34,TOY/AUTM002/020,5
+Channel 4,4 Sales,2026-11-01,unknown,35-54,TOY/AUTM001/030,4
+Channel 4,4 Sales,2026-11-01,unknown,35-54,TOY/AUTM002/020,2
+ITVX,ITV,2026-10-05,desktop,16-34,TOY/AUTM001/030,60
+ITVX,ITV,2026-10-05,desktop,16-34,TOY/AUTM002/020,28
+ITVX,ITV,2026-10-05,desktop,35-54,TOY/AUTM001/030,28
+ITVX,ITV,2026-10-05,desktop,35-54,TOY/AUTM002/020,15
+ITVX,ITV,2026-10-05,desktop,55+,TOY/AUTM001/030,4
+ITVX,ITV,2026-10-05,desktop,55+,TOY/AUTM002/020,4
+ITVX,ITV,2026-10-05,desktop,unknown,TOY/AUTM001/030,5
+ITVX,ITV,2026-10-05,mobile_tablet,16-34,TOY/AUTM001/030,162
+ITVX,ITV,2026-10-05,mobile_tablet,16-34,TOY/AUTM002/020,59
+ITVX,ITV,2026-10-05,mobile_tablet,35-54,TOY/AUTM001/030,68
+ITVX,ITV,2026-10-05,mobile_tablet,35-54,TOY/AUTM002/020,27
+ITVX,ITV,2026-10-05,mobile_tablet,55+,TOY/AUTM001/030,8
+ITVX,ITV,2026-10-05,mobile_tablet,55+,TOY/AUTM002/020,2
+ITVX,ITV,2026-10-05,mobile_tablet,unknown,TOY/AUTM001/030,9
+ITVX,ITV,2026-10-05,mobile_tablet,unknown,TOY/AUTM002/020,1
+ITVX,ITV,2026-10-05,tv,16-34,TOY/AUTM001/030,237
+ITVX,ITV,2026-10-05,tv,16-34,TOY/AUTM002/020,130
+ITVX,ITV,2026-10-05,tv,35-54,TOY/AUTM001/030,232
+ITVX,ITV,2026-10-05,tv,35-54,TOY/AUTM002/020,105
+ITVX,ITV,2026-10-05,tv,55+,TOY/AUTM001/030,52
+ITVX,ITV,2026-10-05,tv,55+,TOY/AUTM002/020,23
+ITVX,ITV,2026-10-05,tv,unknown,TOY/AUTM001/030,40
+ITVX,ITV,2026-10-05,tv,unknown,TOY/AUTM002/020,14
+ITVX,ITV,2026-10-05,unknown,16-34,TOY/AUTM001/030,11
+ITVX,ITV,2026-10-05,unknown,16-34,TOY/AUTM002/020,6
+ITVX,ITV,2026-10-05,unknown,35-54,TOY/AUTM001/030,11
+ITVX,ITV,2026-10-05,unknown,35-54,TOY/AUTM002/020,2
+ITVX,ITV,2026-10-05,unknown,55+,TOY/AUTM001/030,1
+ITVX,ITV,2026-10-05,unknown,55+,TOY/AUTM002/020,2
+ITVX,ITV,2026-10-05,unknown,unknown,TOY/AUTM001/030,4
+ITVX,ITV,2026-10-06,desktop,16-34,TOY/AUTM001/030,62
+ITVX,ITV,2026-10-06,desktop,16-34,TOY/AUTM002/020,23
+ITVX,ITV,2026-10-06,desktop,35-54,TOY/AUTM001/030,29
+ITVX,ITV,2026-10-06,desktop,35-54,TOY/AUTM002/020,15
+ITVX,ITV,2026-10-06,desktop,55+,TOY/AUTM001/030,5
+ITVX,ITV,2026-10-06,desktop,55+,TOY/AUTM002/020,3
+ITVX,ITV,2026-10-06,desktop,unknown,TOY/AUTM001/030,5
+ITVX,ITV,2026-10-06,desktop,unknown,TOY/AUTM002/020,2
+ITVX,ITV,2026-10-06,mobile_tablet,16-34,TOY/AUTM001/030,154
+ITVX,ITV,2026-10-06,mobile_tablet,16-34,TOY/AUTM002/020,64
+ITVX,ITV,2026-10-06,mobile_tablet,35-54,TOY/AUTM001/030,74
+ITVX,ITV,2026-10-06,mobile_tablet,35-54,TOY/AUTM002/020,32
+ITVX,ITV,2026-10-06,mobile_tablet,55+,TOY/AUTM001/030,12
+ITVX,ITV,2026-10-06,mobile_tablet,55+,TOY/AUTM002/020,1
+ITVX,ITV,2026-10-06,mobile_tablet,unknown,TOY/AUTM001/030,11
+ITVX,ITV,2026-10-06,mobile_tablet,unknown,TOY/AUTM002/020,6
+ITVX,ITV,2026-10-06,tv,16-34,TOY/AUTM001/030,267
+ITVX,ITV,2026-10-06,tv,16-34,TOY/AUTM002/020,96
+ITVX,ITV,2026-10-06,tv,35-54,TOY/AUTM001/030,216
+ITVX,ITV,2026-10-06,tv,35-54,TOY/AUTM002/020,102
+ITVX,ITV,2026-10-06,tv,55+,TOY/AUTM001/030,46
+ITVX,ITV,2026-10-06,tv,55+,TOY/AUTM002/020,23
+ITVX,ITV,2026-10-06,tv,unknown,TOY/AUTM001/030,42
+ITVX,ITV,2026-10-06,tv,unknown,TOY/AUTM002/020,15
+ITVX,ITV,2026-10-06,unknown,16-34,TOY/AUTM001/030,7
+ITVX,ITV,2026-10-06,unknown,16-34,TOY/AUTM002/020,4
+ITVX,ITV,2026-10-06,unknown,35-54,TOY/AUTM001/030,10
+ITVX,ITV,2026-10-06,unknown,35-54,TOY/AUTM002/020,6
+ITVX,ITV,2026-10-06,unknown,55+,TOY/AUTM001/030,1
+ITVX,ITV,2026-10-06,unknown,55+,TOY/AUTM002/020,2
+ITVX,ITV,2026-10-06,unknown,unknown,TOY/AUTM001/030,1
+ITVX,ITV,2026-10-07,desktop,16-34,TOY/AUTM001/030,68
+ITVX,ITV,2026-10-07,desktop,16-34,TOY/AUTM002/020,20
+ITVX,ITV,2026-10-07,desktop,35-54,TOY/AUTM001/030,27
+ITVX,ITV,2026-10-07,desktop,35-54,TOY/AUTM002/020,11
+ITVX,ITV,2026-10-07,desktop,55+,TOY/AUTM001/030,9
+ITVX,ITV,2026-10-07,desktop,55+,TOY/AUTM002/020,2
+ITVX,ITV,2026-10-07,desktop,unknown,TOY/AUTM001/030,8
+ITVX,ITV,2026-10-07,desktop,unknown,TOY/AUTM002/020,2
+ITVX,ITV,2026-10-07,mobile_tablet,16-34,TOY/AUTM001/030,126
+ITVX,ITV,2026-10-07,mobile_tablet,16-34,TOY/AUTM002/020,81
+ITVX,ITV,2026-10-07,mobile_tablet,35-54,TOY/AUTM001/030,86
+ITVX,ITV,2026-10-07,mobile_tablet,35-54,TOY/AUTM002/020,28
+ITVX,ITV,2026-10-07,mobile_tablet,55+,TOY/AUTM001/030,17
+ITVX,ITV,2026-10-07,mobile_tablet,55+,TOY/AUTM002/020,7
+ITVX,ITV,2026-10-07,mobile_tablet,unknown,TOY/AUTM001/030,7
+ITVX,ITV,2026-10-07,mobile_tablet,unknown,TOY/AUTM002/020,9
+ITVX,ITV,2026-10-07,tv,16-34,TOY/AUTM001/030,240
+ITVX,ITV,2026-10-07,tv,16-34,TOY/AUTM002/020,99
+ITVX,ITV,2026-10-07,tv,35-54,TOY/AUTM001/030,212
+ITVX,ITV,2026-10-07,tv,35-54,TOY/AUTM002/020,99
+ITVX,ITV,2026-10-07,tv,55+,TOY/AUTM001/030,55
+ITVX,ITV,2026-10-07,tv,55+,TOY/AUTM002/020,20
+ITVX,ITV,2026-10-07,tv,unknown,TOY/AUTM001/030,36
+ITVX,ITV,2026-10-07,tv,unknown,TOY/AUTM002/020,14
+ITVX,ITV,2026-10-07,unknown,16-34,TOY/AUTM001/030,10
+ITVX,ITV,2026-10-07,unknown,16-34,TOY/AUTM002/020,2
+ITVX,ITV,2026-10-07,unknown,35-54,TOY/AUTM001/030,8
+ITVX,ITV,2026-10-07,unknown,35-54,TOY/AUTM002/020,2
+ITVX,ITV,2026-10-07,unknown,55+,TOY/AUTM001/030,1
+ITVX,ITV,2026-10-08,desktop,16-34,TOY/AUTM001/030,56
+ITVX,ITV,2026-10-08,desktop,16-34,TOY/AUTM002/020,29
+ITVX,ITV,2026-10-08,desktop,35-54,TOY/AUTM001/030,33
+ITVX,ITV,2026-10-08,desktop,35-54,TOY/AUTM002/020,16
+ITVX,ITV,2026-10-08,desktop,55+,TOY/AUTM001/030,7
+ITVX,ITV,2026-10-08,desktop,55+,TOY/AUTM002/020,2
+ITVX,ITV,2026-10-08,desktop,unknown,TOY/AUTM001/030,4
+ITVX,ITV,2026-10-08,desktop,unknown,TOY/AUTM002/020,1
+ITVX,ITV,2026-10-08,mobile_tablet,16-34,TOY/AUTM001/030,144
+ITVX,ITV,2026-10-08,mobile_tablet,16-34,TOY/AUTM002/020,68
+ITVX,ITV,2026-10-08,mobile_tablet,35-54,TOY/AUTM001/030,79
+ITVX,ITV,2026-10-08,mobile_tablet,35-54,TOY/AUTM002/020,33
+ITVX,ITV,2026-10-08,mobile_tablet,55+,TOY/AUTM001/030,13
+ITVX,ITV,2026-10-08,mobile_tablet,55+,TOY/AUTM002/020,2
+ITVX,ITV,2026-10-08,mobile_tablet,unknown,TOY/AUTM001/030,15
+ITVX,ITV,2026-10-08,mobile_tablet,unknown,TOY/AUTM002/020,2
+ITVX,ITV,2026-10-08,tv,16-34,TOY/AUTM001/030,289
+ITVX,ITV,2026-10-08,tv,16-34,TOY/AUTM002/020,119
+ITVX,ITV,2026-10-08,tv,35-54,TOY/AUTM001/030,241
+ITVX,ITV,2026-10-08,tv,35-54,TOY/AUTM002/020,101
+ITVX,ITV,2026-10-08,tv,55+,TOY/AUTM001/030,45
+ITVX,ITV,2026-10-08,tv,55+,TOY/AUTM002/020,22
+ITVX,ITV,2026-10-08,tv,unknown,TOY/AUTM001/030,36
+ITVX,ITV,2026-10-08,tv,unknown,TOY/AUTM002/020,12
+ITVX,ITV,2026-10-08,unknown,16-34,TOY/AUTM001/030,10
+ITVX,ITV,2026-10-08,unknown,16-34,TOY/AUTM002/020,4
+ITVX,ITV,2026-10-08,unknown,35-54,TOY/AUTM001/030,6
+ITVX,ITV,2026-10-08,unknown,35-54,TOY/AUTM002/020,6
+ITVX,ITV,2026-10-08,unknown,55+,TOY/AUTM001/030,2
+ITVX,ITV,2026-10-08,unknown,unknown,TOY/AUTM001/030,2
+ITVX,ITV,2026-10-09,desktop,16-34,TOY/AUTM001/030,60
+ITVX,ITV,2026-10-09,desktop,16-34,TOY/AUTM002/020,25
+ITVX,ITV,2026-10-09,desktop,35-54,TOY/AUTM001/030,37
+ITVX,ITV,2026-10-09,desktop,35-54,TOY/AUTM002/020,14
+ITVX,ITV,2026-10-09,desktop,55+,TOY/AUTM001/030,2
+ITVX,ITV,2026-10-09,desktop,unknown,TOY/AUTM001/030,9
+ITVX,ITV,2026-10-09,desktop,unknown,TOY/AUTM002/020,4
+ITVX,ITV,2026-10-09,mobile_tablet,16-34,TOY/AUTM001/030,141
+ITVX,ITV,2026-10-09,mobile_tablet,16-34,TOY/AUTM002/020,51
+ITVX,ITV,2026-10-09,mobile_tablet,35-54,TOY/AUTM001/030,75
+ITVX,ITV,2026-10-09,mobile_tablet,35-54,TOY/AUTM002/020,24
+ITVX,ITV,2026-10-09,mobile_tablet,55+,TOY/AUTM001/030,9
+ITVX,ITV,2026-10-09,mobile_tablet,55+,TOY/AUTM002/020,5
+ITVX,ITV,2026-10-09,mobile_tablet,unknown,TOY/AUTM001/030,21
+ITVX,ITV,2026-10-09,mobile_tablet,unknown,TOY/AUTM002/020,5
+ITVX,ITV,2026-10-09,tv,16-34,TOY/AUTM001/030,249
+ITVX,ITV,2026-10-09,tv,16-34,TOY/AUTM002/020,117
+ITVX,ITV,2026-10-09,tv,35-54,TOY/AUTM001/030,252
+ITVX,ITV,2026-10-09,tv,35-54,TOY/AUTM002/020,107
+ITVX,ITV,2026-10-09,tv,55+,TOY/AUTM001/030,61
+ITVX,ITV,2026-10-09,tv,55+,TOY/AUTM002/020,21
+ITVX,ITV,2026-10-09,tv,unknown,TOY/AUTM001/030,32
+ITVX,ITV,2026-10-09,tv,unknown,TOY/AUTM002/020,15
+ITVX,ITV,2026-10-09,unknown,16-34,TOY/AUTM001/030,11
+ITVX,ITV,2026-10-09,unknown,16-34,TOY/AUTM002/020,3
+ITVX,ITV,2026-10-09,unknown,35-54,TOY/AUTM001/030,6
+ITVX,ITV,2026-10-09,unknown,35-54,TOY/AUTM002/020,2
+ITVX,ITV,2026-10-09,unknown,55+,TOY/AUTM001/030,2
+ITVX,ITV,2026-10-09,unknown,55+,TOY/AUTM002/020,1
+ITVX,ITV,2026-10-09,unknown,unknown,TOY/AUTM001/030,2
+ITVX,ITV,2026-10-09,unknown,unknown,TOY/AUTM002/020,1
+ITVX,ITV,2026-10-10,desktop,16-34,TOY/AUTM001/030,64
+ITVX,ITV,2026-10-10,desktop,16-34,TOY/AUTM002/020,30
+ITVX,ITV,2026-10-10,desktop,35-54,TOY/AUTM001/030,34
+ITVX,ITV,2026-10-10,desktop,35-54,TOY/AUTM002/020,17
+ITVX,ITV,2026-10-10,desktop,55+,TOY/AUTM001/030,7
+ITVX,ITV,2026-10-10,desktop,55+,TOY/AUTM002/020,1
+ITVX,ITV,2026-10-10,desktop,unknown,TOY/AUTM001/030,13
+ITVX,ITV,2026-10-10,desktop,unknown,TOY/AUTM002/020,2
+ITVX,ITV,2026-10-10,mobile_tablet,16-34,TOY/AUTM001/030,165
+ITVX,ITV,2026-10-10,mobile_tablet,16-34,TOY/AUTM002/020,72
+ITVX,ITV,2026-10-10,mobile_tablet,35-54,TOY/AUTM001/030,89
+ITVX,ITV,2026-10-10,mobile_tablet,35-54,TOY/AUTM002/020,25
+ITVX,ITV,2026-10-10,mobile_tablet,55+,TOY/AUTM001/030,15
+ITVX,ITV,2026-10-10,mobile_tablet,55+,TOY/AUTM002/020,9
+ITVX,ITV,2026-10-10,mobile_tablet,unknown,TOY/AUTM001/030,19
+ITVX,ITV,2026-10-10,mobile_tablet,unknown,TOY/AUTM002/020,5
+ITVX,ITV,2026-10-10,tv,16-34,TOY/AUTM001/030,308
+ITVX,ITV,2026-10-10,tv,16-34,TOY/AUTM002/020,126
+ITVX,ITV,2026-10-10,tv,35-54,TOY/AUTM001/030,291
+ITVX,ITV,2026-10-10,tv,35-54,TOY/AUTM002/020,143
+ITVX,ITV,2026-10-10,tv,55+,TOY/AUTM001/030,59
+ITVX,ITV,2026-10-10,tv,55+,TOY/AUTM002/020,21
+ITVX,ITV,2026-10-10,tv,unknown,TOY/AUTM001/030,52
+ITVX,ITV,2026-10-10,tv,unknown,TOY/AUTM002/020,13
+ITVX,ITV,2026-10-10,unknown,16-34,TOY/AUTM001/030,9
+ITVX,ITV,2026-10-10,unknown,16-34,TOY/AUTM002/020,4
+ITVX,ITV,2026-10-10,unknown,35-54,TOY/AUTM001/030,5
+ITVX,ITV,2026-10-10,unknown,35-54,TOY/AUTM002/020,2
+ITVX,ITV,2026-10-10,unknown,55+,TOY/AUTM001/030,1
+ITVX,ITV,2026-10-10,unknown,55+,TOY/AUTM002/020,1
+ITVX,ITV,2026-10-10,unknown,unknown,TOY/AUTM002/020,1
+ITVX,ITV,2026-10-11,desktop,16-34,TOY/AUTM001/030,81
+ITVX,ITV,2026-10-11,desktop,16-34,TOY/AUTM002/020,33
+ITVX,ITV,2026-10-11,desktop,35-54,TOY/AUTM001/030,34
+ITVX,ITV,2026-10-11,desktop,35-54,TOY/AUTM002/020,14
+ITVX,ITV,2026-10-11,desktop,55+,TOY/AUTM001/030,10
+ITVX,ITV,2026-10-11,desktop,55+,TOY/AUTM002/020,4
+ITVX,ITV,2026-10-11,desktop,unknown,TOY/AUTM001/030,11
+ITVX,ITV,2026-10-11,desktop,unknown,TOY/AUTM002/020,2
+ITVX,ITV,2026-10-11,mobile_tablet,16-34,TOY/AUTM001/030,157
+ITVX,ITV,2026-10-11,mobile_tablet,16-34,TOY/AUTM002/020,64
+ITVX,ITV,2026-10-11,mobile_tablet,35-54,TOY/AUTM001/030,106
+ITVX,ITV,2026-10-11,mobile_tablet,35-54,TOY/AUTM002/020,37
+ITVX,ITV,2026-10-11,mobile_tablet,55+,TOY/AUTM001/030,21
+ITVX,ITV,2026-10-11,mobile_tablet,55+,TOY/AUTM002/020,6
+ITVX,ITV,2026-10-11,mobile_tablet,unknown,TOY/AUTM001/030,14
+ITVX,ITV,2026-10-11,mobile_tablet,unknown,TOY/AUTM002/020,4
+ITVX,ITV,2026-10-11,tv,16-34,TOY/AUTM001/030,344
+ITVX,ITV,2026-10-11,tv,16-34,TOY/AUTM002/020,136
+ITVX,ITV,2026-10-11,tv,35-54,TOY/AUTM001/030,273
+ITVX,ITV,2026-10-11,tv,35-54,TOY/AUTM002/020,139
+ITVX,ITV,2026-10-11,tv,55+,TOY/AUTM001/030,61
+ITVX,ITV,2026-10-11,tv,55+,TOY/AUTM002/020,30
+ITVX,ITV,2026-10-11,tv,unknown,TOY/AUTM001/030,40
+ITVX,ITV,2026-10-11,tv,unknown,TOY/AUTM002/020,14
+ITVX,ITV,2026-10-11,unknown,16-34,TOY/AUTM001/030,11
+ITVX,ITV,2026-10-11,unknown,16-34,TOY/AUTM002/020,5
+ITVX,ITV,2026-10-11,unknown,35-54,TOY/AUTM001/030,8
+ITVX,ITV,2026-10-11,unknown,35-54,TOY/AUTM002/020,4
+ITVX,ITV,2026-10-11,unknown,unknown,TOY/AUTM001/030,2
+ITVX,ITV,2026-10-12,desktop,16-34,TOY/AUTM001/030,60
+ITVX,ITV,2026-10-12,desktop,16-34,TOY/AUTM002/020,23
+ITVX,ITV,2026-10-12,desktop,35-54,TOY/AUTM001/030,32
+ITVX,ITV,2026-10-12,desktop,35-54,TOY/AUTM002/020,8
+ITVX,ITV,2026-10-12,desktop,55+,TOY/AUTM001/030,4
+ITVX,ITV,2026-10-12,desktop,55+,TOY/AUTM002/020,3
+ITVX,ITV,2026-10-12,desktop,unknown,TOY/AUTM001/030,9
+ITVX,ITV,2026-10-12,desktop,unknown,TOY/AUTM002/020,2
+ITVX,ITV,2026-10-12,mobile_tablet,16-34,TOY/AUTM001/030,144
+ITVX,ITV,2026-10-12,mobile_tablet,16-34,TOY/AUTM002/020,59
+ITVX,ITV,2026-10-12,mobile_tablet,35-54,TOY/AUTM001/030,65
+ITVX,ITV,2026-10-12,mobile_tablet,35-54,TOY/AUTM002/020,31
+ITVX,ITV,2026-10-12,mobile_tablet,55+,TOY/AUTM001/030,11
+ITVX,ITV,2026-10-12,mobile_tablet,55+,TOY/AUTM002/020,8
+ITVX,ITV,2026-10-12,mobile_tablet,unknown,TOY/AUTM001/030,17
+ITVX,ITV,2026-10-12,mobile_tablet,unknown,TOY/AUTM002/020,8
+ITVX,ITV,2026-10-12,tv,16-34,TOY/AUTM001/030,258
+ITVX,ITV,2026-10-12,tv,16-34,TOY/AUTM002/020,101
+ITVX,ITV,2026-10-12,tv,35-54,TOY/AUTM001/030,217
+ITVX,ITV,2026-10-12,tv,35-54,TOY/AUTM002/020,104
+ITVX,ITV,2026-10-12,tv,55+,TOY/AUTM001/030,47
+ITVX,ITV,2026-10-12,tv,55+,TOY/AUTM002/020,19
+ITVX,ITV,2026-10-12,tv,unknown,TOY/AUTM001/030,32
+ITVX,ITV,2026-10-12,tv,unknown,TOY/AUTM002/020,12
+ITVX,ITV,2026-10-12,unknown,16-34,TOY/AUTM001/030,7
+ITVX,ITV,2026-10-12,unknown,16-34,TOY/AUTM002/020,3
+ITVX,ITV,2026-10-12,unknown,35-54,TOY/AUTM001/030,14
+ITVX,ITV,2026-10-12,unknown,35-54,TOY/AUTM002/020,3
+ITVX,ITV,2026-10-12,unknown,55+,TOY/AUTM001/030,2
+ITVX,ITV,2026-10-12,unknown,55+,TOY/AUTM002/020,1
+ITVX,ITV,2026-10-12,unknown,unknown,TOY/AUTM001/030,2
+ITVX,ITV,2026-10-12,unknown,unknown,TOY/AUTM002/020,1
+ITVX,ITV,2026-10-13,desktop,16-34,TOY/AUTM001/030,51
+ITVX,ITV,2026-10-13,desktop,16-34,TOY/AUTM002/020,20
+ITVX,ITV,2026-10-13,desktop,35-54,TOY/AUTM001/030,32
+ITVX,ITV,2026-10-13,desktop,35-54,TOY/AUTM002/020,13
+ITVX,ITV,2026-10-13,desktop,55+,TOY/AUTM001/030,8
+ITVX,ITV,2026-10-13,desktop,55+,TOY/AUTM002/020,1
+ITVX,ITV,2026-10-13,desktop,unknown,TOY/AUTM001/030,6
+ITVX,ITV,2026-10-13,desktop,unknown,TOY/AUTM002/020,2
+ITVX,ITV,2026-10-13,mobile_tablet,16-34,TOY/AUTM001/030,153
+ITVX,ITV,2026-10-13,mobile_tablet,16-34,TOY/AUTM002/020,57
+ITVX,ITV,2026-10-13,mobile_tablet,35-54,TOY/AUTM001/030,68
+ITVX,ITV,2026-10-13,mobile_tablet,35-54,TOY/AUTM002/020,33
+ITVX,ITV,2026-10-13,mobile_tablet,55+,TOY/AUTM001/030,16
+ITVX,ITV,2026-10-13,mobile_tablet,55+,TOY/AUTM002/020,7
+ITVX,ITV,2026-10-13,mobile_tablet,unknown,TOY/AUTM001/030,7
+ITVX,ITV,2026-10-13,mobile_tablet,unknown,TOY/AUTM002/020,5
+ITVX,ITV,2026-10-13,tv,16-34,TOY/AUTM001/030,274
+ITVX,ITV,2026-10-13,tv,16-34,TOY/AUTM002/020,113
+ITVX,ITV,2026-10-13,tv,35-54,TOY/AUTM001/030,238
+ITVX,ITV,2026-10-13,tv,35-54,TOY/AUTM002/020,102
+ITVX,ITV,2026-10-13,tv,55+,TOY/AUTM001/030,54
+ITVX,ITV,2026-10-13,tv,55+,TOY/AUTM002/020,20
+ITVX,ITV,2026-10-13,tv,unknown,TOY/AUTM001/030,36
+ITVX,ITV,2026-10-13,tv,unknown,TOY/AUTM002/020,16
+ITVX,ITV,2026-10-13,unknown,16-34,TOY/AUTM001/030,13
+ITVX,ITV,2026-10-13,unknown,16-34,TOY/AUTM002/020,5
+ITVX,ITV,2026-10-13,unknown,35-54,TOY/AUTM001/030,7
+ITVX,ITV,2026-10-13,unknown,35-54,TOY/AUTM002/020,2
+ITVX,ITV,2026-10-13,unknown,55+,TOY/AUTM001/030,3
+ITVX,ITV,2026-10-13,unknown,55+,TOY/AUTM002/020,1
+ITVX,ITV,2026-10-13,unknown,unknown,TOY/AUTM001/030,2
+ITVX,ITV,2026-10-14,desktop,16-34,TOY/AUTM001/030,59
+ITVX,ITV,2026-10-14,desktop,16-34,TOY/AUTM002/020,22
+ITVX,ITV,2026-10-14,desktop,35-54,TOY/AUTM001/030,28
+ITVX,ITV,2026-10-14,desktop,35-54,TOY/AUTM002/020,15
+ITVX,ITV,2026-10-14,desktop,55+,TOY/AUTM001/030,7
+ITVX,ITV,2026-10-14,desktop,55+,TOY/AUTM002/020,3
+ITVX,ITV,2026-10-14,desktop,unknown,TOY/AUTM001/030,8
+ITVX,ITV,2026-10-14,desktop,unknown,TOY/AUTM002/020,3
+ITVX,ITV,2026-10-14,mobile_tablet,16-34,TOY/AUTM001/030,138
+ITVX,ITV,2026-10-14,mobile_tablet,16-34,TOY/AUTM002/020,66
+ITVX,ITV,2026-10-14,mobile_tablet,35-54,TOY/AUTM001/030,73
+ITVX,ITV,2026-10-14,mobile_tablet,35-54,TOY/AUTM002/020,25
+ITVX,ITV,2026-10-14,mobile_tablet,55+,TOY/AUTM001/030,9
+ITVX,ITV,2026-10-14,mobile_tablet,55+,TOY/AUTM002/020,3
+ITVX,ITV,2026-10-14,mobile_tablet,unknown,TOY/AUTM001/030,11
+ITVX,ITV,2026-10-14,mobile_tablet,unknown,TOY/AUTM002/020,4
+ITVX,ITV,2026-10-14,tv,16-34,TOY/AUTM001/030,257
+ITVX,ITV,2026-10-14,tv,16-34,TOY/AUTM002/020,101
+ITVX,ITV,2026-10-14,tv,35-54,TOY/AUTM001/030,217
+ITVX,ITV,2026-10-14,tv,35-54,TOY/AUTM002/020,120
+ITVX,ITV,2026-10-14,tv,55+,TOY/AUTM001/030,46
+ITVX,ITV,2026-10-14,tv,55+,TOY/AUTM002/020,15
+ITVX,ITV,2026-10-14,tv,unknown,TOY/AUTM001/030,36
+ITVX,ITV,2026-10-14,tv,unknown,TOY/AUTM002/020,18
+ITVX,ITV,2026-10-14,unknown,16-34,TOY/AUTM001/030,10
+ITVX,ITV,2026-10-14,unknown,16-34,TOY/AUTM002/020,3
+ITVX,ITV,2026-10-14,unknown,35-54,TOY/AUTM001/030,5
+ITVX,ITV,2026-10-14,unknown,35-54,TOY/AUTM002/020,1
+ITVX,ITV,2026-10-14,unknown,55+,TOY/AUTM001/030,1
+ITVX,ITV,2026-10-14,unknown,unknown,TOY/AUTM001/030,2
+ITVX,ITV,2026-10-14,unknown,unknown,TOY/AUTM002/020,1
+ITVX,ITV,2026-10-15,desktop,16-34,TOY/AUTM001/030,65
+ITVX,ITV,2026-10-15,desktop,16-34,TOY/AUTM002/020,28
+ITVX,ITV,2026-10-15,desktop,35-54,TOY/AUTM001/030,38
+ITVX,ITV,2026-10-15,desktop,35-54,TOY/AUTM002/020,11
+ITVX,ITV,2026-10-15,desktop,55+,TOY/AUTM001/030,4
+ITVX,ITV,2026-10-15,desktop,55+,TOY/AUTM002/020,1
+ITVX,ITV,2026-10-15,desktop,unknown,TOY/AUTM001/030,10
+ITVX,ITV,2026-10-15,desktop,unknown,TOY/AUTM002/020,3
+ITVX,ITV,2026-10-15,mobile_tablet,16-34,TOY/AUTM001/030,145
+ITVX,ITV,2026-10-15,mobile_tablet,16-34,TOY/AUTM002/020,54
+ITVX,ITV,2026-10-15,mobile_tablet,35-54,TOY/AUTM001/030,73
+ITVX,ITV,2026-10-15,mobile_tablet,35-54,TOY/AUTM002/020,35
+ITVX,ITV,2026-10-15,mobile_tablet,55+,TOY/AUTM001/030,4
+ITVX,ITV,2026-10-15,mobile_tablet,55+,TOY/AUTM002/020,4
+ITVX,ITV,2026-10-15,mobile_tablet,unknown,TOY/AUTM001/030,11
+ITVX,ITV,2026-10-15,mobile_tablet,unknown,TOY/AUTM002/020,3
+ITVX,ITV,2026-10-15,tv,16-34,TOY/AUTM001/030,279
+ITVX,ITV,2026-10-15,tv,16-34,TOY/AUTM002/020,107
+ITVX,ITV,2026-10-15,tv,35-54,TOY/AUTM001/030,226
+ITVX,ITV,2026-10-15,tv,35-54,TOY/AUTM002/020,82
+ITVX,ITV,2026-10-15,tv,55+,TOY/AUTM001/030,45
+ITVX,ITV,2026-10-15,tv,55+,TOY/AUTM002/020,17
+ITVX,ITV,2026-10-15,tv,unknown,TOY/AUTM001/030,37
+ITVX,ITV,2026-10-15,tv,unknown,TOY/AUTM002/020,12
+ITVX,ITV,2026-10-15,unknown,16-34,TOY/AUTM001/030,6
+ITVX,ITV,2026-10-15,unknown,16-34,TOY/AUTM002/020,5
+ITVX,ITV,2026-10-15,unknown,35-54,TOY/AUTM001/030,7
+ITVX,ITV,2026-10-15,unknown,35-54,TOY/AUTM002/020,2
+ITVX,ITV,2026-10-15,unknown,55+,TOY/AUTM001/030,2
+ITVX,ITV,2026-10-15,unknown,55+,TOY/AUTM002/020,2
+ITVX,ITV,2026-10-16,desktop,16-34,TOY/AUTM001/030,75
+ITVX,ITV,2026-10-16,desktop,16-34,TOY/AUTM002/020,30
+ITVX,ITV,2026-10-16,desktop,35-54,TOY/AUTM001/030,38
+ITVX,ITV,2026-10-16,desktop,35-54,TOY/AUTM002/020,12
+ITVX,ITV,2026-10-16,desktop,55+,TOY/AUTM001/030,7
+ITVX,ITV,2026-10-16,desktop,unknown,TOY/AUTM001/030,11
+ITVX,ITV,2026-10-16,desktop,unknown,TOY/AUTM002/020,1
+ITVX,ITV,2026-10-16,mobile_tablet,16-34,TOY/AUTM001/030,128
+ITVX,ITV,2026-10-16,mobile_tablet,16-34,TOY/AUTM002/020,53
+ITVX,ITV,2026-10-16,mobile_tablet,35-54,TOY/AUTM001/030,70
+ITVX,ITV,2026-10-16,mobile_tablet,35-54,TOY/AUTM002/020,32
+ITVX,ITV,2026-10-16,mobile_tablet,55+,TOY/AUTM001/030,6
+ITVX,ITV,2026-10-16,mobile_tablet,55+,TOY/AUTM002/020,6
+ITVX,ITV,2026-10-16,mobile_tablet,unknown,TOY/AUTM001/030,12
+ITVX,ITV,2026-10-16,mobile_tablet,unknown,TOY/AUTM002/020,6
+ITVX,ITV,2026-10-16,tv,16-34,TOY/AUTM001/030,248
+ITVX,ITV,2026-10-16,tv,16-34,TOY/AUTM002/020,119
+ITVX,ITV,2026-10-16,tv,35-54,TOY/AUTM001/030,233
+ITVX,ITV,2026-10-16,tv,35-54,TOY/AUTM002/020,98
+ITVX,ITV,2026-10-16,tv,55+,TOY/AUTM001/030,39
+ITVX,ITV,2026-10-16,tv,55+,TOY/AUTM002/020,22
+ITVX,ITV,2026-10-16,tv,unknown,TOY/AUTM001/030,27
+ITVX,ITV,2026-10-16,tv,unknown,TOY/AUTM002/020,11
+ITVX,ITV,2026-10-16,unknown,16-34,TOY/AUTM001/030,13
+ITVX,ITV,2026-10-16,unknown,16-34,TOY/AUTM002/020,3
+ITVX,ITV,2026-10-16,unknown,35-54,TOY/AUTM001/030,7
+ITVX,ITV,2026-10-16,unknown,35-54,TOY/AUTM002/020,3
+ITVX,ITV,2026-10-16,unknown,55+,TOY/AUTM001/030,2
+ITVX,ITV,2026-10-16,unknown,55+,TOY/AUTM002/020,1
+ITVX,ITV,2026-10-16,unknown,unknown,TOY/AUTM001/030,1
+ITVX,ITV,2026-10-16,unknown,unknown,TOY/AUTM002/020,1
+ITVX,ITV,2026-10-17,desktop,16-34,TOY/AUTM001/030,65
+ITVX,ITV,2026-10-17,desktop,16-34,TOY/AUTM002/020,40
+ITVX,ITV,2026-10-17,desktop,35-54,TOY/AUTM001/030,38
+ITVX,ITV,2026-10-17,desktop,35-54,TOY/AUTM002/020,14
+ITVX,ITV,2026-10-17,desktop,55+,TOY/AUTM001/030,9
+ITVX,ITV,2026-10-17,desktop,55+,TOY/AUTM002/020,1
+ITVX,ITV,2026-10-17,desktop,unknown,TOY/AUTM001/030,17
+ITVX,ITV,2026-10-17,desktop,unknown,TOY/AUTM002/020,7
+ITVX,ITV,2026-10-17,mobile_tablet,16-34,TOY/AUTM001/030,171
+ITVX,ITV,2026-10-17,mobile_tablet,16-34,TOY/AUTM002/020,73
+ITVX,ITV,2026-10-17,mobile_tablet,35-54,TOY/AUTM001/030,87
+ITVX,ITV,2026-10-17,mobile_tablet,35-54,TOY/AUTM002/020,43
+ITVX,ITV,2026-10-17,mobile_tablet,55+,TOY/AUTM001/030,12
+ITVX,ITV,2026-10-17,mobile_tablet,55+,TOY/AUTM002/020,6
+ITVX,ITV,2026-10-17,mobile_tablet,unknown,TOY/AUTM001/030,15
+ITVX,ITV,2026-10-17,mobile_tablet,unknown,TOY/AUTM002/020,12
+ITVX,ITV,2026-10-17,tv,16-34,TOY/AUTM001/030,362
+ITVX,ITV,2026-10-17,tv,16-34,TOY/AUTM002/020,136
+ITVX,ITV,2026-10-17,tv,35-54,TOY/AUTM001/030,281
+ITVX,ITV,2026-10-17,tv,35-54,TOY/AUTM002/020,113
+ITVX,ITV,2026-10-17,tv,55+,TOY/AUTM001/030,66
+ITVX,ITV,2026-10-17,tv,55+,TOY/AUTM002/020,34
+ITVX,ITV,2026-10-17,tv,unknown,TOY/AUTM001/030,36
+ITVX,ITV,2026-10-17,tv,unknown,TOY/AUTM002/020,20
+ITVX,ITV,2026-10-17,unknown,16-34,TOY/AUTM001/030,13
+ITVX,ITV,2026-10-17,unknown,16-34,TOY/AUTM002/020,7
+ITVX,ITV,2026-10-17,unknown,35-54,TOY/AUTM001/030,10
+ITVX,ITV,2026-10-17,unknown,35-54,TOY/AUTM002/020,1
+ITVX,ITV,2026-10-17,unknown,55+,TOY/AUTM002/020,2
+ITVX,ITV,2026-10-17,unknown,unknown,TOY/AUTM001/030,3
+ITVX,ITV,2026-10-17,unknown,unknown,TOY/AUTM002/020,1
+ITVX,ITV,2026-10-18,desktop,16-34,TOY/AUTM001/030,68
+ITVX,ITV,2026-10-18,desktop,16-34,TOY/AUTM002/020,31
+ITVX,ITV,2026-10-18,desktop,35-54,TOY/AUTM001/030,28
+ITVX,ITV,2026-10-18,desktop,35-54,TOY/AUTM002/020,15
+ITVX,ITV,2026-10-18,desktop,55+,TOY/AUTM001/030,7
+ITVX,ITV,2026-10-18,desktop,55+,TOY/AUTM002/020,2
+ITVX,ITV,2026-10-18,desktop,unknown,TOY/AUTM001/030,10
+ITVX,ITV,2026-10-18,desktop,unknown,TOY/AUTM002/020,2
+ITVX,ITV,2026-10-18,mobile_tablet,16-34,TOY/AUTM001/030,182
+ITVX,ITV,2026-10-18,mobile_tablet,16-34,TOY/AUTM002/020,80
+ITVX,ITV,2026-10-18,mobile_tablet,35-54,TOY/AUTM001/030,87
+ITVX,ITV,2026-10-18,mobile_tablet,35-54,TOY/AUTM002/020,37
+ITVX,ITV,2026-10-18,mobile_tablet,55+,TOY/AUTM001/030,11
+ITVX,ITV,2026-10-18,mobile_tablet,55+,TOY/AUTM002/020,5
+ITVX,ITV,2026-10-18,mobile_tablet,unknown,TOY/AUTM001/030,18
+ITVX,ITV,2026-10-18,mobile_tablet,unknown,TOY/AUTM002/020,5
+ITVX,ITV,2026-10-18,tv,16-34,TOY/AUTM001/030,283
+ITVX,ITV,2026-10-18,tv,16-34,TOY/AUTM002/020,148
+ITVX,ITV,2026-10-18,tv,35-54,TOY/AUTM001/030,289
+ITVX,ITV,2026-10-18,tv,35-54,TOY/AUTM002/020,132
+ITVX,ITV,2026-10-18,tv,55+,TOY/AUTM001/030,50
+ITVX,ITV,2026-10-18,tv,55+,TOY/AUTM002/020,25
+ITVX,ITV,2026-10-18,tv,unknown,TOY/AUTM001/030,41
+ITVX,ITV,2026-10-18,tv,unknown,TOY/AUTM002/020,21
+ITVX,ITV,2026-10-18,unknown,16-34,TOY/AUTM001/030,10
+ITVX,ITV,2026-10-18,unknown,16-34,TOY/AUTM002/020,8
+ITVX,ITV,2026-10-18,unknown,35-54,TOY/AUTM001/030,10
+ITVX,ITV,2026-10-18,unknown,35-54,TOY/AUTM002/020,5
+ITVX,ITV,2026-10-18,unknown,55+,TOY/AUTM001/030,1
+ITVX,ITV,2026-10-18,unknown,55+,TOY/AUTM002/020,1
+ITVX,ITV,2026-10-18,unknown,unknown,TOY/AUTM001/030,3
+ITVX,ITV,2026-10-18,unknown,unknown,TOY/AUTM002/020,1
+ITVX,ITV,2026-10-19,desktop,16-34,TOY/AUTM001/030,55
+ITVX,ITV,2026-10-19,desktop,16-34,TOY/AUTM002/020,20
+ITVX,ITV,2026-10-19,desktop,35-54,TOY/AUTM001/030,31
+ITVX,ITV,2026-10-19,desktop,35-54,TOY/AUTM002/020,12
+ITVX,ITV,2026-10-19,desktop,55+,TOY/AUTM001/030,7
+ITVX,ITV,2026-10-19,desktop,55+,TOY/AUTM002/020,4
+ITVX,ITV,2026-10-19,desktop,unknown,TOY/AUTM001/030,3
+ITVX,ITV,2026-10-19,desktop,unknown,TOY/AUTM002/020,3
+ITVX,ITV,2026-10-19,mobile_tablet,16-34,TOY/AUTM001/030,154
+ITVX,ITV,2026-10-19,mobile_tablet,16-34,TOY/AUTM002/020,55
+ITVX,ITV,2026-10-19,mobile_tablet,35-54,TOY/AUTM001/030,68
+ITVX,ITV,2026-10-19,mobile_tablet,35-54,TOY/AUTM002/020,43
+ITVX,ITV,2026-10-19,mobile_tablet,55+,TOY/AUTM001/030,15
+ITVX,ITV,2026-10-19,mobile_tablet,55+,TOY/AUTM002/020,8
+ITVX,ITV,2026-10-19,mobile_tablet,unknown,TOY/AUTM001/030,8
+ITVX,ITV,2026-10-19,mobile_tablet,unknown,TOY/AUTM002/020,5
+ITVX,ITV,2026-10-19,tv,16-34,TOY/AUTM001/030,258
+ITVX,ITV,2026-10-19,tv,16-34,TOY/AUTM002/020,99
+ITVX,ITV,2026-10-19,tv,35-54,TOY/AUTM001/030,233
+ITVX,ITV,2026-10-19,tv,35-54,TOY/AUTM002/020,105
+ITVX,ITV,2026-10-19,tv,55+,TOY/AUTM001/030,46
+ITVX,ITV,2026-10-19,tv,55+,TOY/AUTM002/020,13
+ITVX,ITV,2026-10-19,tv,unknown,TOY/AUTM001/030,43
+ITVX,ITV,2026-10-19,tv,unknown,TOY/AUTM002/020,21
+ITVX,ITV,2026-10-19,unknown,16-34,TOY/AUTM001/030,11
+ITVX,ITV,2026-10-19,unknown,16-34,TOY/AUTM002/020,3
+ITVX,ITV,2026-10-19,unknown,35-54,TOY/AUTM001/030,12
+ITVX,ITV,2026-10-19,unknown,35-54,TOY/AUTM002/020,4
+ITVX,ITV,2026-10-19,unknown,55+,TOY/AUTM001/030,2
+ITVX,ITV,2026-10-19,unknown,55+,TOY/AUTM002/020,4
+ITVX,ITV,2026-10-19,unknown,unknown,TOY/AUTM001/030,2
+ITVX,ITV,2026-10-20,desktop,16-34,TOY/AUTM001/030,71
+ITVX,ITV,2026-10-20,desktop,16-34,TOY/AUTM002/020,24
+ITVX,ITV,2026-10-20,desktop,35-54,TOY/AUTM001/030,31
+ITVX,ITV,2026-10-20,desktop,35-54,TOY/AUTM002/020,14
+ITVX,ITV,2026-10-20,desktop,55+,TOY/AUTM001/030,7
+ITVX,ITV,2026-10-20,desktop,55+,TOY/AUTM002/020,3
+ITVX,ITV,2026-10-20,desktop,unknown,TOY/AUTM001/030,4
+ITVX,ITV,2026-10-20,desktop,unknown,TOY/AUTM002/020,2
+ITVX,ITV,2026-10-20,mobile_tablet,16-34,TOY/AUTM001/030,116
+ITVX,ITV,2026-10-20,mobile_tablet,16-34,TOY/AUTM002/020,66
+ITVX,ITV,2026-10-20,mobile_tablet,35-54,TOY/AUTM001/030,68
+ITVX,ITV,2026-10-20,mobile_tablet,35-54,TOY/AUTM002/020,27
+ITVX,ITV,2026-10-20,mobile_tablet,55+,TOY/AUTM001/030,10
+ITVX,ITV,2026-10-20,mobile_tablet,55+,TOY/AUTM002/020,2
+ITVX,ITV,2026-10-20,mobile_tablet,unknown,TOY/AUTM001/030,14
+ITVX,ITV,2026-10-20,mobile_tablet,unknown,TOY/AUTM002/020,3
+ITVX,ITV,2026-10-20,tv,16-34,TOY/AUTM001/030,260
+ITVX,ITV,2026-10-20,tv,16-34,TOY/AUTM002/020,110
+ITVX,ITV,2026-10-20,tv,35-54,TOY/AUTM001/030,228
+ITVX,ITV,2026-10-20,tv,35-54,TOY/AUTM002/020,118
+ITVX,ITV,2026-10-20,tv,55+,TOY/AUTM001/030,48
+ITVX,ITV,2026-10-20,tv,55+,TOY/AUTM002/020,21
+ITVX,ITV,2026-10-20,tv,unknown,TOY/AUTM001/030,31
+ITVX,ITV,2026-10-20,tv,unknown,TOY/AUTM002/020,24
+ITVX,ITV,2026-10-20,unknown,16-34,TOY/AUTM001/030,12
+ITVX,ITV,2026-10-20,unknown,16-34,TOY/AUTM002/020,4
+ITVX,ITV,2026-10-20,unknown,35-54,TOY/AUTM001/030,9
+ITVX,ITV,2026-10-20,unknown,35-54,TOY/AUTM002/020,5
+ITVX,ITV,2026-10-20,unknown,55+,TOY/AUTM001/030,2
+ITVX,ITV,2026-10-20,unknown,unknown,TOY/AUTM001/030,2
+ITVX,ITV,2026-10-21,desktop,16-34,TOY/AUTM001/030,58
+ITVX,ITV,2026-10-21,desktop,16-34,TOY/AUTM002/020,18
+ITVX,ITV,2026-10-21,desktop,35-54,TOY/AUTM001/030,29
+ITVX,ITV,2026-10-21,desktop,35-54,TOY/AUTM002/020,14
+ITVX,ITV,2026-10-21,desktop,55+,TOY/AUTM001/030,8
+ITVX,ITV,2026-10-21,desktop,55+,TOY/AUTM002/020,5
+ITVX,ITV,2026-10-21,desktop,unknown,TOY/AUTM001/030,5
+ITVX,ITV,2026-10-21,desktop,unknown,TOY/AUTM002/020,2
+ITVX,ITV,2026-10-21,mobile_tablet,16-34,TOY/AUTM001/030,142
+ITVX,ITV,2026-10-21,mobile_tablet,16-34,TOY/AUTM002/020,70
+ITVX,ITV,2026-10-21,mobile_tablet,35-54,TOY/AUTM001/030,59
+ITVX,ITV,2026-10-21,mobile_tablet,35-54,TOY/AUTM002/020,21
+ITVX,ITV,2026-10-21,mobile_tablet,55+,TOY/AUTM001/030,7
+ITVX,ITV,2026-10-21,mobile_tablet,55+,TOY/AUTM002/020,4
+ITVX,ITV,2026-10-21,mobile_tablet,unknown,TOY/AUTM001/030,22
+ITVX,ITV,2026-10-21,mobile_tablet,unknown,TOY/AUTM002/020,2
+ITVX,ITV,2026-10-21,tv,16-34,TOY/AUTM001/030,235
+ITVX,ITV,2026-10-21,tv,16-34,TOY/AUTM002/020,115
+ITVX,ITV,2026-10-21,tv,35-54,TOY/AUTM001/030,228
+ITVX,ITV,2026-10-21,tv,35-54,TOY/AUTM002/020,86
+ITVX,ITV,2026-10-21,tv,55+,TOY/AUTM001/030,39
+ITVX,ITV,2026-10-21,tv,55+,TOY/AUTM002/020,17
+ITVX,ITV,2026-10-21,tv,unknown,TOY/AUTM001/030,33
+ITVX,ITV,2026-10-21,tv,unknown,TOY/AUTM002/020,20
+ITVX,ITV,2026-10-21,unknown,16-34,TOY/AUTM001/030,7
+ITVX,ITV,2026-10-21,unknown,16-34,TOY/AUTM002/020,7
+ITVX,ITV,2026-10-21,unknown,35-54,TOY/AUTM001/030,5
+ITVX,ITV,2026-10-21,unknown,35-54,TOY/AUTM002/020,4
+ITVX,ITV,2026-10-21,unknown,55+,TOY/AUTM001/030,1
+ITVX,ITV,2026-10-21,unknown,unknown,TOY/AUTM001/030,1
+ITVX,ITV,2026-10-22,desktop,16-34,TOY/AUTM001/030,58
+ITVX,ITV,2026-10-22,desktop,16-34,TOY/AUTM002/020,22
+ITVX,ITV,2026-10-22,desktop,35-54,TOY/AUTM001/030,37
+ITVX,ITV,2026-10-22,desktop,35-54,TOY/AUTM002/020,12
+ITVX,ITV,2026-10-22,desktop,55+,TOY/AUTM001/030,6
+ITVX,ITV,2026-10-22,desktop,55+,TOY/AUTM002/020,5
+ITVX,ITV,2026-10-22,desktop,unknown,TOY/AUTM001/030,6
+ITVX,ITV,2026-10-22,desktop,unknown,TOY/AUTM002/020,1
+ITVX,ITV,2026-10-22,mobile_tablet,16-34,TOY/AUTM001/030,159
+ITVX,ITV,2026-10-22,mobile_tablet,16-34,TOY/AUTM002/020,78
+ITVX,ITV,2026-10-22,mobile_tablet,35-54,TOY/AUTM001/030,67
+ITVX,ITV,2026-10-22,mobile_tablet,35-54,TOY/AUTM002/020,33
+ITVX,ITV,2026-10-22,mobile_tablet,55+,TOY/AUTM001/030,10
+ITVX,ITV,2026-10-22,mobile_tablet,55+,TOY/AUTM002/020,5
+ITVX,ITV,2026-10-22,mobile_tablet,unknown,TOY/AUTM001/030,13
+ITVX,ITV,2026-10-22,mobile_tablet,unknown,TOY/AUTM002/020,5
+ITVX,ITV,2026-10-22,tv,16-34,TOY/AUTM001/030,243
+ITVX,ITV,2026-10-22,tv,16-34,TOY/AUTM002/020,95
+ITVX,ITV,2026-10-22,tv,35-54,TOY/AUTM001/030,248
+ITVX,ITV,2026-10-22,tv,35-54,TOY/AUTM002/020,115
+ITVX,ITV,2026-10-22,tv,55+,TOY/AUTM001/030,52
+ITVX,ITV,2026-10-22,tv,55+,TOY/AUTM002/020,25
+ITVX,ITV,2026-10-22,tv,unknown,TOY/AUTM001/030,30
+ITVX,ITV,2026-10-22,tv,unknown,TOY/AUTM002/020,11
+ITVX,ITV,2026-10-22,unknown,16-34,TOY/AUTM001/030,6
+ITVX,ITV,2026-10-22,unknown,16-34,TOY/AUTM002/020,3
+ITVX,ITV,2026-10-22,unknown,35-54,TOY/AUTM001/030,4
+ITVX,ITV,2026-10-22,unknown,35-54,TOY/AUTM002/020,5
+ITVX,ITV,2026-10-22,unknown,55+,TOY/AUTM001/030,3
+ITVX,ITV,2026-10-22,unknown,55+,TOY/AUTM002/020,3
+ITVX,ITV,2026-10-23,desktop,16-34,TOY/AUTM001/030,55
+ITVX,ITV,2026-10-23,desktop,16-34,TOY/AUTM002/020,30
+ITVX,ITV,2026-10-23,desktop,35-54,TOY/AUTM001/030,24
+ITVX,ITV,2026-10-23,desktop,35-54,TOY/AUTM002/020,15
+ITVX,ITV,2026-10-23,desktop,55+,TOY/AUTM001/030,5
+ITVX,ITV,2026-10-23,desktop,55+,TOY/AUTM002/020,3
+ITVX,ITV,2026-10-23,desktop,unknown,TOY/AUTM001/030,2
+ITVX,ITV,2026-10-23,desktop,unknown,TOY/AUTM002/020,5
+ITVX,ITV,2026-10-23,mobile_tablet,16-34,TOY/AUTM001/030,136
+ITVX,ITV,2026-10-23,mobile_tablet,16-34,TOY/AUTM002/020,58
+ITVX,ITV,2026-10-23,mobile_tablet,35-54,TOY/AUTM001/030,61
+ITVX,ITV,2026-10-23,mobile_tablet,35-54,TOY/AUTM002/020,28
+ITVX,ITV,2026-10-23,mobile_tablet,55+,TOY/AUTM001/030,24
+ITVX,ITV,2026-10-23,mobile_tablet,55+,TOY/AUTM002/020,7
+ITVX,ITV,2026-10-23,mobile_tablet,unknown,TOY/AUTM001/030,15
+ITVX,ITV,2026-10-23,mobile_tablet,unknown,TOY/AUTM002/020,5
+ITVX,ITV,2026-10-23,tv,16-34,TOY/AUTM001/030,225
+ITVX,ITV,2026-10-23,tv,16-34,TOY/AUTM002/020,132
+ITVX,ITV,2026-10-23,tv,35-54,TOY/AUTM001/030,258
+ITVX,ITV,2026-10-23,tv,35-54,TOY/AUTM002/020,98
+ITVX,ITV,2026-10-23,tv,55+,TOY/AUTM001/030,50
+ITVX,ITV,2026-10-23,tv,55+,TOY/AUTM002/020,20
+ITVX,ITV,2026-10-23,tv,unknown,TOY/AUTM001/030,33
+ITVX,ITV,2026-10-23,tv,unknown,TOY/AUTM002/020,17
+ITVX,ITV,2026-10-23,unknown,16-34,TOY/AUTM001/030,8
+ITVX,ITV,2026-10-23,unknown,16-34,TOY/AUTM002/020,7
+ITVX,ITV,2026-10-23,unknown,35-54,TOY/AUTM001/030,6
+ITVX,ITV,2026-10-23,unknown,35-54,TOY/AUTM002/020,5
+ITVX,ITV,2026-10-23,unknown,55+,TOY/AUTM001/030,2
+ITVX,ITV,2026-10-23,unknown,55+,TOY/AUTM002/020,1
+ITVX,ITV,2026-10-23,unknown,unknown,TOY/AUTM001/030,2
+ITVX,ITV,2026-10-24,desktop,16-34,TOY/AUTM001/030,79
+ITVX,ITV,2026-10-24,desktop,16-34,TOY/AUTM002/020,21
+ITVX,ITV,2026-10-24,desktop,35-54,TOY/AUTM001/030,38
+ITVX,ITV,2026-10-24,desktop,35-54,TOY/AUTM002/020,15
+ITVX,ITV,2026-10-24,desktop,55+,TOY/AUTM001/030,8
+ITVX,ITV,2026-10-24,desktop,55+,TOY/AUTM002/020,1
+ITVX,ITV,2026-10-24,desktop,unknown,TOY/AUTM001/030,7
+ITVX,ITV,2026-10-24,desktop,unknown,TOY/AUTM002/020,3
+ITVX,ITV,2026-10-24,mobile_tablet,16-34,TOY/AUTM001/030,179
+ITVX,ITV,2026-10-24,mobile_tablet,16-34,TOY/AUTM002/020,70
+ITVX,ITV,2026-10-24,mobile_tablet,35-54,TOY/AUTM001/030,84
+ITVX,ITV,2026-10-24,mobile_tablet,35-54,TOY/AUTM002/020,43
+ITVX,ITV,2026-10-24,mobile_tablet,55+,TOY/AUTM001/030,16
+ITVX,ITV,2026-10-24,mobile_tablet,55+,TOY/AUTM002/020,5
+ITVX,ITV,2026-10-24,mobile_tablet,unknown,TOY/AUTM001/030,14
+ITVX,ITV,2026-10-24,mobile_tablet,unknown,TOY/AUTM002/020,5
+ITVX,ITV,2026-10-24,tv,16-34,TOY/AUTM001/030,335
+ITVX,ITV,2026-10-24,tv,16-34,TOY/AUTM002/020,140
+ITVX,ITV,2026-10-24,tv,35-54,TOY/AUTM001/030,300
+ITVX,ITV,2026-10-24,tv,35-54,TOY/AUTM002/020,130
+ITVX,ITV,2026-10-24,tv,55+,TOY/AUTM001/030,61
+ITVX,ITV,2026-10-24,tv,55+,TOY/AUTM002/020,34
+ITVX,ITV,2026-10-24,tv,unknown,TOY/AUTM001/030,35
+ITVX,ITV,2026-10-24,tv,unknown,TOY/AUTM002/020,16
+ITVX,ITV,2026-10-24,unknown,16-34,TOY/AUTM001/030,14
+ITVX,ITV,2026-10-24,unknown,16-34,TOY/AUTM002/020,4
+ITVX,ITV,2026-10-24,unknown,35-54,TOY/AUTM001/030,12
+ITVX,ITV,2026-10-24,unknown,35-54,TOY/AUTM002/020,4
+ITVX,ITV,2026-10-24,unknown,55+,TOY/AUTM001/030,3
+ITVX,ITV,2026-10-24,unknown,unknown,TOY/AUTM001/030,2
+ITVX,ITV,2026-10-25,desktop,16-34,TOY/AUTM001/030,72
+ITVX,ITV,2026-10-25,desktop,16-34,TOY/AUTM002/020,28
+ITVX,ITV,2026-10-25,desktop,35-54,TOY/AUTM001/030,31
+ITVX,ITV,2026-10-25,desktop,35-54,TOY/AUTM002/020,20
+ITVX,ITV,2026-10-25,desktop,55+,TOY/AUTM001/030,7
+ITVX,ITV,2026-10-25,desktop,55+,TOY/AUTM002/020,1
+ITVX,ITV,2026-10-25,desktop,unknown,TOY/AUTM001/030,6
+ITVX,ITV,2026-10-25,desktop,unknown,TOY/AUTM002/020,3
+ITVX,ITV,2026-10-25,mobile_tablet,16-34,TOY/AUTM001/030,173
+ITVX,ITV,2026-10-25,mobile_tablet,16-34,TOY/AUTM002/020,83
+ITVX,ITV,2026-10-25,mobile_tablet,35-54,TOY/AUTM001/030,87
+ITVX,ITV,2026-10-25,mobile_tablet,35-54,TOY/AUTM002/020,42
+ITVX,ITV,2026-10-25,mobile_tablet,55+,TOY/AUTM001/030,12
+ITVX,ITV,2026-10-25,mobile_tablet,55+,TOY/AUTM002/020,5
+ITVX,ITV,2026-10-25,mobile_tablet,unknown,TOY/AUTM001/030,17
+ITVX,ITV,2026-10-25,mobile_tablet,unknown,TOY/AUTM002/020,7
+ITVX,ITV,2026-10-25,tv,16-34,TOY/AUTM001/030,311
+ITVX,ITV,2026-10-25,tv,16-34,TOY/AUTM002/020,140
+ITVX,ITV,2026-10-25,tv,35-54,TOY/AUTM001/030,288
+ITVX,ITV,2026-10-25,tv,35-54,TOY/AUTM002/020,124
+ITVX,ITV,2026-10-25,tv,55+,TOY/AUTM001/030,64
+ITVX,ITV,2026-10-25,tv,55+,TOY/AUTM002/020,25
+ITVX,ITV,2026-10-25,tv,unknown,TOY/AUTM001/030,39
+ITVX,ITV,2026-10-25,tv,unknown,TOY/AUTM002/020,15
+ITVX,ITV,2026-10-25,unknown,16-34,TOY/AUTM001/030,4
+ITVX,ITV,2026-10-25,unknown,16-34,TOY/AUTM002/020,3
+ITVX,ITV,2026-10-25,unknown,35-54,TOY/AUTM001/030,12
+ITVX,ITV,2026-10-25,unknown,35-54,TOY/AUTM002/020,4
+ITVX,ITV,2026-10-25,unknown,55+,TOY/AUTM001/030,6
+ITVX,ITV,2026-10-25,unknown,55+,TOY/AUTM002/020,1
+ITVX,ITV,2026-10-25,unknown,unknown,TOY/AUTM001/030,1
+ITVX,ITV,2026-10-26,desktop,16-34,TOY/AUTM001/030,64
+ITVX,ITV,2026-10-26,desktop,16-34,TOY/AUTM002/020,34
+ITVX,ITV,2026-10-26,desktop,35-54,TOY/AUTM001/030,25
+ITVX,ITV,2026-10-26,desktop,35-54,TOY/AUTM002/020,15
+ITVX,ITV,2026-10-26,desktop,55+,TOY/AUTM001/030,8
+ITVX,ITV,2026-10-26,desktop,55+,TOY/AUTM002/020,2
+ITVX,ITV,2026-10-26,desktop,unknown,TOY/AUTM001/030,3
+ITVX,ITV,2026-10-26,desktop,unknown,TOY/AUTM002/020,5
+ITVX,ITV,2026-10-26,mobile_tablet,16-34,TOY/AUTM001/030,137
+ITVX,ITV,2026-10-26,mobile_tablet,16-34,TOY/AUTM002/020,57
+ITVX,ITV,2026-10-26,mobile_tablet,35-54,TOY/AUTM001/030,70
+ITVX,ITV,2026-10-26,mobile_tablet,35-54,TOY/AUTM002/020,37
+ITVX,ITV,2026-10-26,mobile_tablet,55+,TOY/AUTM001/030,5
+ITVX,ITV,2026-10-26,mobile_tablet,55+,TOY/AUTM002/020,1
+ITVX,ITV,2026-10-26,mobile_tablet,unknown,TOY/AUTM001/030,21
+ITVX,ITV,2026-10-26,mobile_tablet,unknown,TOY/AUTM002/020,4
+ITVX,ITV,2026-10-26,tv,16-34,TOY/AUTM001/030,272
+ITVX,ITV,2026-10-26,tv,16-34,TOY/AUTM002/020,98
+ITVX,ITV,2026-10-26,tv,35-54,TOY/AUTM001/030,219
+ITVX,ITV,2026-10-26,tv,35-54,TOY/AUTM002/020,116
+ITVX,ITV,2026-10-26,tv,55+,TOY/AUTM001/030,55
+ITVX,ITV,2026-10-26,tv,55+,TOY/AUTM002/020,18
+ITVX,ITV,2026-10-26,tv,unknown,TOY/AUTM001/030,31
+ITVX,ITV,2026-10-26,tv,unknown,TOY/AUTM002/020,14
+ITVX,ITV,2026-10-26,unknown,16-34,TOY/AUTM001/030,7
+ITVX,ITV,2026-10-26,unknown,16-34,TOY/AUTM002/020,5
+ITVX,ITV,2026-10-26,unknown,35-54,TOY/AUTM001/030,6
+ITVX,ITV,2026-10-26,unknown,35-54,TOY/AUTM002/020,4
+ITVX,ITV,2026-10-26,unknown,55+,TOY/AUTM001/030,4
+ITVX,ITV,2026-10-26,unknown,unknown,TOY/AUTM001/030,2
+ITVX,ITV,2026-10-27,desktop,16-34,TOY/AUTM001/030,65
+ITVX,ITV,2026-10-27,desktop,16-34,TOY/AUTM002/020,27
+ITVX,ITV,2026-10-27,desktop,35-54,TOY/AUTM001/030,30
+ITVX,ITV,2026-10-27,desktop,35-54,TOY/AUTM002/020,16
+ITVX,ITV,2026-10-27,desktop,55+,TOY/AUTM001/030,7
+ITVX,ITV,2026-10-27,desktop,55+,TOY/AUTM002/020,1
+ITVX,ITV,2026-10-27,desktop,unknown,TOY/AUTM001/030,3
+ITVX,ITV,2026-10-27,desktop,unknown,TOY/AUTM002/020,4
+ITVX,ITV,2026-10-27,mobile_tablet,16-34,TOY/AUTM001/030,148
+ITVX,ITV,2026-10-27,mobile_tablet,16-34,TOY/AUTM002/020,51
+ITVX,ITV,2026-10-27,mobile_tablet,35-54,TOY/AUTM001/030,68
+ITVX,ITV,2026-10-27,mobile_tablet,35-54,TOY/AUTM002/020,32
+ITVX,ITV,2026-10-27,mobile_tablet,55+,TOY/AUTM001/030,10
+ITVX,ITV,2026-10-27,mobile_tablet,55+,TOY/AUTM002/020,6
+ITVX,ITV,2026-10-27,mobile_tablet,unknown,TOY/AUTM001/030,13
+ITVX,ITV,2026-10-27,mobile_tablet,unknown,TOY/AUTM002/020,2
+ITVX,ITV,2026-10-27,tv,16-34,TOY/AUTM001/030,260
+ITVX,ITV,2026-10-27,tv,16-34,TOY/AUTM002/020,115
+ITVX,ITV,2026-10-27,tv,35-54,TOY/AUTM001/030,227
+ITVX,ITV,2026-10-27,tv,35-54,TOY/AUTM002/020,110
+ITVX,ITV,2026-10-27,tv,55+,TOY/AUTM001/030,46
+ITVX,ITV,2026-10-27,tv,55+,TOY/AUTM002/020,16
+ITVX,ITV,2026-10-27,tv,unknown,TOY/AUTM001/030,33
+ITVX,ITV,2026-10-27,tv,unknown,TOY/AUTM002/020,21
+ITVX,ITV,2026-10-27,unknown,16-34,TOY/AUTM001/030,8
+ITVX,ITV,2026-10-27,unknown,16-34,TOY/AUTM002/020,9
+ITVX,ITV,2026-10-27,unknown,35-54,TOY/AUTM001/030,9
+ITVX,ITV,2026-10-27,unknown,35-54,TOY/AUTM002/020,3
+ITVX,ITV,2026-10-27,unknown,55+,TOY/AUTM001/030,3
+ITVX,ITV,2026-10-28,desktop,16-34,TOY/AUTM001/030,53
+ITVX,ITV,2026-10-28,desktop,16-34,TOY/AUTM002/020,32
+ITVX,ITV,2026-10-28,desktop,35-54,TOY/AUTM001/030,34
+ITVX,ITV,2026-10-28,desktop,35-54,TOY/AUTM002/020,17
+ITVX,ITV,2026-10-28,desktop,55+,TOY/AUTM001/030,5
+ITVX,ITV,2026-10-28,desktop,unknown,TOY/AUTM001/030,10
+ITVX,ITV,2026-10-28,desktop,unknown,TOY/AUTM002/020,4
+ITVX,ITV,2026-10-28,mobile_tablet,16-34,TOY/AUTM001/030,122
+ITVX,ITV,2026-10-28,mobile_tablet,16-34,TOY/AUTM002/020,40
+ITVX,ITV,2026-10-28,mobile_tablet,35-54,TOY/AUTM001/030,77
+ITVX,ITV,2026-10-28,mobile_tablet,35-54,TOY/AUTM002/020,31
+ITVX,ITV,2026-10-28,mobile_tablet,55+,TOY/AUTM001/030,15
+ITVX,ITV,2026-10-28,mobile_tablet,55+,TOY/AUTM002/020,6
+ITVX,ITV,2026-10-28,mobile_tablet,unknown,TOY/AUTM001/030,18
+ITVX,ITV,2026-10-28,mobile_tablet,unknown,TOY/AUTM002/020,8
+ITVX,ITV,2026-10-28,tv,16-34,TOY/AUTM001/030,249
+ITVX,ITV,2026-10-28,tv,16-34,TOY/AUTM002/020,108
+ITVX,ITV,2026-10-28,tv,35-54,TOY/AUTM001/030,249
+ITVX,ITV,2026-10-28,tv,35-54,TOY/AUTM002/020,99
+ITVX,ITV,2026-10-28,tv,55+,TOY/AUTM001/030,45
+ITVX,ITV,2026-10-28,tv,55+,TOY/AUTM002/020,27
+ITVX,ITV,2026-10-28,tv,unknown,TOY/AUTM001/030,42
+ITVX,ITV,2026-10-28,tv,unknown,TOY/AUTM002/020,7
+ITVX,ITV,2026-10-28,unknown,16-34,TOY/AUTM001/030,8
+ITVX,ITV,2026-10-28,unknown,16-34,TOY/AUTM002/020,4
+ITVX,ITV,2026-10-28,unknown,35-54,TOY/AUTM001/030,7
+ITVX,ITV,2026-10-28,unknown,35-54,TOY/AUTM002/020,4
+ITVX,ITV,2026-10-28,unknown,55+,TOY/AUTM001/030,1
+ITVX,ITV,2026-10-28,unknown,55+,TOY/AUTM002/020,1
+ITVX,ITV,2026-10-28,unknown,unknown,TOY/AUTM002/020,1
+ITVX,ITV,2026-10-29,desktop,16-34,TOY/AUTM001/030,60
+ITVX,ITV,2026-10-29,desktop,16-34,TOY/AUTM002/020,26
+ITVX,ITV,2026-10-29,desktop,35-54,TOY/AUTM001/030,33
+ITVX,ITV,2026-10-29,desktop,35-54,TOY/AUTM002/020,10
+ITVX,ITV,2026-10-29,desktop,55+,TOY/AUTM001/030,8
+ITVX,ITV,2026-10-29,desktop,55+,TOY/AUTM002/020,1
+ITVX,ITV,2026-10-29,desktop,unknown,TOY/AUTM001/030,3
+ITVX,ITV,2026-10-29,desktop,unknown,TOY/AUTM002/020,2
+ITVX,ITV,2026-10-29,mobile_tablet,16-34,TOY/AUTM001/030,138
+ITVX,ITV,2026-10-29,mobile_tablet,16-34,TOY/AUTM002/020,65
+ITVX,ITV,2026-10-29,mobile_tablet,35-54,TOY/AUTM001/030,76
+ITVX,ITV,2026-10-29,mobile_tablet,35-54,TOY/AUTM002/020,29
+ITVX,ITV,2026-10-29,mobile_tablet,55+,TOY/AUTM001/030,10
+ITVX,ITV,2026-10-29,mobile_tablet,55+,TOY/AUTM002/020,5
+ITVX,ITV,2026-10-29,mobile_tablet,unknown,TOY/AUTM001/030,12
+ITVX,ITV,2026-10-29,mobile_tablet,unknown,TOY/AUTM002/020,4
+ITVX,ITV,2026-10-29,tv,16-34,TOY/AUTM001/030,253
+ITVX,ITV,2026-10-29,tv,16-34,TOY/AUTM002/020,114
+ITVX,ITV,2026-10-29,tv,35-54,TOY/AUTM001/030,222
+ITVX,ITV,2026-10-29,tv,35-54,TOY/AUTM002/020,108
+ITVX,ITV,2026-10-29,tv,55+,TOY/AUTM001/030,49
+ITVX,ITV,2026-10-29,tv,55+,TOY/AUTM002/020,24
+ITVX,ITV,2026-10-29,tv,unknown,TOY/AUTM001/030,34
+ITVX,ITV,2026-10-29,tv,unknown,TOY/AUTM002/020,10
+ITVX,ITV,2026-10-29,unknown,16-34,TOY/AUTM001/030,13
+ITVX,ITV,2026-10-29,unknown,16-34,TOY/AUTM002/020,4
+ITVX,ITV,2026-10-29,unknown,35-54,TOY/AUTM001/030,9
+ITVX,ITV,2026-10-29,unknown,35-54,TOY/AUTM002/020,3
+ITVX,ITV,2026-10-29,unknown,55+,TOY/AUTM001/030,4
+ITVX,ITV,2026-10-29,unknown,55+,TOY/AUTM002/020,1
+ITVX,ITV,2026-10-30,desktop,16-34,TOY/AUTM001/030,50
+ITVX,ITV,2026-10-30,desktop,16-34,TOY/AUTM002/020,26
+ITVX,ITV,2026-10-30,desktop,35-54,TOY/AUTM001/030,23
+ITVX,ITV,2026-10-30,desktop,35-54,TOY/AUTM002/020,13
+ITVX,ITV,2026-10-30,desktop,55+,TOY/AUTM001/030,7
+ITVX,ITV,2026-10-30,desktop,55+,TOY/AUTM002/020,2
+ITVX,ITV,2026-10-30,desktop,unknown,TOY/AUTM001/030,2
+ITVX,ITV,2026-10-30,desktop,unknown,TOY/AUTM002/020,1
+ITVX,ITV,2026-10-30,mobile_tablet,16-34,TOY/AUTM001/030,146
+ITVX,ITV,2026-10-30,mobile_tablet,16-34,TOY/AUTM002/020,55
+ITVX,ITV,2026-10-30,mobile_tablet,35-54,TOY/AUTM001/030,74
+ITVX,ITV,2026-10-30,mobile_tablet,35-54,TOY/AUTM002/020,37
+ITVX,ITV,2026-10-30,mobile_tablet,55+,TOY/AUTM001/030,10
+ITVX,ITV,2026-10-30,mobile_tablet,55+,TOY/AUTM002/020,9
+ITVX,ITV,2026-10-30,mobile_tablet,unknown,TOY/AUTM001/030,13
+ITVX,ITV,2026-10-30,mobile_tablet,unknown,TOY/AUTM002/020,4
+ITVX,ITV,2026-10-30,tv,16-34,TOY/AUTM001/030,261
+ITVX,ITV,2026-10-30,tv,16-34,TOY/AUTM002/020,121
+ITVX,ITV,2026-10-30,tv,35-54,TOY/AUTM001/030,236
+ITVX,ITV,2026-10-30,tv,35-54,TOY/AUTM002/020,90
+ITVX,ITV,2026-10-30,tv,55+,TOY/AUTM001/030,54
+ITVX,ITV,2026-10-30,tv,55+,TOY/AUTM002/020,18
+ITVX,ITV,2026-10-30,tv,unknown,TOY/AUTM001/030,34
+ITVX,ITV,2026-10-30,tv,unknown,TOY/AUTM002/020,21
+ITVX,ITV,2026-10-30,unknown,16-34,TOY/AUTM001/030,10
+ITVX,ITV,2026-10-30,unknown,16-34,TOY/AUTM002/020,1
+ITVX,ITV,2026-10-30,unknown,35-54,TOY/AUTM001/030,8
+ITVX,ITV,2026-10-30,unknown,35-54,TOY/AUTM002/020,4
+ITVX,ITV,2026-10-30,unknown,55+,TOY/AUTM001/030,3
+ITVX,ITV,2026-10-30,unknown,55+,TOY/AUTM002/020,1
+ITVX,ITV,2026-10-30,unknown,unknown,TOY/AUTM001/030,4
+ITVX,ITV,2026-10-30,unknown,unknown,TOY/AUTM002/020,1
+ITVX,ITV,2026-10-31,desktop,16-34,TOY/AUTM001/030,74
+ITVX,ITV,2026-10-31,desktop,16-34,TOY/AUTM002/020,46
+ITVX,ITV,2026-10-31,desktop,35-54,TOY/AUTM001/030,42
+ITVX,ITV,2026-10-31,desktop,35-54,TOY/AUTM002/020,7
+ITVX,ITV,2026-10-31,desktop,55+,TOY/AUTM001/030,8
+ITVX,ITV,2026-10-31,desktop,55+,TOY/AUTM002/020,2
+ITVX,ITV,2026-10-31,desktop,unknown,TOY/AUTM001/030,9
+ITVX,ITV,2026-10-31,desktop,unknown,TOY/AUTM002/020,3
+ITVX,ITV,2026-10-31,mobile_tablet,16-34,TOY/AUTM001/030,183
+ITVX,ITV,2026-10-31,mobile_tablet,16-34,TOY/AUTM002/020,73
+ITVX,ITV,2026-10-31,mobile_tablet,35-54,TOY/AUTM001/030,76
+ITVX,ITV,2026-10-31,mobile_tablet,35-54,TOY/AUTM002/020,32
+ITVX,ITV,2026-10-31,mobile_tablet,55+,TOY/AUTM001/030,24
+ITVX,ITV,2026-10-31,mobile_tablet,55+,TOY/AUTM002/020,4
+ITVX,ITV,2026-10-31,mobile_tablet,unknown,TOY/AUTM001/030,12
+ITVX,ITV,2026-10-31,mobile_tablet,unknown,TOY/AUTM002/020,4
+ITVX,ITV,2026-10-31,tv,16-34,TOY/AUTM001/030,323
+ITVX,ITV,2026-10-31,tv,16-34,TOY/AUTM002/020,129
+ITVX,ITV,2026-10-31,tv,35-54,TOY/AUTM001/030,300
+ITVX,ITV,2026-10-31,tv,35-54,TOY/AUTM002/020,142
+ITVX,ITV,2026-10-31,tv,55+,TOY/AUTM001/030,66
+ITVX,ITV,2026-10-31,tv,55+,TOY/AUTM002/020,26
+ITVX,ITV,2026-10-31,tv,unknown,TOY/AUTM001/030,50
+ITVX,ITV,2026-10-31,tv,unknown,TOY/AUTM002/020,11
+ITVX,ITV,2026-10-31,unknown,16-34,TOY/AUTM001/030,8
+ITVX,ITV,2026-10-31,unknown,16-34,TOY/AUTM002/020,5
+ITVX,ITV,2026-10-31,unknown,35-54,TOY/AUTM001/030,11
+ITVX,ITV,2026-10-31,unknown,35-54,TOY/AUTM002/020,6
+ITVX,ITV,2026-10-31,unknown,55+,TOY/AUTM001/030,1
+ITVX,ITV,2026-10-31,unknown,55+,TOY/AUTM002/020,2
+ITVX,ITV,2026-11-01,desktop,16-34,TOY/AUTM001/030,71
+ITVX,ITV,2026-11-01,desktop,16-34,TOY/AUTM002/020,31
+ITVX,ITV,2026-11-01,desktop,35-54,TOY/AUTM001/030,30
+ITVX,ITV,2026-11-01,desktop,35-54,TOY/AUTM002/020,22
+ITVX,ITV,2026-11-01,desktop,55+,TOY/AUTM001/030,10
+ITVX,ITV,2026-11-01,desktop,55+,TOY/AUTM002/020,2
+ITVX,ITV,2026-11-01,desktop,unknown,TOY/AUTM001/030,9
+ITVX,ITV,2026-11-01,desktop,unknown,TOY/AUTM002/020,7
+ITVX,ITV,2026-11-01,mobile_tablet,16-34,TOY/AUTM001/030,197
+ITVX,ITV,2026-11-01,mobile_tablet,16-34,TOY/AUTM002/020,79
+ITVX,ITV,2026-11-01,mobile_tablet,35-54,TOY/AUTM001/030,102
+ITVX,ITV,2026-11-01,mobile_tablet,35-54,TOY/AUTM002/020,41
+ITVX,ITV,2026-11-01,mobile_tablet,55+,TOY/AUTM001/030,11
+ITVX,ITV,2026-11-01,mobile_tablet,55+,TOY/AUTM002/020,9
+ITVX,ITV,2026-11-01,mobile_tablet,unknown,TOY/AUTM001/030,16
+ITVX,ITV,2026-11-01,mobile_tablet,unknown,TOY/AUTM002/020,14
+ITVX,ITV,2026-11-01,tv,16-34,TOY/AUTM001/030,354
+ITVX,ITV,2026-11-01,tv,16-34,TOY/AUTM002/020,138
+ITVX,ITV,2026-11-01,tv,35-54,TOY/AUTM001/030,297
+ITVX,ITV,2026-11-01,tv,35-54,TOY/AUTM002/020,112
+ITVX,ITV,2026-11-01,tv,55+,TOY/AUTM001/030,72
+ITVX,ITV,2026-11-01,tv,55+,TOY/AUTM002/020,26
+ITVX,ITV,2026-11-01,tv,unknown,TOY/AUTM001/030,51
+ITVX,ITV,2026-11-01,tv,unknown,TOY/AUTM002/020,15
+ITVX,ITV,2026-11-01,unknown,16-34,TOY/AUTM001/030,7
+ITVX,ITV,2026-11-01,unknown,16-34,TOY/AUTM002/020,4
+ITVX,ITV,2026-11-01,unknown,35-54,TOY/AUTM001/030,9
+ITVX,ITV,2026-11-01,unknown,35-54,TOY/AUTM002/020,5
+ITVX,ITV,2026-11-01,unknown,55+,TOY/AUTM001/030,5
+ITVX,ITV,2026-11-01,unknown,unknown,TOY/AUTM001/030,2
+Sky VOD,Sky Media,2026-10-05,desktop,16-34,TOY/AUTM001/030,4
+Sky VOD,Sky Media,2026-10-05,desktop,16-34,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-05,desktop,35-54,TOY/AUTM001/030,7
+Sky VOD,Sky Media,2026-10-05,desktop,35-54,TOY/AUTM002/020,4
+Sky VOD,Sky Media,2026-10-05,desktop,55+,TOY/AUTM001/030,1
+Sky VOD,Sky Media,2026-10-05,mobile_tablet,16-34,TOY/AUTM001/030,9
+Sky VOD,Sky Media,2026-10-05,mobile_tablet,16-34,TOY/AUTM002/020,5
+Sky VOD,Sky Media,2026-10-05,mobile_tablet,35-54,TOY/AUTM001/030,7
+Sky VOD,Sky Media,2026-10-05,mobile_tablet,35-54,TOY/AUTM002/020,5
+Sky VOD,Sky Media,2026-10-05,mobile_tablet,55+,TOY/AUTM001/030,3
+Sky VOD,Sky Media,2026-10-05,mobile_tablet,55+,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-05,mobile_tablet,unknown,TOY/AUTM001/030,3
+Sky VOD,Sky Media,2026-10-05,tv,16-34,TOY/AUTM001/030,155
+Sky VOD,Sky Media,2026-10-05,tv,16-34,TOY/AUTM002/020,63
+Sky VOD,Sky Media,2026-10-05,tv,35-54,TOY/AUTM001/030,142
+Sky VOD,Sky Media,2026-10-05,tv,35-54,TOY/AUTM002/020,76
+Sky VOD,Sky Media,2026-10-05,tv,55+,TOY/AUTM001/030,72
+Sky VOD,Sky Media,2026-10-05,tv,55+,TOY/AUTM002/020,32
+Sky VOD,Sky Media,2026-10-05,tv,unknown,TOY/AUTM001/030,22
+Sky VOD,Sky Media,2026-10-05,tv,unknown,TOY/AUTM002/020,10
+Sky VOD,Sky Media,2026-10-05,unknown,16-34,TOY/AUTM001/030,6
+Sky VOD,Sky Media,2026-10-05,unknown,16-34,TOY/AUTM002/020,3
+Sky VOD,Sky Media,2026-10-05,unknown,35-54,TOY/AUTM001/030,6
+Sky VOD,Sky Media,2026-10-05,unknown,unknown,TOY/AUTM001/030,1
+Sky VOD,Sky Media,2026-10-06,desktop,16-34,TOY/AUTM001/030,5
+Sky VOD,Sky Media,2026-10-06,desktop,16-34,TOY/AUTM002/020,3
+Sky VOD,Sky Media,2026-10-06,desktop,35-54,TOY/AUTM001/030,7
+Sky VOD,Sky Media,2026-10-06,desktop,35-54,TOY/AUTM002/020,3
+Sky VOD,Sky Media,2026-10-06,desktop,55+,TOY/AUTM001/030,2
+Sky VOD,Sky Media,2026-10-06,desktop,55+,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-06,mobile_tablet,16-34,TOY/AUTM001/030,7
+Sky VOD,Sky Media,2026-10-06,mobile_tablet,16-34,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-06,mobile_tablet,35-54,TOY/AUTM001/030,11
+Sky VOD,Sky Media,2026-10-06,mobile_tablet,35-54,TOY/AUTM002/020,4
+Sky VOD,Sky Media,2026-10-06,mobile_tablet,55+,TOY/AUTM001/030,3
+Sky VOD,Sky Media,2026-10-06,mobile_tablet,55+,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-06,mobile_tablet,unknown,TOY/AUTM001/030,1
+Sky VOD,Sky Media,2026-10-06,tv,16-34,TOY/AUTM001/030,155
+Sky VOD,Sky Media,2026-10-06,tv,16-34,TOY/AUTM002/020,51
+Sky VOD,Sky Media,2026-10-06,tv,35-54,TOY/AUTM001/030,171
+Sky VOD,Sky Media,2026-10-06,tv,35-54,TOY/AUTM002/020,79
+Sky VOD,Sky Media,2026-10-06,tv,55+,TOY/AUTM001/030,60
+Sky VOD,Sky Media,2026-10-06,tv,55+,TOY/AUTM002/020,22
+Sky VOD,Sky Media,2026-10-06,tv,unknown,TOY/AUTM001/030,26
+Sky VOD,Sky Media,2026-10-06,tv,unknown,TOY/AUTM002/020,12
+Sky VOD,Sky Media,2026-10-06,unknown,16-34,TOY/AUTM001/030,2
+Sky VOD,Sky Media,2026-10-06,unknown,16-34,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-06,unknown,35-54,TOY/AUTM001/030,2
+Sky VOD,Sky Media,2026-10-06,unknown,35-54,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-06,unknown,55+,TOY/AUTM001/030,1
+Sky VOD,Sky Media,2026-10-07,desktop,16-34,TOY/AUTM001/030,2
+Sky VOD,Sky Media,2026-10-07,desktop,16-34,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-07,desktop,35-54,TOY/AUTM001/030,4
+Sky VOD,Sky Media,2026-10-07,desktop,35-54,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-07,desktop,55+,TOY/AUTM001/030,4
+Sky VOD,Sky Media,2026-10-07,mobile_tablet,16-34,TOY/AUTM001/030,8
+Sky VOD,Sky Media,2026-10-07,mobile_tablet,16-34,TOY/AUTM002/020,5
+Sky VOD,Sky Media,2026-10-07,mobile_tablet,35-54,TOY/AUTM001/030,11
+Sky VOD,Sky Media,2026-10-07,mobile_tablet,35-54,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-07,mobile_tablet,55+,TOY/AUTM001/030,4
+Sky VOD,Sky Media,2026-10-07,mobile_tablet,55+,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-07,mobile_tablet,unknown,TOY/AUTM001/030,3
+Sky VOD,Sky Media,2026-10-07,mobile_tablet,unknown,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-07,tv,16-34,TOY/AUTM001/030,121
+Sky VOD,Sky Media,2026-10-07,tv,16-34,TOY/AUTM002/020,59
+Sky VOD,Sky Media,2026-10-07,tv,35-54,TOY/AUTM001/030,174
+Sky VOD,Sky Media,2026-10-07,tv,35-54,TOY/AUTM002/020,74
+Sky VOD,Sky Media,2026-10-07,tv,55+,TOY/AUTM001/030,60
+Sky VOD,Sky Media,2026-10-07,tv,55+,TOY/AUTM002/020,27
+Sky VOD,Sky Media,2026-10-07,tv,unknown,TOY/AUTM001/030,26
+Sky VOD,Sky Media,2026-10-07,tv,unknown,TOY/AUTM002/020,11
+Sky VOD,Sky Media,2026-10-07,unknown,16-34,TOY/AUTM001/030,2
+Sky VOD,Sky Media,2026-10-07,unknown,35-54,TOY/AUTM001/030,4
+Sky VOD,Sky Media,2026-10-07,unknown,55+,TOY/AUTM001/030,3
+Sky VOD,Sky Media,2026-10-07,unknown,55+,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-07,unknown,unknown,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-08,desktop,16-34,TOY/AUTM001/030,1
+Sky VOD,Sky Media,2026-10-08,desktop,16-34,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-08,desktop,35-54,TOY/AUTM001/030,1
+Sky VOD,Sky Media,2026-10-08,desktop,35-54,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-08,desktop,55+,TOY/AUTM001/030,1
+Sky VOD,Sky Media,2026-10-08,desktop,55+,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-08,mobile_tablet,16-34,TOY/AUTM001/030,10
+Sky VOD,Sky Media,2026-10-08,mobile_tablet,16-34,TOY/AUTM002/020,6
+Sky VOD,Sky Media,2026-10-08,mobile_tablet,35-54,TOY/AUTM001/030,7
+Sky VOD,Sky Media,2026-10-08,mobile_tablet,35-54,TOY/AUTM002/020,3
+Sky VOD,Sky Media,2026-10-08,mobile_tablet,55+,TOY/AUTM001/030,5
+Sky VOD,Sky Media,2026-10-08,mobile_tablet,55+,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-08,mobile_tablet,unknown,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-08,tv,16-34,TOY/AUTM001/030,145
+Sky VOD,Sky Media,2026-10-08,tv,16-34,TOY/AUTM002/020,82
+Sky VOD,Sky Media,2026-10-08,tv,35-54,TOY/AUTM001/030,167
+Sky VOD,Sky Media,2026-10-08,tv,35-54,TOY/AUTM002/020,63
+Sky VOD,Sky Media,2026-10-08,tv,55+,TOY/AUTM001/030,68
+Sky VOD,Sky Media,2026-10-08,tv,55+,TOY/AUTM002/020,17
+Sky VOD,Sky Media,2026-10-08,tv,unknown,TOY/AUTM001/030,26
+Sky VOD,Sky Media,2026-10-08,tv,unknown,TOY/AUTM002/020,8
+Sky VOD,Sky Media,2026-10-08,unknown,16-34,TOY/AUTM001/030,2
+Sky VOD,Sky Media,2026-10-08,unknown,35-54,TOY/AUTM001/030,4
+Sky VOD,Sky Media,2026-10-08,unknown,35-54,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-08,unknown,55+,TOY/AUTM001/030,1
+Sky VOD,Sky Media,2026-10-08,unknown,55+,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-09,desktop,16-34,TOY/AUTM001/030,1
+Sky VOD,Sky Media,2026-10-09,desktop,16-34,TOY/AUTM002/020,3
+Sky VOD,Sky Media,2026-10-09,desktop,35-54,TOY/AUTM001/030,5
+Sky VOD,Sky Media,2026-10-09,desktop,35-54,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-09,desktop,55+,TOY/AUTM001/030,3
+Sky VOD,Sky Media,2026-10-09,desktop,55+,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-09,desktop,unknown,TOY/AUTM001/030,1
+Sky VOD,Sky Media,2026-10-09,mobile_tablet,16-34,TOY/AUTM001/030,9
+Sky VOD,Sky Media,2026-10-09,mobile_tablet,16-34,TOY/AUTM002/020,6
+Sky VOD,Sky Media,2026-10-09,mobile_tablet,35-54,TOY/AUTM001/030,7
+Sky VOD,Sky Media,2026-10-09,mobile_tablet,35-54,TOY/AUTM002/020,8
+Sky VOD,Sky Media,2026-10-09,mobile_tablet,55+,TOY/AUTM001/030,5
+Sky VOD,Sky Media,2026-10-09,mobile_tablet,55+,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-09,mobile_tablet,unknown,TOY/AUTM001/030,1
+Sky VOD,Sky Media,2026-10-09,tv,16-34,TOY/AUTM001/030,145
+Sky VOD,Sky Media,2026-10-09,tv,16-34,TOY/AUTM002/020,65
+Sky VOD,Sky Media,2026-10-09,tv,35-54,TOY/AUTM001/030,140
+Sky VOD,Sky Media,2026-10-09,tv,35-54,TOY/AUTM002/020,61
+Sky VOD,Sky Media,2026-10-09,tv,55+,TOY/AUTM001/030,69
+Sky VOD,Sky Media,2026-10-09,tv,55+,TOY/AUTM002/020,28
+Sky VOD,Sky Media,2026-10-09,tv,unknown,TOY/AUTM001/030,29
+Sky VOD,Sky Media,2026-10-09,tv,unknown,TOY/AUTM002/020,11
+Sky VOD,Sky Media,2026-10-09,unknown,16-34,TOY/AUTM001/030,3
+Sky VOD,Sky Media,2026-10-09,unknown,16-34,TOY/AUTM002/020,3
+Sky VOD,Sky Media,2026-10-09,unknown,35-54,TOY/AUTM001/030,4
+Sky VOD,Sky Media,2026-10-09,unknown,35-54,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-09,unknown,55+,TOY/AUTM001/030,3
+Sky VOD,Sky Media,2026-10-10,desktop,16-34,TOY/AUTM001/030,7
+Sky VOD,Sky Media,2026-10-10,desktop,16-34,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-10,desktop,35-54,TOY/AUTM001/030,6
+Sky VOD,Sky Media,2026-10-10,desktop,35-54,TOY/AUTM002/020,3
+Sky VOD,Sky Media,2026-10-10,desktop,55+,TOY/AUTM001/030,2
+Sky VOD,Sky Media,2026-10-10,desktop,55+,TOY/AUTM002/020,3
+Sky VOD,Sky Media,2026-10-10,desktop,unknown,TOY/AUTM001/030,2
+Sky VOD,Sky Media,2026-10-10,mobile_tablet,16-34,TOY/AUTM001/030,11
+Sky VOD,Sky Media,2026-10-10,mobile_tablet,16-34,TOY/AUTM002/020,3
+Sky VOD,Sky Media,2026-10-10,mobile_tablet,35-54,TOY/AUTM001/030,11
+Sky VOD,Sky Media,2026-10-10,mobile_tablet,35-54,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-10,mobile_tablet,55+,TOY/AUTM001/030,5
+Sky VOD,Sky Media,2026-10-10,mobile_tablet,unknown,TOY/AUTM001/030,1
+Sky VOD,Sky Media,2026-10-10,mobile_tablet,unknown,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-10,tv,16-34,TOY/AUTM001/030,186
+Sky VOD,Sky Media,2026-10-10,tv,16-34,TOY/AUTM002/020,77
+Sky VOD,Sky Media,2026-10-10,tv,35-54,TOY/AUTM001/030,184
+Sky VOD,Sky Media,2026-10-10,tv,35-54,TOY/AUTM002/020,65
+Sky VOD,Sky Media,2026-10-10,tv,55+,TOY/AUTM001/030,77
+Sky VOD,Sky Media,2026-10-10,tv,55+,TOY/AUTM002/020,35
+Sky VOD,Sky Media,2026-10-10,tv,unknown,TOY/AUTM001/030,13
+Sky VOD,Sky Media,2026-10-10,tv,unknown,TOY/AUTM002/020,14
+Sky VOD,Sky Media,2026-10-10,unknown,16-34,TOY/AUTM001/030,3
+Sky VOD,Sky Media,2026-10-10,unknown,16-34,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-10,unknown,35-54,TOY/AUTM001/030,4
+Sky VOD,Sky Media,2026-10-10,unknown,35-54,TOY/AUTM002/020,5
+Sky VOD,Sky Media,2026-10-10,unknown,55+,TOY/AUTM001/030,1
+Sky VOD,Sky Media,2026-10-10,unknown,unknown,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-11,desktop,16-34,TOY/AUTM001/030,4
+Sky VOD,Sky Media,2026-10-11,desktop,35-54,TOY/AUTM001/030,4
+Sky VOD,Sky Media,2026-10-11,desktop,55+,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-11,mobile_tablet,16-34,TOY/AUTM001/030,18
+Sky VOD,Sky Media,2026-10-11,mobile_tablet,16-34,TOY/AUTM002/020,3
+Sky VOD,Sky Media,2026-10-11,mobile_tablet,35-54,TOY/AUTM001/030,10
+Sky VOD,Sky Media,2026-10-11,mobile_tablet,35-54,TOY/AUTM002/020,10
+Sky VOD,Sky Media,2026-10-11,mobile_tablet,55+,TOY/AUTM001/030,4
+Sky VOD,Sky Media,2026-10-11,mobile_tablet,55+,TOY/AUTM002/020,3
+Sky VOD,Sky Media,2026-10-11,tv,16-34,TOY/AUTM001/030,183
+Sky VOD,Sky Media,2026-10-11,tv,16-34,TOY/AUTM002/020,68
+Sky VOD,Sky Media,2026-10-11,tv,35-54,TOY/AUTM001/030,191
+Sky VOD,Sky Media,2026-10-11,tv,35-54,TOY/AUTM002/020,73
+Sky VOD,Sky Media,2026-10-11,tv,55+,TOY/AUTM001/030,79
+Sky VOD,Sky Media,2026-10-11,tv,55+,TOY/AUTM002/020,32
+Sky VOD,Sky Media,2026-10-11,tv,unknown,TOY/AUTM001/030,20
+Sky VOD,Sky Media,2026-10-11,tv,unknown,TOY/AUTM002/020,7
+Sky VOD,Sky Media,2026-10-11,unknown,16-34,TOY/AUTM001/030,7
+Sky VOD,Sky Media,2026-10-11,unknown,16-34,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-11,unknown,35-54,TOY/AUTM001/030,2
+Sky VOD,Sky Media,2026-10-11,unknown,55+,TOY/AUTM001/030,2
+Sky VOD,Sky Media,2026-10-12,desktop,16-34,TOY/AUTM001/030,6
+Sky VOD,Sky Media,2026-10-12,desktop,16-34,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-12,desktop,35-54,TOY/AUTM001/030,3
+Sky VOD,Sky Media,2026-10-12,desktop,35-54,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-12,desktop,55+,TOY/AUTM001/030,1
+Sky VOD,Sky Media,2026-10-12,desktop,55+,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-12,desktop,unknown,TOY/AUTM001/030,1
+Sky VOD,Sky Media,2026-10-12,desktop,unknown,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-12,mobile_tablet,16-34,TOY/AUTM001/030,14
+Sky VOD,Sky Media,2026-10-12,mobile_tablet,16-34,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-12,mobile_tablet,35-54,TOY/AUTM001/030,8
+Sky VOD,Sky Media,2026-10-12,mobile_tablet,35-54,TOY/AUTM002/020,4
+Sky VOD,Sky Media,2026-10-12,mobile_tablet,55+,TOY/AUTM001/030,6
+Sky VOD,Sky Media,2026-10-12,mobile_tablet,55+,TOY/AUTM002/020,3
+Sky VOD,Sky Media,2026-10-12,mobile_tablet,unknown,TOY/AUTM001/030,2
+Sky VOD,Sky Media,2026-10-12,tv,16-34,TOY/AUTM001/030,137
+Sky VOD,Sky Media,2026-10-12,tv,16-34,TOY/AUTM002/020,66
+Sky VOD,Sky Media,2026-10-12,tv,35-54,TOY/AUTM001/030,143
+Sky VOD,Sky Media,2026-10-12,tv,35-54,TOY/AUTM002/020,78
+Sky VOD,Sky Media,2026-10-12,tv,55+,TOY/AUTM001/030,60
+Sky VOD,Sky Media,2026-10-12,tv,55+,TOY/AUTM002/020,27
+Sky VOD,Sky Media,2026-10-12,tv,unknown,TOY/AUTM001/030,22
+Sky VOD,Sky Media,2026-10-12,tv,unknown,TOY/AUTM002/020,4
+Sky VOD,Sky Media,2026-10-12,unknown,16-34,TOY/AUTM001/030,4
+Sky VOD,Sky Media,2026-10-12,unknown,16-34,TOY/AUTM002/020,3
+Sky VOD,Sky Media,2026-10-12,unknown,35-54,TOY/AUTM001/030,4
+Sky VOD,Sky Media,2026-10-12,unknown,35-54,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-12,unknown,unknown,TOY/AUTM001/030,1
+Sky VOD,Sky Media,2026-10-12,unknown,unknown,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-13,desktop,16-34,TOY/AUTM001/030,2
+Sky VOD,Sky Media,2026-10-13,desktop,16-34,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-13,desktop,35-54,TOY/AUTM001/030,1
+Sky VOD,Sky Media,2026-10-13,desktop,35-54,TOY/AUTM002/020,4
+Sky VOD,Sky Media,2026-10-13,desktop,55+,TOY/AUTM001/030,2
+Sky VOD,Sky Media,2026-10-13,desktop,55+,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-13,mobile_tablet,16-34,TOY/AUTM001/030,6
+Sky VOD,Sky Media,2026-10-13,mobile_tablet,16-34,TOY/AUTM002/020,3
+Sky VOD,Sky Media,2026-10-13,mobile_tablet,35-54,TOY/AUTM001/030,7
+Sky VOD,Sky Media,2026-10-13,mobile_tablet,35-54,TOY/AUTM002/020,3
+Sky VOD,Sky Media,2026-10-13,mobile_tablet,55+,TOY/AUTM001/030,7
+Sky VOD,Sky Media,2026-10-13,mobile_tablet,55+,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-13,mobile_tablet,unknown,TOY/AUTM001/030,2
+Sky VOD,Sky Media,2026-10-13,mobile_tablet,unknown,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-13,tv,16-34,TOY/AUTM001/030,124
+Sky VOD,Sky Media,2026-10-13,tv,16-34,TOY/AUTM002/020,75
+Sky VOD,Sky Media,2026-10-13,tv,35-54,TOY/AUTM001/030,142
+Sky VOD,Sky Media,2026-10-13,tv,35-54,TOY/AUTM002/020,73
+Sky VOD,Sky Media,2026-10-13,tv,55+,TOY/AUTM001/030,55
+Sky VOD,Sky Media,2026-10-13,tv,55+,TOY/AUTM002/020,34
+Sky VOD,Sky Media,2026-10-13,tv,unknown,TOY/AUTM001/030,21
+Sky VOD,Sky Media,2026-10-13,tv,unknown,TOY/AUTM002/020,5
+Sky VOD,Sky Media,2026-10-13,unknown,16-34,TOY/AUTM001/030,2
+Sky VOD,Sky Media,2026-10-13,unknown,16-34,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-13,unknown,35-54,TOY/AUTM001/030,2
+Sky VOD,Sky Media,2026-10-13,unknown,35-54,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-13,unknown,55+,TOY/AUTM001/030,1
+Sky VOD,Sky Media,2026-10-13,unknown,unknown,TOY/AUTM001/030,1
+Sky VOD,Sky Media,2026-10-14,desktop,16-34,TOY/AUTM001/030,3
+Sky VOD,Sky Media,2026-10-14,desktop,16-34,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-14,desktop,35-54,TOY/AUTM001/030,5
+Sky VOD,Sky Media,2026-10-14,desktop,35-54,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-14,desktop,55+,TOY/AUTM001/030,2
+Sky VOD,Sky Media,2026-10-14,desktop,55+,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-14,mobile_tablet,16-34,TOY/AUTM001/030,10
+Sky VOD,Sky Media,2026-10-14,mobile_tablet,16-34,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-14,mobile_tablet,35-54,TOY/AUTM001/030,11
+Sky VOD,Sky Media,2026-10-14,mobile_tablet,35-54,TOY/AUTM002/020,5
+Sky VOD,Sky Media,2026-10-14,mobile_tablet,55+,TOY/AUTM001/030,8
+Sky VOD,Sky Media,2026-10-14,mobile_tablet,unknown,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-14,tv,16-34,TOY/AUTM001/030,126
+Sky VOD,Sky Media,2026-10-14,tv,16-34,TOY/AUTM002/020,54
+Sky VOD,Sky Media,2026-10-14,tv,35-54,TOY/AUTM001/030,147
+Sky VOD,Sky Media,2026-10-14,tv,35-54,TOY/AUTM002/020,60
+Sky VOD,Sky Media,2026-10-14,tv,55+,TOY/AUTM001/030,44
+Sky VOD,Sky Media,2026-10-14,tv,55+,TOY/AUTM002/020,23
+Sky VOD,Sky Media,2026-10-14,tv,unknown,TOY/AUTM001/030,28
+Sky VOD,Sky Media,2026-10-14,tv,unknown,TOY/AUTM002/020,8
+Sky VOD,Sky Media,2026-10-14,unknown,16-34,TOY/AUTM001/030,4
+Sky VOD,Sky Media,2026-10-14,unknown,16-34,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-14,unknown,35-54,TOY/AUTM001/030,1
+Sky VOD,Sky Media,2026-10-14,unknown,35-54,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-14,unknown,55+,TOY/AUTM001/030,2
+Sky VOD,Sky Media,2026-10-14,unknown,55+,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-14,unknown,unknown,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-15,desktop,16-34,TOY/AUTM001/030,2
+Sky VOD,Sky Media,2026-10-15,desktop,35-54,TOY/AUTM001/030,2
+Sky VOD,Sky Media,2026-10-15,desktop,55+,TOY/AUTM001/030,3
+Sky VOD,Sky Media,2026-10-15,desktop,unknown,TOY/AUTM001/030,1
+Sky VOD,Sky Media,2026-10-15,mobile_tablet,16-34,TOY/AUTM001/030,8
+Sky VOD,Sky Media,2026-10-15,mobile_tablet,16-34,TOY/AUTM002/020,3
+Sky VOD,Sky Media,2026-10-15,mobile_tablet,35-54,TOY/AUTM001/030,5
+Sky VOD,Sky Media,2026-10-15,mobile_tablet,35-54,TOY/AUTM002/020,4
+Sky VOD,Sky Media,2026-10-15,mobile_tablet,55+,TOY/AUTM001/030,4
+Sky VOD,Sky Media,2026-10-15,mobile_tablet,55+,TOY/AUTM002/020,3
+Sky VOD,Sky Media,2026-10-15,mobile_tablet,unknown,TOY/AUTM001/030,3
+Sky VOD,Sky Media,2026-10-15,mobile_tablet,unknown,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-15,tv,16-34,TOY/AUTM001/030,132
+Sky VOD,Sky Media,2026-10-15,tv,16-34,TOY/AUTM002/020,71
+Sky VOD,Sky Media,2026-10-15,tv,35-54,TOY/AUTM001/030,177
+Sky VOD,Sky Media,2026-10-15,tv,35-54,TOY/AUTM002/020,77
+Sky VOD,Sky Media,2026-10-15,tv,55+,TOY/AUTM001/030,55
+Sky VOD,Sky Media,2026-10-15,tv,55+,TOY/AUTM002/020,20
+Sky VOD,Sky Media,2026-10-15,tv,unknown,TOY/AUTM001/030,25
+Sky VOD,Sky Media,2026-10-15,tv,unknown,TOY/AUTM002/020,7
+Sky VOD,Sky Media,2026-10-15,unknown,16-34,TOY/AUTM001/030,8
+Sky VOD,Sky Media,2026-10-15,unknown,16-34,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-15,unknown,35-54,TOY/AUTM001/030,3
+Sky VOD,Sky Media,2026-10-15,unknown,35-54,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-15,unknown,55+,TOY/AUTM001/030,1
+Sky VOD,Sky Media,2026-10-16,desktop,16-34,TOY/AUTM001/030,7
+Sky VOD,Sky Media,2026-10-16,desktop,16-34,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-16,desktop,35-54,TOY/AUTM001/030,7
+Sky VOD,Sky Media,2026-10-16,desktop,35-54,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-16,mobile_tablet,16-34,TOY/AUTM001/030,10
+Sky VOD,Sky Media,2026-10-16,mobile_tablet,16-34,TOY/AUTM002/020,5
+Sky VOD,Sky Media,2026-10-16,mobile_tablet,35-54,TOY/AUTM001/030,9
+Sky VOD,Sky Media,2026-10-16,mobile_tablet,35-54,TOY/AUTM002/020,4
+Sky VOD,Sky Media,2026-10-16,mobile_tablet,55+,TOY/AUTM001/030,4
+Sky VOD,Sky Media,2026-10-16,mobile_tablet,55+,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-16,mobile_tablet,unknown,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-16,tv,16-34,TOY/AUTM001/030,137
+Sky VOD,Sky Media,2026-10-16,tv,16-34,TOY/AUTM002/020,54
+Sky VOD,Sky Media,2026-10-16,tv,35-54,TOY/AUTM001/030,160
+Sky VOD,Sky Media,2026-10-16,tv,35-54,TOY/AUTM002/020,59
+Sky VOD,Sky Media,2026-10-16,tv,55+,TOY/AUTM001/030,54
+Sky VOD,Sky Media,2026-10-16,tv,55+,TOY/AUTM002/020,19
+Sky VOD,Sky Media,2026-10-16,tv,unknown,TOY/AUTM001/030,15
+Sky VOD,Sky Media,2026-10-16,tv,unknown,TOY/AUTM002/020,11
+Sky VOD,Sky Media,2026-10-16,unknown,16-34,TOY/AUTM001/030,2
+Sky VOD,Sky Media,2026-10-16,unknown,16-34,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-16,unknown,35-54,TOY/AUTM001/030,3
+Sky VOD,Sky Media,2026-10-16,unknown,35-54,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-16,unknown,55+,TOY/AUTM001/030,1
+Sky VOD,Sky Media,2026-10-16,unknown,55+,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-17,desktop,16-34,TOY/AUTM001/030,7
+Sky VOD,Sky Media,2026-10-17,desktop,16-34,TOY/AUTM002/020,4
+Sky VOD,Sky Media,2026-10-17,desktop,35-54,TOY/AUTM001/030,8
+Sky VOD,Sky Media,2026-10-17,desktop,55+,TOY/AUTM001/030,1
+Sky VOD,Sky Media,2026-10-17,desktop,unknown,TOY/AUTM001/030,1
+Sky VOD,Sky Media,2026-10-17,mobile_tablet,16-34,TOY/AUTM001/030,11
+Sky VOD,Sky Media,2026-10-17,mobile_tablet,16-34,TOY/AUTM002/020,4
+Sky VOD,Sky Media,2026-10-17,mobile_tablet,35-54,TOY/AUTM001/030,7
+Sky VOD,Sky Media,2026-10-17,mobile_tablet,35-54,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-17,mobile_tablet,55+,TOY/AUTM001/030,4
+Sky VOD,Sky Media,2026-10-17,mobile_tablet,55+,TOY/AUTM002/020,4
+Sky VOD,Sky Media,2026-10-17,mobile_tablet,unknown,TOY/AUTM001/030,4
+Sky VOD,Sky Media,2026-10-17,tv,16-34,TOY/AUTM001/030,182
+Sky VOD,Sky Media,2026-10-17,tv,16-34,TOY/AUTM002/020,70
+Sky VOD,Sky Media,2026-10-17,tv,35-54,TOY/AUTM001/030,188
+Sky VOD,Sky Media,2026-10-17,tv,35-54,TOY/AUTM002/020,81
+Sky VOD,Sky Media,2026-10-17,tv,55+,TOY/AUTM001/030,89
+Sky VOD,Sky Media,2026-10-17,tv,55+,TOY/AUTM002/020,36
+Sky VOD,Sky Media,2026-10-17,tv,unknown,TOY/AUTM001/030,46
+Sky VOD,Sky Media,2026-10-17,tv,unknown,TOY/AUTM002/020,10
+Sky VOD,Sky Media,2026-10-17,unknown,16-34,TOY/AUTM001/030,4
+Sky VOD,Sky Media,2026-10-17,unknown,16-34,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-17,unknown,35-54,TOY/AUTM001/030,7
+Sky VOD,Sky Media,2026-10-17,unknown,35-54,TOY/AUTM002/020,3
+Sky VOD,Sky Media,2026-10-17,unknown,55+,TOY/AUTM001/030,2
+Sky VOD,Sky Media,2026-10-17,unknown,unknown,TOY/AUTM001/030,1
+Sky VOD,Sky Media,2026-10-18,desktop,16-34,TOY/AUTM001/030,6
+Sky VOD,Sky Media,2026-10-18,desktop,16-34,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-18,desktop,35-54,TOY/AUTM001/030,3
+Sky VOD,Sky Media,2026-10-18,desktop,35-54,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-18,desktop,55+,TOY/AUTM001/030,5
+Sky VOD,Sky Media,2026-10-18,desktop,unknown,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-18,mobile_tablet,16-34,TOY/AUTM001/030,10
+Sky VOD,Sky Media,2026-10-18,mobile_tablet,16-34,TOY/AUTM002/020,7
+Sky VOD,Sky Media,2026-10-18,mobile_tablet,35-54,TOY/AUTM001/030,15
+Sky VOD,Sky Media,2026-10-18,mobile_tablet,35-54,TOY/AUTM002/020,5
+Sky VOD,Sky Media,2026-10-18,mobile_tablet,55+,TOY/AUTM001/030,4
+Sky VOD,Sky Media,2026-10-18,mobile_tablet,55+,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-18,mobile_tablet,unknown,TOY/AUTM001/030,5
+Sky VOD,Sky Media,2026-10-18,mobile_tablet,unknown,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-18,tv,16-34,TOY/AUTM001/030,146
+Sky VOD,Sky Media,2026-10-18,tv,16-34,TOY/AUTM002/020,71
+Sky VOD,Sky Media,2026-10-18,tv,35-54,TOY/AUTM001/030,224
+Sky VOD,Sky Media,2026-10-18,tv,35-54,TOY/AUTM002/020,88
+Sky VOD,Sky Media,2026-10-18,tv,55+,TOY/AUTM001/030,71
+Sky VOD,Sky Media,2026-10-18,tv,55+,TOY/AUTM002/020,41
+Sky VOD,Sky Media,2026-10-18,tv,unknown,TOY/AUTM001/030,28
+Sky VOD,Sky Media,2026-10-18,tv,unknown,TOY/AUTM002/020,10
+Sky VOD,Sky Media,2026-10-18,unknown,16-34,TOY/AUTM001/030,5
+Sky VOD,Sky Media,2026-10-18,unknown,16-34,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-18,unknown,35-54,TOY/AUTM001/030,2
+Sky VOD,Sky Media,2026-10-18,unknown,35-54,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-18,unknown,unknown,TOY/AUTM001/030,1
+Sky VOD,Sky Media,2026-10-19,desktop,16-34,TOY/AUTM001/030,3
+Sky VOD,Sky Media,2026-10-19,desktop,16-34,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-19,desktop,35-54,TOY/AUTM001/030,7
+Sky VOD,Sky Media,2026-10-19,desktop,35-54,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-19,desktop,55+,TOY/AUTM001/030,4
+Sky VOD,Sky Media,2026-10-19,mobile_tablet,16-34,TOY/AUTM001/030,14
+Sky VOD,Sky Media,2026-10-19,mobile_tablet,16-34,TOY/AUTM002/020,4
+Sky VOD,Sky Media,2026-10-19,mobile_tablet,35-54,TOY/AUTM001/030,14
+Sky VOD,Sky Media,2026-10-19,mobile_tablet,35-54,TOY/AUTM002/020,5
+Sky VOD,Sky Media,2026-10-19,mobile_tablet,55+,TOY/AUTM001/030,4
+Sky VOD,Sky Media,2026-10-19,mobile_tablet,55+,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-19,mobile_tablet,unknown,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-19,tv,16-34,TOY/AUTM001/030,147
+Sky VOD,Sky Media,2026-10-19,tv,16-34,TOY/AUTM002/020,65
+Sky VOD,Sky Media,2026-10-19,tv,35-54,TOY/AUTM001/030,114
+Sky VOD,Sky Media,2026-10-19,tv,35-54,TOY/AUTM002/020,55
+Sky VOD,Sky Media,2026-10-19,tv,55+,TOY/AUTM001/030,72
+Sky VOD,Sky Media,2026-10-19,tv,55+,TOY/AUTM002/020,20
+Sky VOD,Sky Media,2026-10-19,tv,unknown,TOY/AUTM001/030,22
+Sky VOD,Sky Media,2026-10-19,tv,unknown,TOY/AUTM002/020,8
+Sky VOD,Sky Media,2026-10-19,unknown,16-34,TOY/AUTM001/030,4
+Sky VOD,Sky Media,2026-10-19,unknown,16-34,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-19,unknown,35-54,TOY/AUTM001/030,5
+Sky VOD,Sky Media,2026-10-19,unknown,35-54,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-19,unknown,55+,TOY/AUTM001/030,1
+Sky VOD,Sky Media,2026-10-19,unknown,unknown,TOY/AUTM001/030,1
+Sky VOD,Sky Media,2026-10-20,desktop,16-34,TOY/AUTM001/030,2
+Sky VOD,Sky Media,2026-10-20,desktop,16-34,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-20,desktop,35-54,TOY/AUTM001/030,4
+Sky VOD,Sky Media,2026-10-20,desktop,35-54,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-20,desktop,55+,TOY/AUTM001/030,3
+Sky VOD,Sky Media,2026-10-20,desktop,55+,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-20,mobile_tablet,16-34,TOY/AUTM001/030,7
+Sky VOD,Sky Media,2026-10-20,mobile_tablet,16-34,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-20,mobile_tablet,35-54,TOY/AUTM001/030,10
+Sky VOD,Sky Media,2026-10-20,mobile_tablet,35-54,TOY/AUTM002/020,4
+Sky VOD,Sky Media,2026-10-20,mobile_tablet,55+,TOY/AUTM001/030,2
+Sky VOD,Sky Media,2026-10-20,mobile_tablet,55+,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-20,mobile_tablet,unknown,TOY/AUTM001/030,3
+Sky VOD,Sky Media,2026-10-20,tv,16-34,TOY/AUTM001/030,154
+Sky VOD,Sky Media,2026-10-20,tv,16-34,TOY/AUTM002/020,64
+Sky VOD,Sky Media,2026-10-20,tv,35-54,TOY/AUTM001/030,155
+Sky VOD,Sky Media,2026-10-20,tv,35-54,TOY/AUTM002/020,58
+Sky VOD,Sky Media,2026-10-20,tv,55+,TOY/AUTM001/030,67
+Sky VOD,Sky Media,2026-10-20,tv,55+,TOY/AUTM002/020,19
+Sky VOD,Sky Media,2026-10-20,tv,unknown,TOY/AUTM001/030,24
+Sky VOD,Sky Media,2026-10-20,tv,unknown,TOY/AUTM002/020,13
+Sky VOD,Sky Media,2026-10-20,unknown,16-34,TOY/AUTM001/030,2
+Sky VOD,Sky Media,2026-10-20,unknown,16-34,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-20,unknown,35-54,TOY/AUTM001/030,1
+Sky VOD,Sky Media,2026-10-20,unknown,35-54,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-20,unknown,55+,TOY/AUTM001/030,2
+Sky VOD,Sky Media,2026-10-20,unknown,unknown,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-21,desktop,16-34,TOY/AUTM001/030,4
+Sky VOD,Sky Media,2026-10-21,desktop,35-54,TOY/AUTM001/030,2
+Sky VOD,Sky Media,2026-10-21,desktop,35-54,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-21,desktop,55+,TOY/AUTM001/030,2
+Sky VOD,Sky Media,2026-10-21,mobile_tablet,16-34,TOY/AUTM001/030,10
+Sky VOD,Sky Media,2026-10-21,mobile_tablet,16-34,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-21,mobile_tablet,35-54,TOY/AUTM001/030,10
+Sky VOD,Sky Media,2026-10-21,mobile_tablet,35-54,TOY/AUTM002/020,4
+Sky VOD,Sky Media,2026-10-21,mobile_tablet,55+,TOY/AUTM001/030,3
+Sky VOD,Sky Media,2026-10-21,mobile_tablet,55+,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-21,tv,16-34,TOY/AUTM001/030,153
+Sky VOD,Sky Media,2026-10-21,tv,16-34,TOY/AUTM002/020,54
+Sky VOD,Sky Media,2026-10-21,tv,35-54,TOY/AUTM001/030,140
+Sky VOD,Sky Media,2026-10-21,tv,35-54,TOY/AUTM002/020,78
+Sky VOD,Sky Media,2026-10-21,tv,55+,TOY/AUTM001/030,60
+Sky VOD,Sky Media,2026-10-21,tv,55+,TOY/AUTM002/020,39
+Sky VOD,Sky Media,2026-10-21,tv,unknown,TOY/AUTM001/030,17
+Sky VOD,Sky Media,2026-10-21,tv,unknown,TOY/AUTM002/020,5
+Sky VOD,Sky Media,2026-10-21,unknown,16-34,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-21,unknown,35-54,TOY/AUTM001/030,3
+Sky VOD,Sky Media,2026-10-21,unknown,35-54,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-21,unknown,55+,TOY/AUTM001/030,1
+Sky VOD,Sky Media,2026-10-21,unknown,55+,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-21,unknown,unknown,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-22,desktop,16-34,TOY/AUTM001/030,3
+Sky VOD,Sky Media,2026-10-22,desktop,16-34,TOY/AUTM002/020,3
+Sky VOD,Sky Media,2026-10-22,desktop,35-54,TOY/AUTM001/030,2
+Sky VOD,Sky Media,2026-10-22,desktop,35-54,TOY/AUTM002/020,5
+Sky VOD,Sky Media,2026-10-22,desktop,55+,TOY/AUTM001/030,2
+Sky VOD,Sky Media,2026-10-22,desktop,55+,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-22,desktop,unknown,TOY/AUTM001/030,1
+Sky VOD,Sky Media,2026-10-22,mobile_tablet,16-34,TOY/AUTM001/030,5
+Sky VOD,Sky Media,2026-10-22,mobile_tablet,16-34,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-22,mobile_tablet,35-54,TOY/AUTM001/030,10
+Sky VOD,Sky Media,2026-10-22,mobile_tablet,35-54,TOY/AUTM002/020,4
+Sky VOD,Sky Media,2026-10-22,mobile_tablet,55+,TOY/AUTM001/030,2
+Sky VOD,Sky Media,2026-10-22,mobile_tablet,55+,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-22,mobile_tablet,unknown,TOY/AUTM001/030,1
+Sky VOD,Sky Media,2026-10-22,tv,16-34,TOY/AUTM001/030,125
+Sky VOD,Sky Media,2026-10-22,tv,16-34,TOY/AUTM002/020,57
+Sky VOD,Sky Media,2026-10-22,tv,35-54,TOY/AUTM001/030,164
+Sky VOD,Sky Media,2026-10-22,tv,35-54,TOY/AUTM002/020,67
+Sky VOD,Sky Media,2026-10-22,tv,55+,TOY/AUTM001/030,60
+Sky VOD,Sky Media,2026-10-22,tv,55+,TOY/AUTM002/020,39
+Sky VOD,Sky Media,2026-10-22,tv,unknown,TOY/AUTM001/030,14
+Sky VOD,Sky Media,2026-10-22,tv,unknown,TOY/AUTM002/020,9
+Sky VOD,Sky Media,2026-10-22,unknown,16-34,TOY/AUTM001/030,2
+Sky VOD,Sky Media,2026-10-22,unknown,35-54,TOY/AUTM001/030,2
+Sky VOD,Sky Media,2026-10-22,unknown,35-54,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-22,unknown,55+,TOY/AUTM001/030,2
+Sky VOD,Sky Media,2026-10-22,unknown,unknown,TOY/AUTM001/030,1
+Sky VOD,Sky Media,2026-10-23,desktop,16-34,TOY/AUTM001/030,2
+Sky VOD,Sky Media,2026-10-23,desktop,35-54,TOY/AUTM001/030,5
+Sky VOD,Sky Media,2026-10-23,desktop,55+,TOY/AUTM001/030,3
+Sky VOD,Sky Media,2026-10-23,desktop,55+,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-23,mobile_tablet,16-34,TOY/AUTM001/030,8
+Sky VOD,Sky Media,2026-10-23,mobile_tablet,16-34,TOY/AUTM002/020,3
+Sky VOD,Sky Media,2026-10-23,mobile_tablet,35-54,TOY/AUTM001/030,8
+Sky VOD,Sky Media,2026-10-23,mobile_tablet,35-54,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-23,mobile_tablet,55+,TOY/AUTM001/030,3
+Sky VOD,Sky Media,2026-10-23,mobile_tablet,55+,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-23,tv,16-34,TOY/AUTM001/030,138
+Sky VOD,Sky Media,2026-10-23,tv,16-34,TOY/AUTM002/020,53
+Sky VOD,Sky Media,2026-10-23,tv,35-54,TOY/AUTM001/030,144
+Sky VOD,Sky Media,2026-10-23,tv,35-54,TOY/AUTM002/020,72
+Sky VOD,Sky Media,2026-10-23,tv,55+,TOY/AUTM001/030,70
+Sky VOD,Sky Media,2026-10-23,tv,55+,TOY/AUTM002/020,23
+Sky VOD,Sky Media,2026-10-23,tv,unknown,TOY/AUTM001/030,28
+Sky VOD,Sky Media,2026-10-23,tv,unknown,TOY/AUTM002/020,14
+Sky VOD,Sky Media,2026-10-23,unknown,16-34,TOY/AUTM001/030,4
+Sky VOD,Sky Media,2026-10-23,unknown,16-34,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-23,unknown,35-54,TOY/AUTM001/030,3
+Sky VOD,Sky Media,2026-10-23,unknown,35-54,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-23,unknown,55+,TOY/AUTM001/030,2
+Sky VOD,Sky Media,2026-10-23,unknown,unknown,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-24,desktop,16-34,TOY/AUTM001/030,11
+Sky VOD,Sky Media,2026-10-24,desktop,16-34,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-24,desktop,35-54,TOY/AUTM001/030,2
+Sky VOD,Sky Media,2026-10-24,desktop,55+,TOY/AUTM001/030,2
+Sky VOD,Sky Media,2026-10-24,desktop,55+,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-24,desktop,unknown,TOY/AUTM001/030,2
+Sky VOD,Sky Media,2026-10-24,mobile_tablet,16-34,TOY/AUTM001/030,8
+Sky VOD,Sky Media,2026-10-24,mobile_tablet,16-34,TOY/AUTM002/020,6
+Sky VOD,Sky Media,2026-10-24,mobile_tablet,35-54,TOY/AUTM001/030,12
+Sky VOD,Sky Media,2026-10-24,mobile_tablet,35-54,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-24,mobile_tablet,55+,TOY/AUTM001/030,3
+Sky VOD,Sky Media,2026-10-24,mobile_tablet,55+,TOY/AUTM002/020,4
+Sky VOD,Sky Media,2026-10-24,mobile_tablet,unknown,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-24,tv,16-34,TOY/AUTM001/030,177
+Sky VOD,Sky Media,2026-10-24,tv,16-34,TOY/AUTM002/020,87
+Sky VOD,Sky Media,2026-10-24,tv,35-54,TOY/AUTM001/030,190
+Sky VOD,Sky Media,2026-10-24,tv,35-54,TOY/AUTM002/020,87
+Sky VOD,Sky Media,2026-10-24,tv,55+,TOY/AUTM001/030,79
+Sky VOD,Sky Media,2026-10-24,tv,55+,TOY/AUTM002/020,35
+Sky VOD,Sky Media,2026-10-24,tv,unknown,TOY/AUTM001/030,26
+Sky VOD,Sky Media,2026-10-24,tv,unknown,TOY/AUTM002/020,14
+Sky VOD,Sky Media,2026-10-24,unknown,16-34,TOY/AUTM001/030,3
+Sky VOD,Sky Media,2026-10-24,unknown,16-34,TOY/AUTM002/020,3
+Sky VOD,Sky Media,2026-10-24,unknown,35-54,TOY/AUTM001/030,3
+Sky VOD,Sky Media,2026-10-24,unknown,35-54,TOY/AUTM002/020,4
+Sky VOD,Sky Media,2026-10-24,unknown,55+,TOY/AUTM001/030,5
+Sky VOD,Sky Media,2026-10-24,unknown,unknown,TOY/AUTM001/030,1
+Sky VOD,Sky Media,2026-10-24,unknown,unknown,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-25,desktop,16-34,TOY/AUTM001/030,8
+Sky VOD,Sky Media,2026-10-25,desktop,16-34,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-25,desktop,35-54,TOY/AUTM001/030,7
+Sky VOD,Sky Media,2026-10-25,desktop,35-54,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-25,desktop,55+,TOY/AUTM001/030,3
+Sky VOD,Sky Media,2026-10-25,desktop,55+,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-25,desktop,unknown,TOY/AUTM001/030,1
+Sky VOD,Sky Media,2026-10-25,mobile_tablet,16-34,TOY/AUTM001/030,13
+Sky VOD,Sky Media,2026-10-25,mobile_tablet,16-34,TOY/AUTM002/020,3
+Sky VOD,Sky Media,2026-10-25,mobile_tablet,35-54,TOY/AUTM001/030,11
+Sky VOD,Sky Media,2026-10-25,mobile_tablet,35-54,TOY/AUTM002/020,4
+Sky VOD,Sky Media,2026-10-25,mobile_tablet,55+,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-25,mobile_tablet,unknown,TOY/AUTM001/030,6
+Sky VOD,Sky Media,2026-10-25,mobile_tablet,unknown,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-25,tv,16-34,TOY/AUTM001/030,148
+Sky VOD,Sky Media,2026-10-25,tv,16-34,TOY/AUTM002/020,62
+Sky VOD,Sky Media,2026-10-25,tv,35-54,TOY/AUTM001/030,181
+Sky VOD,Sky Media,2026-10-25,tv,35-54,TOY/AUTM002/020,86
+Sky VOD,Sky Media,2026-10-25,tv,55+,TOY/AUTM001/030,89
+Sky VOD,Sky Media,2026-10-25,tv,55+,TOY/AUTM002/020,23
+Sky VOD,Sky Media,2026-10-25,tv,unknown,TOY/AUTM001/030,30
+Sky VOD,Sky Media,2026-10-25,tv,unknown,TOY/AUTM002/020,10
+Sky VOD,Sky Media,2026-10-25,unknown,16-34,TOY/AUTM001/030,5
+Sky VOD,Sky Media,2026-10-25,unknown,16-34,TOY/AUTM002/020,3
+Sky VOD,Sky Media,2026-10-25,unknown,35-54,TOY/AUTM001/030,3
+Sky VOD,Sky Media,2026-10-25,unknown,35-54,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-25,unknown,55+,TOY/AUTM001/030,1
+Sky VOD,Sky Media,2026-10-25,unknown,55+,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-25,unknown,unknown,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-26,desktop,16-34,TOY/AUTM001/030,2
+Sky VOD,Sky Media,2026-10-26,desktop,16-34,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-26,desktop,35-54,TOY/AUTM001/030,3
+Sky VOD,Sky Media,2026-10-26,desktop,35-54,TOY/AUTM002/020,4
+Sky VOD,Sky Media,2026-10-26,desktop,55+,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-26,desktop,unknown,TOY/AUTM001/030,1
+Sky VOD,Sky Media,2026-10-26,desktop,unknown,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-26,mobile_tablet,16-34,TOY/AUTM001/030,6
+Sky VOD,Sky Media,2026-10-26,mobile_tablet,16-34,TOY/AUTM002/020,6
+Sky VOD,Sky Media,2026-10-26,mobile_tablet,35-54,TOY/AUTM001/030,12
+Sky VOD,Sky Media,2026-10-26,mobile_tablet,35-54,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-26,mobile_tablet,55+,TOY/AUTM001/030,4
+Sky VOD,Sky Media,2026-10-26,mobile_tablet,55+,TOY/AUTM002/020,3
+Sky VOD,Sky Media,2026-10-26,mobile_tablet,unknown,TOY/AUTM001/030,2
+Sky VOD,Sky Media,2026-10-26,tv,16-34,TOY/AUTM001/030,164
+Sky VOD,Sky Media,2026-10-26,tv,16-34,TOY/AUTM002/020,54
+Sky VOD,Sky Media,2026-10-26,tv,35-54,TOY/AUTM001/030,139
+Sky VOD,Sky Media,2026-10-26,tv,35-54,TOY/AUTM002/020,57
+Sky VOD,Sky Media,2026-10-26,tv,55+,TOY/AUTM001/030,57
+Sky VOD,Sky Media,2026-10-26,tv,55+,TOY/AUTM002/020,27
+Sky VOD,Sky Media,2026-10-26,tv,unknown,TOY/AUTM001/030,24
+Sky VOD,Sky Media,2026-10-26,tv,unknown,TOY/AUTM002/020,8
+Sky VOD,Sky Media,2026-10-26,unknown,16-34,TOY/AUTM001/030,1
+Sky VOD,Sky Media,2026-10-26,unknown,16-34,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-26,unknown,35-54,TOY/AUTM001/030,2
+Sky VOD,Sky Media,2026-10-26,unknown,35-54,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-26,unknown,unknown,TOY/AUTM001/030,1
+Sky VOD,Sky Media,2026-10-27,desktop,16-34,TOY/AUTM001/030,6
+Sky VOD,Sky Media,2026-10-27,desktop,35-54,TOY/AUTM001/030,4
+Sky VOD,Sky Media,2026-10-27,desktop,55+,TOY/AUTM002/020,3
+Sky VOD,Sky Media,2026-10-27,desktop,unknown,TOY/AUTM001/030,3
+Sky VOD,Sky Media,2026-10-27,desktop,unknown,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-27,mobile_tablet,16-34,TOY/AUTM001/030,5
+Sky VOD,Sky Media,2026-10-27,mobile_tablet,16-34,TOY/AUTM002/020,5
+Sky VOD,Sky Media,2026-10-27,mobile_tablet,35-54,TOY/AUTM001/030,6
+Sky VOD,Sky Media,2026-10-27,mobile_tablet,35-54,TOY/AUTM002/020,9
+Sky VOD,Sky Media,2026-10-27,mobile_tablet,55+,TOY/AUTM001/030,6
+Sky VOD,Sky Media,2026-10-27,mobile_tablet,unknown,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-27,tv,16-34,TOY/AUTM001/030,149
+Sky VOD,Sky Media,2026-10-27,tv,16-34,TOY/AUTM002/020,57
+Sky VOD,Sky Media,2026-10-27,tv,35-54,TOY/AUTM001/030,153
+Sky VOD,Sky Media,2026-10-27,tv,35-54,TOY/AUTM002/020,54
+Sky VOD,Sky Media,2026-10-27,tv,55+,TOY/AUTM001/030,75
+Sky VOD,Sky Media,2026-10-27,tv,55+,TOY/AUTM002/020,32
+Sky VOD,Sky Media,2026-10-27,tv,unknown,TOY/AUTM001/030,19
+Sky VOD,Sky Media,2026-10-27,tv,unknown,TOY/AUTM002/020,4
+Sky VOD,Sky Media,2026-10-27,unknown,16-34,TOY/AUTM001/030,2
+Sky VOD,Sky Media,2026-10-27,unknown,16-34,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-27,unknown,35-54,TOY/AUTM001/030,4
+Sky VOD,Sky Media,2026-10-27,unknown,35-54,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-27,unknown,55+,TOY/AUTM001/030,1
+Sky VOD,Sky Media,2026-10-27,unknown,55+,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-27,unknown,unknown,TOY/AUTM001/030,1
+Sky VOD,Sky Media,2026-10-28,desktop,16-34,TOY/AUTM001/030,2
+Sky VOD,Sky Media,2026-10-28,desktop,16-34,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-28,desktop,35-54,TOY/AUTM001/030,6
+Sky VOD,Sky Media,2026-10-28,desktop,35-54,TOY/AUTM002/020,3
+Sky VOD,Sky Media,2026-10-28,desktop,55+,TOY/AUTM001/030,3
+Sky VOD,Sky Media,2026-10-28,desktop,55+,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-28,desktop,unknown,TOY/AUTM001/030,1
+Sky VOD,Sky Media,2026-10-28,mobile_tablet,16-34,TOY/AUTM001/030,12
+Sky VOD,Sky Media,2026-10-28,mobile_tablet,16-34,TOY/AUTM002/020,5
+Sky VOD,Sky Media,2026-10-28,mobile_tablet,35-54,TOY/AUTM001/030,7
+Sky VOD,Sky Media,2026-10-28,mobile_tablet,35-54,TOY/AUTM002/020,3
+Sky VOD,Sky Media,2026-10-28,mobile_tablet,55+,TOY/AUTM001/030,5
+Sky VOD,Sky Media,2026-10-28,mobile_tablet,55+,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-28,mobile_tablet,unknown,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-28,tv,16-34,TOY/AUTM001/030,145
+Sky VOD,Sky Media,2026-10-28,tv,16-34,TOY/AUTM002/020,54
+Sky VOD,Sky Media,2026-10-28,tv,35-54,TOY/AUTM001/030,142
+Sky VOD,Sky Media,2026-10-28,tv,35-54,TOY/AUTM002/020,79
+Sky VOD,Sky Media,2026-10-28,tv,55+,TOY/AUTM001/030,65
+Sky VOD,Sky Media,2026-10-28,tv,55+,TOY/AUTM002/020,31
+Sky VOD,Sky Media,2026-10-28,tv,unknown,TOY/AUTM001/030,24
+Sky VOD,Sky Media,2026-10-28,tv,unknown,TOY/AUTM002/020,10
+Sky VOD,Sky Media,2026-10-28,unknown,16-34,TOY/AUTM001/030,3
+Sky VOD,Sky Media,2026-10-28,unknown,16-34,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-28,unknown,35-54,TOY/AUTM001/030,4
+Sky VOD,Sky Media,2026-10-28,unknown,35-54,TOY/AUTM002/020,3
+Sky VOD,Sky Media,2026-10-29,desktop,16-34,TOY/AUTM001/030,2
+Sky VOD,Sky Media,2026-10-29,desktop,16-34,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-29,desktop,35-54,TOY/AUTM001/030,4
+Sky VOD,Sky Media,2026-10-29,desktop,35-54,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-29,desktop,55+,TOY/AUTM001/030,3
+Sky VOD,Sky Media,2026-10-29,desktop,55+,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-29,mobile_tablet,16-34,TOY/AUTM001/030,4
+Sky VOD,Sky Media,2026-10-29,mobile_tablet,16-34,TOY/AUTM002/020,6
+Sky VOD,Sky Media,2026-10-29,mobile_tablet,35-54,TOY/AUTM001/030,9
+Sky VOD,Sky Media,2026-10-29,mobile_tablet,35-54,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-29,mobile_tablet,55+,TOY/AUTM001/030,3
+Sky VOD,Sky Media,2026-10-29,mobile_tablet,55+,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-29,tv,16-34,TOY/AUTM001/030,143
+Sky VOD,Sky Media,2026-10-29,tv,16-34,TOY/AUTM002/020,74
+Sky VOD,Sky Media,2026-10-29,tv,35-54,TOY/AUTM001/030,163
+Sky VOD,Sky Media,2026-10-29,tv,35-54,TOY/AUTM002/020,68
+Sky VOD,Sky Media,2026-10-29,tv,55+,TOY/AUTM001/030,62
+Sky VOD,Sky Media,2026-10-29,tv,55+,TOY/AUTM002/020,25
+Sky VOD,Sky Media,2026-10-29,tv,unknown,TOY/AUTM001/030,30
+Sky VOD,Sky Media,2026-10-29,tv,unknown,TOY/AUTM002/020,9
+Sky VOD,Sky Media,2026-10-29,unknown,16-34,TOY/AUTM001/030,8
+Sky VOD,Sky Media,2026-10-29,unknown,16-34,TOY/AUTM002/020,3
+Sky VOD,Sky Media,2026-10-29,unknown,35-54,TOY/AUTM001/030,5
+Sky VOD,Sky Media,2026-10-29,unknown,35-54,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-29,unknown,55+,TOY/AUTM001/030,1
+Sky VOD,Sky Media,2026-10-29,unknown,55+,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-30,desktop,16-34,TOY/AUTM001/030,2
+Sky VOD,Sky Media,2026-10-30,desktop,16-34,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-30,desktop,35-54,TOY/AUTM001/030,4
+Sky VOD,Sky Media,2026-10-30,desktop,35-54,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-30,desktop,55+,TOY/AUTM001/030,2
+Sky VOD,Sky Media,2026-10-30,mobile_tablet,16-34,TOY/AUTM001/030,5
+Sky VOD,Sky Media,2026-10-30,mobile_tablet,16-34,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-30,mobile_tablet,35-54,TOY/AUTM001/030,9
+Sky VOD,Sky Media,2026-10-30,mobile_tablet,35-54,TOY/AUTM002/020,5
+Sky VOD,Sky Media,2026-10-30,mobile_tablet,55+,TOY/AUTM001/030,4
+Sky VOD,Sky Media,2026-10-30,mobile_tablet,unknown,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-30,tv,16-34,TOY/AUTM001/030,149
+Sky VOD,Sky Media,2026-10-30,tv,16-34,TOY/AUTM002/020,40
+Sky VOD,Sky Media,2026-10-30,tv,35-54,TOY/AUTM001/030,134
+Sky VOD,Sky Media,2026-10-30,tv,35-54,TOY/AUTM002/020,72
+Sky VOD,Sky Media,2026-10-30,tv,55+,TOY/AUTM001/030,73
+Sky VOD,Sky Media,2026-10-30,tv,55+,TOY/AUTM002/020,26
+Sky VOD,Sky Media,2026-10-30,tv,unknown,TOY/AUTM001/030,21
+Sky VOD,Sky Media,2026-10-30,tv,unknown,TOY/AUTM002/020,16
+Sky VOD,Sky Media,2026-10-30,unknown,16-34,TOY/AUTM001/030,6
+Sky VOD,Sky Media,2026-10-30,unknown,16-34,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-30,unknown,35-54,TOY/AUTM001/030,4
+Sky VOD,Sky Media,2026-10-30,unknown,35-54,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-30,unknown,55+,TOY/AUTM001/030,1
+Sky VOD,Sky Media,2026-10-30,unknown,55+,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-30,unknown,unknown,TOY/AUTM001/030,2
+Sky VOD,Sky Media,2026-10-31,desktop,16-34,TOY/AUTM001/030,3
+Sky VOD,Sky Media,2026-10-31,desktop,16-34,TOY/AUTM002/020,6
+Sky VOD,Sky Media,2026-10-31,desktop,35-54,TOY/AUTM001/030,5
+Sky VOD,Sky Media,2026-10-31,desktop,35-54,TOY/AUTM002/020,4
+Sky VOD,Sky Media,2026-10-31,desktop,55+,TOY/AUTM001/030,6
+Sky VOD,Sky Media,2026-10-31,desktop,55+,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-31,mobile_tablet,16-34,TOY/AUTM001/030,6
+Sky VOD,Sky Media,2026-10-31,mobile_tablet,16-34,TOY/AUTM002/020,4
+Sky VOD,Sky Media,2026-10-31,mobile_tablet,35-54,TOY/AUTM001/030,9
+Sky VOD,Sky Media,2026-10-31,mobile_tablet,35-54,TOY/AUTM002/020,5
+Sky VOD,Sky Media,2026-10-31,mobile_tablet,55+,TOY/AUTM001/030,3
+Sky VOD,Sky Media,2026-10-31,mobile_tablet,55+,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-10-31,tv,16-34,TOY/AUTM001/030,184
+Sky VOD,Sky Media,2026-10-31,tv,16-34,TOY/AUTM002/020,62
+Sky VOD,Sky Media,2026-10-31,tv,35-54,TOY/AUTM001/030,169
+Sky VOD,Sky Media,2026-10-31,tv,35-54,TOY/AUTM002/020,82
+Sky VOD,Sky Media,2026-10-31,tv,55+,TOY/AUTM001/030,78
+Sky VOD,Sky Media,2026-10-31,tv,55+,TOY/AUTM002/020,35
+Sky VOD,Sky Media,2026-10-31,tv,unknown,TOY/AUTM001/030,29
+Sky VOD,Sky Media,2026-10-31,tv,unknown,TOY/AUTM002/020,21
+Sky VOD,Sky Media,2026-10-31,unknown,16-34,TOY/AUTM001/030,5
+Sky VOD,Sky Media,2026-10-31,unknown,16-34,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-31,unknown,35-54,TOY/AUTM001/030,4
+Sky VOD,Sky Media,2026-10-31,unknown,35-54,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-10-31,unknown,55+,TOY/AUTM001/030,1
+Sky VOD,Sky Media,2026-11-01,desktop,16-34,TOY/AUTM001/030,5
+Sky VOD,Sky Media,2026-11-01,desktop,16-34,TOY/AUTM002/020,2
+Sky VOD,Sky Media,2026-11-01,desktop,35-54,TOY/AUTM001/030,2
+Sky VOD,Sky Media,2026-11-01,desktop,35-54,TOY/AUTM002/020,3
+Sky VOD,Sky Media,2026-11-01,desktop,55+,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-11-01,desktop,unknown,TOY/AUTM001/030,1
+Sky VOD,Sky Media,2026-11-01,mobile_tablet,16-34,TOY/AUTM001/030,8
+Sky VOD,Sky Media,2026-11-01,mobile_tablet,16-34,TOY/AUTM002/020,5
+Sky VOD,Sky Media,2026-11-01,mobile_tablet,35-54,TOY/AUTM001/030,19
+Sky VOD,Sky Media,2026-11-01,mobile_tablet,35-54,TOY/AUTM002/020,6
+Sky VOD,Sky Media,2026-11-01,mobile_tablet,55+,TOY/AUTM001/030,5
+Sky VOD,Sky Media,2026-11-01,mobile_tablet,55+,TOY/AUTM002/020,4
+Sky VOD,Sky Media,2026-11-01,mobile_tablet,unknown,TOY/AUTM001/030,2
+Sky VOD,Sky Media,2026-11-01,mobile_tablet,unknown,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-11-01,tv,16-34,TOY/AUTM001/030,186
+Sky VOD,Sky Media,2026-11-01,tv,16-34,TOY/AUTM002/020,78
+Sky VOD,Sky Media,2026-11-01,tv,35-54,TOY/AUTM001/030,204
+Sky VOD,Sky Media,2026-11-01,tv,35-54,TOY/AUTM002/020,83
+Sky VOD,Sky Media,2026-11-01,tv,55+,TOY/AUTM001/030,77
+Sky VOD,Sky Media,2026-11-01,tv,55+,TOY/AUTM002/020,30
+Sky VOD,Sky Media,2026-11-01,tv,unknown,TOY/AUTM001/030,26
+Sky VOD,Sky Media,2026-11-01,tv,unknown,TOY/AUTM002/020,13
+Sky VOD,Sky Media,2026-11-01,unknown,16-34,TOY/AUTM001/030,6
+Sky VOD,Sky Media,2026-11-01,unknown,16-34,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-11-01,unknown,35-54,TOY/AUTM001/030,8
+Sky VOD,Sky Media,2026-11-01,unknown,55+,TOY/AUTM001/030,2
+Sky VOD,Sky Media,2026-11-01,unknown,55+,TOY/AUTM002/020,1
+Sky VOD,Sky Media,2026-11-01,unknown,unknown,TOY/AUTM001/030,4
