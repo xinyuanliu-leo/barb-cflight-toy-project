@@ -11,6 +11,9 @@ method can be checked against the truth it is trying to estimate.
 **Start with [WALKTHROUGH.md](WALKTHROUGH.md).** It runs one campaign through the
 six steps, with the estimate next to the truth at each one.
 
+[CFlight_Deduplication_Methodology.pptx](CFlight_Deduplication_Methodology.pptx) is the
+same material as a 16-slide deck, with speaker notes.
+
 > Nothing here is real Barb, broadcaster or advertiser data, and this is not
 > CFlight's actual model. See [What is real and what is toy](#what-is-real-and-what-is-toy).
 
